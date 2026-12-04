@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-03T03:55:28.628596+00:00",
+  "generated_at_utc": "2026-12-04T05:18:41.988799+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -28,6 +28,36 @@
       "summary": "Large language model (LLM) agents are now being used in security operations center (SOC) workflows to summarise security alerts, support triage, and suggest escalation or containment measures. Existing evaluations tend to focus on answer quality or benchmark accuracy, while the operational risks of multi-agent coordination are not clearly exposed. This gap is problematic in SOC triage because extra agents may produce unsupported claims, disagreement, false consensus, or unsafe operations even when the final answer seems reasonable. This paper proposes RACE-SOC, a Risk-constrained Auditable Coordination Evaluation protocol for LLM-based multi-agent SOC triage. RACE-SOC evaluates bundled role-conditioned configurations over fixed source groups by scoring the trade-off among triage utility, coordination risk, and token cost. The corrected deterministic scorer combines utility terms with a K-invariant primary risk score based on bounded unsafe-output incidence and unsupported-claim rate; coordination-only disagreement and false-consensus terms are reported separately. Across 45 model–dataset–seed cells, the corrected operational selections are K = 1/5/10 in 13/14/18 cells, including seven K = 5/K = 10 co-best cells resolved by a preregistered cost-first tie-break. Each sampling seed realizes n = 28 source groups (6/6/4/6/6 across the five datasets), giving 84 seed-indexed observati",
       "relevance_score": 8,
       "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning",
+      "url": "https://arxiv.org/abs/2612.03221",
+      "openalex_id": "https://openalex.org/W7242346440",
+      "doi": null,
+      "published": "2026-12-02",
+      "summary": "Industrial machine learning requires long-horizon AutoResearch under costly experiments, delayed and multi-fidelity feedback, and competing business objectives. We propose AutoModelX, a long-horizon AutoResearch framework that decouples fast exploration from asynchronous staged verification. AutoModelX combines multi-expert proposal generation and cross-review to allocate experimental resources, multi-level admission under explicit task contracts, and diagnostic reflection, hierarchical experience memory, and recoverable execution to sustain long-horizon research. On a public fixed-time language modelling task, AutoModelX surpassed the baseline's best recorded result in less than one third of the recorded search rounds. In a 150-round industrial search, it reduced training time by 68.0% under a strict accuracy guardrail. In an industrial advertising system, models optimised by AutoModelX improved the online core business metric by 2.03% in candidate generation and the online efficiency metric by 85.7% and 6.4% across two industry verticals in conversion-value modelling. These results demonstrate the practical value of coordinating efficient exploration, staged verification, and persistent experience in industrial AutoResearch.",
+      "relevance_score": 7,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Stateful State-Action Matrix Monitoring for Compositional Threats in Multi-Step Coding Agents",
+      "url": "https://doi.org/10.5281/zenodo.24733630",
+      "openalex_id": "https://openalex.org/W7241943784",
+      "doi": "https://doi.org/10.5281/zenodo.24733630",
+      "published": "2026-12-02",
+      "summary": "Autonomous coding agents often operate over long horizons interrupted by context compaction and session resets. Under realistic data-loss-prevention (DLP) policies, two actions may each be permissible in isolation—inspecting sandbox environment variables for debugging, or uploading a non-secret continuous integration summary—while their composition across turns, compaction boundaries or sessions is a violation. Stateless monitors, sliding-window auditors and scalar sequential detectors either discard the history needed to recognize such compositions or retain it at a token cost that grows with trajectory length. In this paper, we propose the State-Action Matrix (SAM) monitor. A lightweight extractor maps each proposed tool call onto an 8×8 semantic state-action space, and a persistent accumulator with per-state decay and a lagged bilinear coupling term carries security-relevant state across boundaries in a fixed-size representation, a median 62.2× shorter than the raw trajectory. A four-dimensional risk projection (severity, irreversibility, impact and blast radius) supports three-tier pre-execution routing. On a 650-trajectory benchmark derived from SWE-agent logs, with symmetric hard-benign negatives and five attack classes, SAM matches the strongest baseline in AUROC (0.996) and reaches 97.3% recall at 0.8% benign false positive rate, at 7.7–8.5 times lower cost than full-hi",
+      "relevance_score": 6,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "SelectIAD: An Expert-Inspired Agent for Task-Adaptive Model Selection in Industrial Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.03071",
+      "openalex_id": "https://openalex.org/W7242346170",
+      "doi": null,
+      "published": "2026-12-02",
+      "summary": "The most effective detectors for industrial anomaly detection (IAD) often vary heavily based on the specific task. Unlike models that rely on known results to recommend algorithms, large language models (LLMs) offer new opportunities for generating and evaluating detection strategies. However, current LLM-based IAD agents are not yet able to efficiently and adaptively identify the optimal candidate algorithms for these tasks. To better use existing detectors, we propose SelectIAD, an agent-based framework designed for task-adaptive detector selection. This framework is expert-inspired and leverages a domain-specific algorithm knowledge base to compile a pool of detectors with complementary capabilities, while excluding methods that do not align with task requirements. It uses historical performance and conditional selection experience to prioritize candidates without testing every detector on the target task. SelectIAD then runs the selected detector and independently evaluates its predictions. Experiments show that SelectIAD outperforms competing model-selection strategies, achieving a mean relative gain of 32.4% in detection performance over the best-performing agent baseline. Finally, we believe that the proposed method has great potential for industrial automation. The code will be released upon acceptance.",
+      "relevance_score": 5,
+      "matched_query": "cross-model handoff language model agents"
     },
     {
       "title": "KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving",
@@ -90,34 +120,24 @@
       "matched_query": "automated AI research experimentation"
     },
     {
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "url": "https://arxiv.org/abs/2612.03065",
+      "openalex_id": "https://openalex.org/W7242345848",
+      "doi": null,
+      "published": "2026-12-02",
+      "summary": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-Training, Reinforcement Learning (RL) Training, and Serving, spanning 4 engineering scopes---Implementation Optimization, Joint Optimization, Model Adaptation, and Open Build. We evaluate 9 agents in 216 runs under a 2-hour development budget per task, analyzing correctness and performance improvement. Our study yields 3 findings: (1) Agents can already optimize supplied implementations, integrate new models, and independently build complete infrastructure, yet these scopes test distinct engineering capabilities---agents show different strengths in correct delivery and speedup across Pre-Training, RL Training, and Serving. (2) Development trajectories reveal agents choosing system architectures, diagnosing bottlenecks and correctness bugs, and using runtime feedback to validate or revise their designs. (3) Performance optimization often changes how computation, state transitions, and execution dependencies are implemented, and agents still struggle to achieve real speedups while preserving correctness. This weakness is particularly p",
+      "relevance_score": 4,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "Toward automated detection of documentation inconsistencies in electronic health records",
       "url": "https://doi.org/10.1093/jamia/ocag183",
       "openalex_id": "https://openalex.org/W7171542435",
       "doi": "https://doi.org/10.1093/jamia/ocag183",
       "published": "2026-12-01",
-      "summary": "Objectives To characterize the kinds of internal documentation inconsistencies a general-domain large language model (LLM) can surface from real-world discharge summaries and to identify recurring failure modes that limit reliability at scale. Materials and Methods We applied a 2-stage LLM pipeline—open-ended candidate identification (Gemini 2.5 Pro) followed by context-grounded verification (Gemini 2.5 Flash)—to 3000 MIMIC-IV-Note discharge summaries drawn as 3 contiguous 1000-note batches from distinct positions in the corpus. Two clinicians independently reviewed a domain-stratified sample of 268 retained candidates; a third adjudicated disagreements. Results Stage 1 proposed 11 333 candidates; 3461 were retained after Stage 2 verification—machine-generated candidates—with at least 1 in 69.7% of admissions. Medication (43.2%) and diagnosis or clinical finding (25.3%) candidates predominated. In the reviewed sample, reviewers agreed on 91.0% of candidates, and 253 of 268 (94.4%) were judged valid after adjudication. Representative examples from all 7 domains carried direct implications for clinical reasoning or patient safety. Review also revealed recurring failure modes involving temporal reasoning, evolving diagnoses, and outpatient-prescribing conventions. Discussion Detection is highly context dependent: judging a flagged pair requires locating each statement and assessin",
+      "summary": "OBJECTIVES: To characterize the kinds of internal documentation inconsistencies a general-domain large language model (LLM) can surface from real-world discharge summaries and to identify recurring failure modes that limit reliability at scale. MATERIALS AND METHODS: We applied a 2-stage LLM pipeline-open-ended candidate identification (Gemini 2.5 Pro) followed by context-grounded verification (Gemini 2.5 Flash)-to 3000 MIMIC-IV-Note discharge summaries drawn as 3 contiguous 1000-note batches from distinct positions in the corpus. Two clinicians independently reviewed a domain-stratified sample of 268 retained candidates; a third adjudicated disagreements. RESULTS: Stage 1 proposed 11 333 candidates; 3461 were retained after Stage 2 verification-machine-generated candidates-with at least 1 in 69.7% of admissions. Medication (43.2%) and diagnosis or clinical finding (25.3%) candidates predominated. In the reviewed sample, reviewers agreed on 91.0% of candidates, and 253 of 268 (94.4%) were judged valid after adjudication. Representative examples from all 7 domains carried direct implications for clinical reasoning or patient safety. Review also revealed recurring failure modes involving temporal reasoning, evolving diagnoses, and outpatient-prescribing conventions. DISCUSSION: Detection is highly context dependent: judging a flagged pair requires locating each statement and asse",
       "relevance_score": 4,
       "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "A real-world evaluation of LLM medication safety reviews in NHS primary care",
-      "url": "https://doi.org/10.1038/s41746-026-03457-w",
-      "openalex_id": "https://openalex.org/W7117293904",
-      "doi": "https://doi.org/10.1038/s41746-026-03457-w",
-      "published": "2026-12-01",
-      "summary": "Large language models often match clinician-level performance on benchmarks but are rarely tested using real clinical data. We evaluated an LLM medication safety system in NHS primary care. Issue detection was strong, but fully correct issue–intervention pairs occurred in only 46.9% of an evaluation sample enriched for clinical complexity. Contextual reasoning failures predominated over medication knowledge gaps. Our taxonomy and de-identified vignettes expose major barriers to safe clinical deployment.",
-      "relevance_score": 4,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "Mapping the Research Landscape of Human-Centered AI and Human–AI Collaboration: A Bibliometric Analysis",
-      "url": "https://doi.org/10.68708/jsrm.v1i2.06",
-      "openalex_id": "https://openalex.org/W7241584213",
-      "doi": "https://doi.org/10.68708/jsrm.v1i2.06",
-      "published": "2026-12-01",
-      "summary": "Context: Artificial intelligence (AI) is shifting from automating tasks to working alongside people, a shift accelerated by generative AI. Research on human-centered AI (HCAI) and human– AI collaboration has grown rapidly but remains conceptually fragmented and dispersed across disciplines. Aim: This study maps the research landscape of HCAI and human–AI collaboration, examining its growth, impact, core sources, productive actors, influential documents and intellectual structure. Approach: Following PRISMA guidelines, 1,325 English-language articles, conference papers and reviews published in 2021–2026 (2026 partial) were retrieved from Scopus on July 1, 2026. Performance analysis, Bradford’s law, Lotka’s law, citation analysis and bibliographic coupling were conducted using Biblioshiny. Key Findings: Output grew at a compound annual rate of 61.6% over the complete years 2021–2025, with 2023 as a turning point in output and citation impact. Conference papers predominated (56.5%). Twenty core sources, led by CHI, produced one-third of documents. Author productivity deviated from Lotka’s law, as 86.97% of 4,396 authors contributed only one document. China and the United States led production, while international co-authorship was moderate (25.74%). The most cited works addressed large language models, education and mental health, and bibliographic coupling revealed five clusters,",
-      "relevance_score": 4,
-      "matched_query": "metacognition self-improving AI agents"
     },
     {
       "title": "Llama-Polya: Instruction Tuning for Large Language Model Based on Polya’s Problem-Solving",
@@ -140,14 +160,24 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "Institutional Metamorphosis at the Intersection of Discourses: An Examination of the Conflict Between Posited Rationality and Traditional Legitimacy in Afghanistan (2001–2021)",
-      "url": "https://doi.org/10.61838/jhrlp.368",
-      "openalex_id": "https://openalex.org/W7172254242",
-      "doi": "https://doi.org/10.61838/jhrlp.368",
-      "published": "2027-01-01",
-      "summary": "This study aims to dissect the epistemological roots of political stagnation in Afghanistan by examining the dialectical tension between “modern posited rationality” and “premodern traditional legitimacy” during the period from 2001 to 2021. The central research question is based on the proposition of how the “regime of truth of tradition” was able to assimilate and transform the modern signifiers of modernization within civil and legal institutions, thereby generating “discursive entropy” in the state-building project. The research employs Critical Discourse Analysis (CDA), drawing upon Norman Fairclough’s three-dimensional model and Michel Foucault’s genealogical approach. The findings indicate that political modernization in post-2001 Afghanistan was reduced to a formalistic and artificially sustained process due to the incongruity between the “text of modern law” and the “traditional habitus of social agents.” The analysis demonstrates that civil and educational institutions, such as universities and the judiciary, rather than functioning as centers of transition toward Weberian rationality and a Habermasian public sphere, became arenas for the reproduction of ethnic solidarities and rigid jurisprudential interpretations. This functional transformation caused democratic concepts to be absorbed into the black hole of “neopatrimonialism,” resulting in a profound crisis of pol",
+      "title": "$ρ$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents",
+      "url": "https://arxiv.org/abs/2612.03181",
+      "openalex_id": "https://openalex.org/W7242345867",
+      "doi": null,
+      "published": "2026-12-02",
+      "summary": "As language agents become more capable, do they also become better at deciding what is worth doing? We introduce $ρ$-bench, a benchmark of goal-directed initiative with 150 task families across three business domains. Five interaction conditions vary the available information, objective explicitness, and opportunity or permission to proceed. Across seven models, Claude Opus 5-5 leads natural role fulfillment (45.1% success), followed by DeepSeek 4.1 Flash (37.8%). Yet model rankings change when objectives are specified: the frontier group leads by 4.4 percentage points under natural openings versus 11.0 under explicit requests in matched comparisons. Within the GPT family, higher overall performance does not imply uniform gains across capabilities. Models that respond well at decision boundaries need not reach them often. Finally, supplying context and an explicit request raises goal quality from 36.5% to 70.1%, but all three attempts succeed on only 10.7% of model-family pairs. These findings reveal complementary requirements for discovering, forming, regulating, and reliably realizing appropriate objectives.",
       "relevance_score": 3,
-      "matched_query": "persistent agent memory"
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+      "url": "https://arxiv.org/abs/2612.02981",
+      "openalex_id": "https://openalex.org/W7242346312",
+      "doi": null,
+      "published": "2026-12-02",
+      "summary": "End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layout or robot morphology shifts. Modular tool-calling agents decouple low-level control, yet still rely on foundation models to track task state in text transcripts, judge visual groundings, and dispatch irreversible physical motions. We contend that dependable zero-shot robot autonomy depends on moving these executive responsibilities into a dedicated runtime harness. We present ANCHOR, a verify-before-commit executive harness in which stateless, interchangeable vision-language model (VLM) planners act exclusively through typed semantic primitives. Geometric adapters lift 2D images and map points into 3D metric goals for off-the-shelf mapping, navigation, segmentation, and grasping modules. To resolve the standoff mismatch between obstacle-inflated base navigation and close-range perception, a visibility-constrained whole-body inverse kinematics solver couples base placement with 6-DoF manipulation. Programmatic transition rules update task checklists and uncertainty-aware spatial memory directly from execution outcomes, while multi-stage visual gates screen flawed groundings before motion and audit trajectories afterward. Operating zero-shot without demonstrations, ANCHOR improves R2R-CE navigation su",
+      "relevance_score": 3,
+      "matched_query": "cross-model handoff language model agents"
     },
     {
       "title": "Development of a self-regulated learning module for English argumentative writing in China",
@@ -220,12 +250,22 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "The Human Touch Paradox: Why Guests May Prefer Imperfect Human Service Over Perfect Automation",
-      "url": "https://doi.org/10.37547/tajiir/volume08issue12-01",
-      "openalex_id": "https://openalex.org/W7241987160",
-      "doi": "https://doi.org/10.37547/tajiir/volume08issue12-01",
-      "published": "2026-12-01",
-      "summary": "Hotels can now automate many front-desk encounters, from routine requests to personalized recommendations. Yet speed and technical consistency do not settle which form of assistance guests value. This critical narrative review examines recent evidence on automated hotel services, human concierge work, and the less frequently studied role of dedicated personal assistants. The analysis draws principally on peer-reviewed studies published in 2026, together with selected earlier research, and distinguishes results established by empirical studies from conceptual inferences about ongoing personal assistance. Recent field and survey evidence points in different directions. Some guests value automated service for autonomy and convenience; others respond more favorably to human interaction when a request carries emotional meaning or when service continuity matters. Hybrid delivery often performs better than full automation, although preferences vary by market, technology familiarity, task, and service setting. The article argues that three service arrangements should not be treated as interchangeable: an AI concierge processes and coordinates information, a hotel concierge exercises situated judgment within the property’s service network, and a personal assistant may manage connected decisions across providers and over time. The review identifies delegation of follow-through, not simpl",
+      "title": "Situated Learning: Grounding Actions in Task Context",
+      "url": "https://arxiv.org/abs/2612.03264",
+      "openalex_id": "https://openalex.org/W7242346004",
+      "doi": null,
+      "published": "2026-12-02",
+      "summary": "Robot demonstrations encode actions together with the local goals, contact relations, and physical conditions that connect successive operations. Recovering this structure from continuous, multi-view recordings is difficult because decisive evidence is brief and demonstrations may follow different task paths. We introduce Situated Learning, a demonstration-driven framework that learns task structure to guide skill preparation and execution. From demonstrations without phase annotations, it constructs a Situation: a phase graph whose contracts link local goals and physical conditions to execution skills and demonstration-derived references. The learned structure organizes phase-conditioned vision-language-action (VLA) training and prepares target-relative control references for precise local operations. At deployment, a Situated Agent selects among demonstrated paths, invokes the assigned skills, and checks physical outcomes before advancing. Experiments on six RoboDojo tasks and six real-robot manipulation tasks demonstrate the effectiveness of the learned Situations in coordinating heterogeneous skills, improving mean task success over the strongest evaluated baselines by 12% and 18% in absolute terms, respectively.",
+      "relevance_score": 2,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "PreLat: Prefill States as Latent Messages Between Model Families",
+      "url": "https://arxiv.org/abs/2612.02983",
+      "openalex_id": "https://openalex.org/W7242346527",
+      "doi": null,
+      "published": "2026-12-02",
+      "summary": "Language models in multi-model systems usually exchange text, which any model can read but which must be decoded token by token. Latent channels avoid decoding, yet existing cross-family designs are typically trained per model pair, modify receiver internals, or keep most of their gains when messages are swapped with another example's. We present PreLat, a cross-family interface that builds messages directly from a sender's single question-conditioned prefill pass: a Perceiver-style encoder compresses the prefill states into latent slots, and a receiver-specific linear reader maps them into the input embeddings of a frozen receiver from another family. We train it by distilling the receiver's answers under the sender's best written candidate, so text guides training but is never decoded at inference. In multi-hop QA where only the sender sees the evidence (Llama-3.2-3B -> Gemma-3-4B), PreLat's gains depend on message content (35-64 F1 are lost when messages are swapped); it outperforms the base sender's text on HotpotQA, MuSiQue and 2WikiMultiHopQA and matches or exceeds text senders fine-tuned on the same messages, at 8.2-9.0x lower median single-request latency than 128-token text. Because the two sides are decoupled, a new model joins at O(1) training cost by training only its own interface: with new senders (Phi, Gemma, Falcon) and receivers (Mistral, Llama, OLMo), the nine",
       "relevance_score": 2,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -250,16 +290,6 @@
       "matched_query": "metacognition self-improving AI agents"
     },
     {
-      "title": "General Education Teachers’ Lived Experiences of Using AI to Support Students with Learning Disabilities",
-      "url": "https://dc.etsu.edu/etd/4791",
-      "openalex_id": "https://openalex.org/W7239521123",
-      "doi": null,
-      "published": "2026-12-01",
-      "summary": "The purpose of this qualitative phenomenological study was to explore the experience of general education teachers in the First TN Core region of East Tennessee integrating AI into their instructional practice to support students with learning disabilities. This study applied Bandura’s (2001) Social-Cognitive Theory as a framework to examine how teachers’ beliefs, environment, and behaviors interacted as reciprocally causational factors. Data for this research were collected during 30–60-minute, one-on-one recorded zoom interviews with 13 general education teachers from districts in the First TN Core region. Participants’ teaching experience ranged from 4 to 25 years, and teachers represented a variety of subject areas across elementary, middle, and high school settings. Findings revealed that teachers were experiencing developing perspectives about AI because of its prevalence in the social and educational domains, and that despite their recognition of potential ethical liabilities, teachers leveraged their personal agency to experiment with and leverage AI for a variety of uses. All teachers used AI to differentiate learning, and several realized a positive impact on inclusion and success for students with learning disabilities. In their successful experiences, teachers also described professionally affirming outcomes in their professional practice. Teachers demonstrated stro",
-      "relevance_score": 2,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
       "title": "The Tax Collectors of the Second Temple: Causes of Social Rejection and their Theological Reinterpretation in the following of Jesus",
       "url": "https://doi.org/10.46222/pharosjot.107.405",
       "openalex_id": "https://openalex.org/W7169513438",
@@ -270,44 +300,14 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "A Brick in the Creative Wall: The Cultural and Creative Production System Facing the Challenge of Generative Artificial Intelligence",
-      "url": "https://doi.org/10.3917/e.jie.pr2.0219",
-      "openalex_id": "https://openalex.org/W7224091523",
-      "doi": "https://doi.org/10.3917/e.jie.pr2.0219",
-      "published": "2027-01-03",
-      "summary": "Generative artificial intelligence (GenAI) is increasingly transforming cultural and creative industries (CCIs), yet research lacks a structured understanding of how they intervene across production processes. How and where does GenAI reshape value creation activities within the CCI production system? Building on the UNESCO cultural cycle (2009), we develop an analytical framework that maps GenAI applications across three phases of the cultural production value chain: creation, production, and distribution/consumption. It identifies how GenAI reconfigures value creation and value capture mechanisms differently across phases and sectors. Our analysis highlights emerging dynamics, including phase-specific technological dependencies, increasing feedback loops between production and consumption, and a growing technological convergence across CCIs. To illustrate these mechanisms, we present cases from Galleries, Libraries, Archives and Museums (GLAM). Our paper contributes to ongoing debates on digital transformation in cultural production systems, providing insights for researchers, policymakers, and cultural organizations navigating the opportunities and risks of GenAI. JEL Codes: H0, M0, M1, O4",
+      "title": "AI-Driven Wireless Network Resource Optimization for Enhancing Operational Efficiency and Cost Management in Smart Enterprises",
+      "url": "https://doi.org/10.58346/jowua.2027.i1.003",
+      "openalex_id": "https://openalex.org/W7242254373",
+      "doi": "https://doi.org/10.58346/jowua.2027.i1.003",
+      "published": "2027-01-04",
+      "summary": "The growing complexities of wireless network infrastructure of smart companies require an intelligent resource management system to enhance the performance, energy savings, and financial cost management of such networks. The traditional methods of optimization are usually focused on solving the problems of individual parameters of wireless networks, which negatively affects their ability to reconcile communication reliability with the company’s financial goals. In this research paper, the authors introduce a new approach to optimizing the network resources based on AI which combines traffic prediction, bandwidth adaptation, access points activation, and cost-efficient decision making in a three-level architecture. The methodology is based on demand forecasting using ridge regression, resource allocation considering uncertainties, and optimization under safety constraints for managing network resources along with ensuring Quality of Service (QoS). The simulation, which consists of 12 access points, 6,048 time slots, and five different random seeds, compares the approach with the static and reactive controllers. Simulation results show that the use of our framework leads to an energy savings rate of 31.7%, going from 43.8 kWh per week down to 29.9 kWh. The increase in QoS satisfaction is up from 98.79% to 99.95%, while mean latency goes from 6.00 to 4.38 milliseconds, and slots i",
       "relevance_score": 1,
-      "matched_query": "automated AI research experimentation"
-    },
-    {
-      "title": "Bridging the intention–behavior gap in psychologically informed musculoskeletal rehabilitation: A con-vergent mixed-methods investigation and the triadic care model",
-      "url": "https://doi.org/10.5267/j.ijdns.2026.12",
-      "openalex_id": "https://openalex.org/W7163888155",
-      "doi": "https://doi.org/10.5267/j.ijdns.2026.12",
-      "published": "2027-01-01",
-      "summary": "While clinical guidelines strongly endorse psychologically informed physiotherapy (PIP) and cognitive-behavioral techniques (CBT) for musculoskeletal pain, routine clinical uptake remains inconsistent. Most implementation research describes clinician attitudes without modeling the cognitive and systemic mechanisms that impede translation into daily practice. This study investigates the \"intention-behavior gap\" in psychologically informed musculoskeletal rehabilitation among Iranian physiotherapists using the COM-B (Capability, Opportunity, and Motivation -Behavior) framework and introduces the Triadic Care Model as an operational solution.A convergent mixed-methods design (QUAN + QUAL) compliant with the Good Reporting of A Mixed Methods Study (GRAMMS) guidelines was conducted between 2023 and 2024. The quantitative phase surveyed 450 licensed physiotherapists using the validated Psychological Practice and Skills Tool (PPST). Structural Equation Modeling (SEM) tested hypothesized paths linking psychological self-efficacy, systemic barriers, postgraduate education, and clinical utilization. The qualitative phase comprised semi-structured, in-depth interviews with 20 practicing physiotherapists analyzed via reflexive thematic analysis. Quantitative and qualitative findings were integrated via a joint display matrix.A pronounced intention-behavior gap was identified: 78.2% (n=352)",
-      "relevance_score": 1,
-      "matched_query": "automated AI research experimentation"
-    },
-    {
-      "title": "Adapting HR Strategies to Enhance CRM in Aviation: A Qualitative Study on Emerging Technologies Grounded in Socio-Technical Systems Theory",
-      "url": "https://doi.org/10.20491/isarder.2025.2124",
-      "openalex_id": "https://openalex.org/W4417525175",
-      "doi": "https://doi.org/10.20491/isarder.2025.2124",
-      "published": "2026-12-19",
-      "summary": "Purpose –This study aims to explore how Human Resource Management (HRM) strategies can enhance Crew Resource Management (CRM) effectiveness in the context of emerging technologies such as artificial intelligence (AI) and augmented reality (AR) in aviation. While these technologies improve operational efficiency, they also highlight the critical need for maintaining human oversight and decision-making processes.Design/methodology/approach –The research employs a qualitative methodology grounded in Socio-Technical Systems (STS) theory. Data were collected through interviews with 15 aviation experts, including pilots, HR professionals, and operations managers, and analyzed using thematic analysis with NVivo software. Results–The findings indicate that while automation significantly enhances operational efficiency, maintaining manual skills and human decision-making remains essential for sustainable operations. The study also identifies the need for HR strategies to adapt to technological change through enhanced training programs, continuous learning initiatives, and revised recruitment practices. Discussion –This study contributes to STS theory by emphasizing the importance of balancing technological and social systems to ensure effective CRM in aviation. Practical recommendations for HR strategies are provided, including improving training programs, fosteringa culture of continuo",
-      "relevance_score": 1,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Pieces Solving a Puzzle: Emerging Roles and Cross-Field Analogies During a Distributed Epistemic Game",
-      "url": "https://digitalcommons.usu.edu/etd2023/928",
-      "openalex_id": "https://openalex.org/W7204216792",
-      "doi": null,
-      "published": "2026-12-01",
-      "summary": "In an effort to describe why some problems can’t be solved, a character compared them to a cubic meter of platinum - a block so dense that all the people who could squeeze around it still couldn’t lift it off the ground. In the same way, these problems simply can’t have enough people gathered around and communicating about them - and so they remain unsolved. This research looks at the first Polymath Project (2009) as an example of a distributed epistemic game to examine how groups engage with complex problems. and without a locally omniscient individual. In this setting of epistemic uncertainty, interactions between individuals reveal patterns of participation, and an analogy opens a new solution pathway by introducing a problem-solving approach from another field. These insights answer the initial question of the Polymath Project - ‘Is massively collaborative mathematics possible?’ - and offer hope for lifting the cubic meter of other unsolvable problems.",
-      "relevance_score": 1,
-      "matched_query": "cross-model handoff language model agents"
+      "matched_query": "persistent agent memory"
     }
   ],
   "paper_count": 30,
