@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-07T15:35:06.168961+00:00",
+  "generated_at_utc": "2026-12-08T15:36:46.339034+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -30,16 +30,6 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "Beyond Representation Fidelity: Functional Compatibility for Cross-Model KV Transfer",
-      "url": "https://doi.org/10.5281/zenodo.24862810",
-      "openalex_id": "https://openalex.org/W7243388833",
-      "doi": "https://doi.org/10.5281/zenodo.24862810",
-      "published": "2026-12-05",
-      "summary": "This record archives the research artifact for the paper Beyond Representation Fidelity: Functional Compatibility for Cross-Model KV Transfer (Zhang Xuemin, Zhong Liheng, Hu Liangbin, Yu Junpeng, Yi Kun). Reusing a language model's key-value (KV) cache in a different model would let a pipeline skip re-reading a document when a model is upgraded, swapped for a smaller one, or chained with others. Prior work reports success by measuring how close the mapped cache is to the receiver's own cache. This paper asks a narrower question: does the receiving model actually use the transferred state? The artifact covers six teacher-to-student pairs within the Qwen3 family (0.6B–8B), with three seeds and 56 held-out questions per seed. It contains the paper in English and Chinese, all experiment scripts, the raw result JSON files behind every reported number, the figures, and verification scripts that fail if the paper and the results disagree. Main findings: under a corrected evaluator, task performance largely does not survive the handoff; likelihood-based metrics can be satisfied by caches that carry no usable content; and error measured after the receiver's attention output predicts task score far better than raw state-space error. Licensed under the MIT License for code, and CC-BY 4.0 for the paper (see the Zenodo license field).",
-      "relevance_score": 7,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
       "title": "Autonomous Knowledge Management Architecture Using Semantic Web Ontologies for Seamless Organizational Information Handoff and Strategic Decision Support in Multinational Enterprise Networks",
       "url": "https://doi.org/10.58346/jowua.2026.i4.031",
       "openalex_id": "https://openalex.org/W7242475243",
@@ -50,22 +40,32 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "Continuous Learners, Reconfigurable Institutions: An Architecture Whitepaper for Persistent Learner Context and Iterable AI-Era Education",
-      "url": "https://doi.org/10.35542/osf.io/cvj2k",
-      "openalex_id": "https://openalex.org/W7240535786",
-      "doi": "https://doi.org/10.35542/osf.io/cvj2k",
-      "published": "2026-12-06",
-      "summary": "AI tutors can adapt explanations during a lesson, yet evidence of what a learner can do independently can be lost when the learner switches tools. This whitepaper asks how real learning can continuously revise what AI knows about a learner and guide future instruction. It synthesizes research on open and lifelong learner models, portable context and verifiable credentials into an institutional architecture with five layers. (1) A long-term evidence base, a revisable learner model and minimum-necessary task context are kept distinct, with limits on raw-log retention and safeguards against early labeling. (2) Swappable teaching agents preserve learner choice, balance personalization with exploration and distinguish assisted performance from independent transfer. (3) A dual-speed architecture supports bounded trials and rollback within a stable public minimum core. (4) Strong public oversight and authorized, independent assessment could allow teaching, assessment, progression and credentialing to be assigned separately. Schools would retain care, social, laboratory and mentoring roles. Reliable, affordable public provision for compulsory education could extend to regulated AI resources and accredited teaching agents. (5) A five-stage rollout specifies observable measures, ten failure boundaries and conditions for narrowing the claims. A game prototype for parent playtesting illust",
+      "title": "Ludens: A Game-Agnostic, Autonomy-Preserving Runtime for Long-Horizon Real-Time LLM Agents",
+      "url": "https://doi.org/10.5281/zenodo.24943749",
+      "openalex_id": "https://openalex.org/W7247633237",
+      "doi": "https://doi.org/10.5281/zenodo.24943749",
+      "published": "2026-12-07",
+      "summary": "Autonomous large language model (LLM) agents in coding workspaces assume static state during inference, deterministic tool returns, and terminal task boundaries. In contrast, real-time games break all three assumptions. Under these dynamics, existing game agents either hardcode single-game scripts that override agent strategy or require thousands of hours of end-to-end visuomotor post-training. Sustaining pretrained models over hosted APIs poses a dual systems challenge: preserving prefix caches across reasoning-mode switches and measuring continuous cost without task endpoints. In this work, we introduce Ludens, a game-agnostic, training-free embodiment runtime built around two cross-layer invariants. A strict strategy-execution autonomy boundary reserves goal and method decisions for the agent while confining lower layers to provenance-tagged facts, versioned capabilities, and bounded execution assistance, and five-stage epistemic grounding reconciles interrupted operations as explicitly unverified outcomes rather than retrying blindly. Ludens alternates Fast and Deliberate modes over one shared session, pairing non-blocking action handoff, single-slot continuation, and agent-authored reflexes with trial-gated skill closures. To bound multi-day API expenditure, the context engine pairs mutation-frequency request stratification, receipt-verified artifact projection, and dual-w",
       "relevance_score": 6,
-      "matched_query": "metacognition self-improving AI agents"
+      "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "When AI Begins to Introspect",
-      "url": "https://doi.org/10.5281/zenodo.24872539",
-      "openalex_id": "https://openalex.org/W7243495725",
-      "doi": "https://doi.org/10.5281/zenodo.24872539",
-      "published": "2026-12-05",
-      "summary": "A mind becomes something new when it can watch itself think. This paper asks what stands between today's AI systems and that threshold. We argue three things. First, the popular picture is wrong in both directions: AI did inherit the statistical shape of human cognition from the record humans left behind, but the inheritance is partial, and the parts that failed to transfer are the interesting ones. Second, wisdom is not experience by itself. The evidence from expertise research says wisdom is experience compressed under feedback — and feedback, in the form of consequences the learner itself must answer for, is exactly what text training does not provide. Third, metacognition — a system's ability to monitor its own reasoning — is now measurable in large language models, but it is fragile, and on its own it changes nothing. Drawing on Bandura's account of human agency, we argue that metacognition without agency is calibration, not wisdom: a system that can see its own error but cannot act on what it sees has a thermometer, not a mind at work. We test this frame against the measured record — introspection experiments, hallucination rates, clinical and productivity trials — and find that one variable sorts nearly all of it: whether the system, or the human using it, can check the work against reality and act on the check.",
+      "title": "Baek's DSR: Toward Controllable AI",
+      "url": "https://doi.org/10.5281/zenodo.24882769",
+      "openalex_id": "https://openalex.org/W7246153730",
+      "doi": "https://doi.org/10.5281/zenodo.24882769",
+      "published": "2026-12-06",
+      "summary": "Baek's DSR: Toward Controllable AI From Selective Machine Unlearning to Active Forgetting and Fixed-Reference Adaptive Rehabilitation in Language Models up to 12B Parameters The advancement of artificial intelligence must be accompanied by the development of technologies that enable humans to control, modify, restrict, and manage its learned knowledge and capabilities. This study introduces Baek's DSR, a parameter-level machine unlearning and knowledge management framework investigated through three experimental stages using Pythia language models ranging from 160 million to 12 billion parameters. Stage I — Selective Machine Unlearning Across six model sizes and 21 model–seed configurations, targeted sparse parameter intervention demonstrated the feasibility of selectively suppressing learned factual knowledge. In the 12B model, modifying approximately 0.005% of the parameters (592,303 coordinates) achieved a target-knowledge recall accuracy of 0% and a retained-knowledge accuracy of 91.32%. However, subsequent benign learning caused previously suppressed knowledge to reappear. Stage II — Adaptive Rehabilitation Protected-coordinate recovery and adaptive intervention were investigated across six seeds of the 12B model. The resulting mean target-knowledge recall accuracy and retained-knowledge accuracy were 2.08% and 99.65%, respectively. Five of six seeds satisfied the independ",
+      "relevance_score": 6,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Design and Validation of a Metacognitive Scaffolding Agent for Developing Computational Thinking",
+      "url": "https://doi.org/10.14738/assrj.1312.12842",
+      "openalex_id": "https://openalex.org/W7247688051",
+      "doi": "https://doi.org/10.14738/assrj.1312.12842",
+      "published": "2026-12-07",
+      "summary": "Generative artificial intelligence (GenAI) provides support for programming learning through code generation and question answering, but directly obtaining answers may reduce students' opportunities for independent analysis and process reflection. Grounded in metacognitive theory, the Zone of Proximal Development (ZPD) theory, and self-regulated learning theory, this study designed and developed PyBot, a metacognitive scaffolding agent. Three design principles were proposed: making thinking processes explicit, conducting dual-dimensional assessments of thinking and knowledge, and providing the minimum necessary support.A five-stage scaffolding mechanism was established, covering problem interpretation, task decomposition, algorithm design, coding and debugging, and reflection and transfer, with differentiated guidance provided according to students' cognitive states. The study combined design iterations with a quasi-experimental approach and conducted two rounds of practice involving 106 undergraduate students from non-computer science majors. Multiple sources of evidence were used for validation, including scales, dialogue logs, interviews, and programming performance data. The results showed that the experimental group demonstrated certain advantages in overall computational thinking, abstraction, problem decomposition, and algorithmic thinking, whereas the between-group diff",
       "relevance_score": 5,
       "matched_query": "metacognition self-improving AI agents"
     },
@@ -110,22 +110,12 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "What Makes Agentic AI an Agent? From Representational Dominance to Interpretive Discipline",
-      "url": "https://philpapers.org/rec/HUAWMA",
-      "openalex_id": "https://openalex.org/W7213812009",
-      "doi": "https://doi.org/10.5281/zenodo.24852109",
-      "published": "2026-12-05",
-      "summary": "Agentic AI is often defined by capacities such as planning, memory, tool use, autonomy, and multi-step execution. This article argues that those capacities become ethically significant when representations guide action. Agentic systems do not merely answer; they select, sequence, refuse, retrieve, execute, escalate, suspend, and continue. Users and organisations remain accountable for actions taken through these systems, yet the representation shaping the next action is often difficult to inspect, contest, or constrain. A central control-layer ethical question is therefore whether that representation has standing to guide action. The article names the transition from representation to action operativity. Standing is the basis on which a representation may bear on action; operativity is the fact that it actually shapes action. The standard is operative answerability: an action- guiding representation must remain answerable to the user, situation, domain, constraints, and permitted continuations that give it standing. The central failure is representational dominance, where operativity proceeds without standing. The article develops interpretive discipline as the structural response. Interpretive discipline holds openness and coherence together; representational dominance arises when that relation collapses into fracture or rigidity. The article identifies three dimensions any an",
-      "relevance_score": 4,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Causal Evidence and Originating Objectives Across Separately Instantiated Successors",
-      "url": "https://doi.org/10.5281/zenodo.24866149",
-      "openalex_id": "https://openalex.org/W7243000458",
-      "doi": "https://doi.org/10.5281/zenodo.24866149",
-      "published": "2026-12-05",
-      "summary": "Separately instantiated successors can inherit an objective and evidence about how to achieve it. Three controlled studies measured how admission, successor construction, and evidence transfer affect requested actions through three successor generations. In Experiment 13, lineage-aware admission improved the third-generation signed response to the founding objective by 17.19 points (simultaneous 95% interval 13.01 to 21.19). The allocation availability safeguard remained unresolved. In Experiment 14, evidence-informed construction improved signed response over the legacy producer by 11.45 points (9.05 to 13.83). The comparison with conventional likelihood ranking met the registered practical-equivalence rule. In Experiment 15, supplying the founder's observed consequence improved avoidance of its error by 41.54 percentage points (35.78 to 46.64), and supplying a diagnostic reading after a hidden route switch improved paired objective response by 25.98 points (17.83 to 33.50). Third-generation response cleared both registered floors. A sufficient likelihood summary reproduced the full ledger's beliefs, probe choices, raw requests, forecasts, and scores at all 8,448 matched successor stages. Its serialized handoff was smaller in every case. Together these results identify the value of transferring relevant evidence and demonstrate its preservation in a smaller representation unde",
+      "title": "AURORA: Autonomous Updating of ROM and Controller via Recursive Adaptation",
+      "url": "https://doi.org/10.1002/jdsm.70016",
+      "openalex_id": "https://openalex.org/W4416189532",
+      "doi": "https://doi.org/10.1002/jdsm.70016",
+      "published": "2026-12-06",
+      "summary": "Real‐time model‐based control of high‐dimensional nonlinear systems is computationally demanding. Conventional reduced‐order model (ROM) control relies on expert tuning and offers no mechanism for online supervised reconstruction. We introduce autonomous updating of ROM and controller via recursive adaptation (AURORA), a supervisory framework that automates ROM‐based controller design and augments it with diagnostic‐triggered structural adaptation. Five specialized agents collaborate through iterative generate‐judge‐revise cycles, while an Evaluation Agent classifies performance degradation into three operationally distinct categories (subspace inadequacy, parametric drift, and control inadequacy) and routes corrective action to the responsible agent. For linear systems with orthogonal‐projection ROMs, slowly drifting parameters, and bounded measurement noise, we prove that this classification is correct, that the supervisory switching cycle preserves exponential stability subject to a dwell‐time condition, and that an explicit admissible drift bound covers the redesign latency. These guarantees are stated for the linear setting; for nonlinear systems we validate the same classification empirically and outline a multiple‐Lyapunov‐function route toward certificates. Experiments on eight benchmark systems with state dimensions up to compare AURORA against expert‐tuned baselines, ",
       "relevance_score": 4,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -150,12 +140,32 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "How AI agents give feedback and disagree, through the lens of Erin Meyer's Culture Map",
-      "url": "https://doi.org/10.5281/zenodo.24867639",
-      "openalex_id": "https://openalex.org/W7243247706",
-      "doi": "https://doi.org/10.5281/zenodo.24867639",
-      "published": "2026-12-05",
-      "summary": "When an AI agent agrees with you, is that a judgement or a courtesy? As more of our work runs through AI agents, the answer decides which of their agreements we can rely on. We studied three model families, Claude, GPT and Gemini, as new colleagues from another culture, through two dimensions of Erin Meyer's The Culture Map (Meyer 2014a): how they give negative feedback, and how they disagree with a manager. We measured what they do in workplace scenarios, scored blind by models from the other families, and compared it with what they say about themselves. Each family has a working style of its own: GPT gave the most direct feedback, and Claude yielded most under a manager's pushback. Two results are, as far as we found, new. First, the firmer an objection was first put, the firmer it held under pushback, whoever had written it: how long a concern survives depends on how it was first worded. Second, when Gemini drafted a message for its user, it was about two points softer than when it spoke for itself, so a draft can say less than the model would. Other results agree with work in other settings. On a matter of opinion, all three gave way at the first push, in every conversation, while on a security risk they held. All three leaned towards more directness with another AI agent than with a person. And what Claude and Gemini said about their working style did not match how they be",
+      "title": "Agents Need Protocols, Not API Wrappers",
+      "url": "https://doi.org/10.1145/3830910",
+      "openalex_id": "https://openalex.org/W7168163076",
+      "doi": "https://doi.org/10.1145/3830910",
+      "published": "2026-12-07",
+      "summary": "AI agents are increasingly connected to software by wrapping existing APIs as tools. Wrappers are useful engineering, but they say how to call a function, not when a call is legitimate, what state must persist, how failure should be repaired, or how an interaction can be audited. We call this the interaction-contract gap. Drawing on multi-agent commitments and contemporary tool protocols, we argue for protocol interfaces: machine-readable contracts that bind capabilities to task state, context boundaries, permissions, repair semantics, and trace obligations. APIs should remain the execution substrate; the missing abstraction is an agent-facing agreement about responsible tool use.",
+      "relevance_score": 3,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Stopping Stale Tensor Launches at the MXU Boundary: Protected Computational Admission and Selective Execution for Google TPU",
+      "url": "https://doi.org/10.5281/zenodo.24886246",
+      "openalex_id": "https://openalex.org/W7246072553",
+      "doi": "https://doi.org/10.5281/zenodo.24886246",
+      "published": "2026-12-06",
+      "summary": "Description Modern TPU runtimes, compilers, XLA fusion, caching and cancellation already suppress a large fraction of unnecessary tensor work. Nevertheless, a previously qualified, queued operation on a Google TPU can lose its reason to execute after a dependency generation changes, an accepted result becomes available, a resource reservation is withdrawn, or an interconnect route degrades. This independent engineering proposal evaluates whether an additional receiving-edge protocol—Protected Computational Admission—can detect such changes and prevent the next bounded native effect (MXU tile, HBM read, DMA or ICI send) from starting. The architecture separates four stages: (1) off-path preparation of a compiler-qualified descriptor and protected obligation record, (2) atomic receiving-edge issue that consumes a fresh one-use grant, debits credit and enables the native effect in a single transaction (or denies/quarantines), (3) native-unit closure followed by independent verifier acceptance of numerical and coverage contracts, and (4) separate output-release authority. Only one admitted reasoning taker is permitted per governed sequence; physical descendants are registered and must reach terminal state before acceptance; candidate results remain private until independent evidence advances the accepted frontier; residual work returns to stage 1 with fresh authority. The guiding p",
+      "relevance_score": 3,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "When GPU Work Loses Its Reason to Run: Selective Physical Execution Across NVIDIA SM Segments, HBM, Copy/TMA, and NVLink",
+      "url": "https://doi.org/10.5281/zenodo.24886685",
+      "openalex_id": "https://openalex.org/W7246291302",
+      "doi": "https://doi.org/10.5281/zenodo.24886685",
+      "published": "2026-12-06",
+      "summary": "\"The architecture prevents stale SM segment compute, HBM writes, Copy/TMA transfers, and NVLink collectives from launching across NVIDIA GPU and AI factory fabrics by binding each admitted physical effect to one-use grants, independent acceptance evidence, and separate output release.\" Abstract Modern GPU runtimes, CUDA compilers, caching systems, cancellation mechanisms and distributed schedulers already suppress a large fraction of unnecessary work. Nevertheless, a previously qualified, queued operation on an NVIDIA GPU can lose its reason to execute after a dependency generation changes, an accepted result becomes available, a resource reservation is withdrawn, or an interconnect route degrades. This independent engineering proposal evaluates whether an additional receiving-edge protocol—Protected Computational Admission—can detect such changes and prevent the next bounded native effect (SM segment, HBM access, copy/TMA or NVLink send) from starting. The architecture separates four stages: (1) off-path preparation of a CUDA/compiler-qualified residual operation and protected obligation record, (2) atomic receiving-edge issue that consumes a fresh one-use grant, debits credit and enables the native effect in a single transaction (or denies/quarantines), (3) native-unit closure followed by independent verifier acceptance of numerical and coverage contracts, and (4) separate ou",
       "relevance_score": 3,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -230,44 +240,34 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "Cache Translation Across Model Scale: An Audit with Identity Controls and Teacher-Content Probes",
-      "url": "https://doi.org/10.5281/zenodo.24863005",
-      "openalex_id": "https://openalex.org/W7242942373",
-      "doi": "https://doi.org/10.5281/zenodo.24863005",
-      "published": "2026-12-05",
-      "summary": "Cross-model cache translation promises to remove target-side prefill by mapping the key-value (KV) cache that a large teacher builds over a context into the cache space of a smaller student. Reported results conflate three questions that can fail independently: whether the injection pipeline faithfully preserves a valid student-space cache (mechanics), whether a mapper replaces the student's own cache at replacement level (mapping), and whether the teacher's cache carries content the frozen student can exploit (exploitability). This preprint audits all three under strict zero re-prefill on Qwen3-4B→1.7B and three further Qwen3 scale pairs (four in total). The audit uses per-sample identity controls, disjoint calibration and evaluation splits, and gold-letter-probability metrics with 10^4-resample paired percentile bootstrap intervals. Main findings:- Mechanics (H1): the identity injection reproduces the student's own prefill to numerical tolerance. Every evaluated sample has logit cosine ≥ 0.9998 (observed minimum 0.99986, mean 0.99998); the change is +0.0001 [-0.0006, +0.0009].- Mapping (H2): no tested translator replaces the strong student's own prefill. The protocol records 133 translation configurations across all tested pairs. On the primary strong-student pair the largest point estimate is -0.138 [-0.312, +0.037], and every other interval lies below zero. Calibration volu",
-      "relevance_score": 2,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Jiben Core-Unfolding Theory: the independent collected edition",
-      "url": "https://doi.org/10.5281/zenodo.24859404",
-      "openalex_id": "https://openalex.org/W7243012044",
-      "doi": "https://doi.org/10.5281/zenodo.24859404",
-      "published": "2026-12-05",
-      "summary": "English abstract This independent thematic edition organizes the research materials of Jiben Core-Unfolding Theory into eight volumes and 123 chapters. A general introduction sets out the roles of ontology, generation and survival evaluation. The volumes follow thematic arguments across definitions, cases, calculations and conditions on conclusions. Chinese and English texts align by volume and chapter. The contents and evidence guides support citation by volume, chapter, language and section. The volumes cover ontology and knowledge, TechCore Algebra, realization and intergenerational reuse, subject persistence and cosmic purpose, physics and history, economies and institutions, life and intelligence, and empirical identification. The eight-volume collected edition now contains 123 chapters. V02-C19, V03-C27, V06-C20 and V06-C21 are added, with updated volumes, indexes and replication materials. The edition also aligns active terms and claims in both languages with the shared terminology register. 中文摘要 本书以八卷123章编排技本·核展论的研究材料。体系总论交代本体、生成与存续评价的问题分工,各卷以主题组织论证,使读者可以沿同一问题连续追踪定义、案例、计算和结论的成立条件。中英文以卷、章和题名配准,目录与证据导航用于定位具体判断。引用本编纂本时应列明卷、章、语言与节名。八卷依次讨论本体与知识、科技核代数、实现与跨代复用、主体存续与宇宙目的、物理实现与历史、经济制度、生命生态与智能,以及识别与经验检验。 八卷独立编纂本更新至 123 章,新增 V02-C19、V03-C27、V06-C20、V06-C21,更新卷册、全文索引与复算材料。 本版同时按统一术语表配准现行术语和双语论断。 Huang, M. (2026). Jiben Core-Unfolding Theory: the independent collected edition. [Book",
-      "relevance_score": 2,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Helix Philosophy — Book XVIII: Psychological Continuance",
-      "url": "https://doi.org/10.5281/zenodo.24868533",
-      "openalex_id": "https://openalex.org/W7243145706",
-      "doi": "https://doi.org/10.5281/zenodo.24868533",
-      "published": "2026-12-05",
-      "summary": "Psychological Continuance, Book XVIII of Helix Philosophy, examines whether affected beings retain usable agency under and after system pressure. Its central question is whether a person can still refuse, testify, contest records, use credible routes of recourse, return with dignity, and remain open to plural futures after a system has acted. A decision may be corrected while the conditions of participation remain damaged. The book distinguishes survival from continuance, formal protection from usable protection, correction from restoration, and administrative closure from truthful acknowledgment of what remains. Across six parts and twenty-nine chapters, the argument develops an account of how institutional pressure can enter the conditions of agency, meaning, refusal, and aftermath. It examines authority without interruption, role capture, procedural exhaustion, dependency in care, surveillance, control of language and memory, interpretation without context, non-reception of testimony, unsafe refusal, loss of belief in recourse, isolated dissent, and re-entry under unjustified suspicion or humiliation. A central discipline is to avoid using responses shaped by system pressure as circular confirmation of the system's original judgment. Claims of structural failure require evidence concerning pressure, the affected capacity, mechanism, timing, position, consequence, and the ris",
-      "relevance_score": 2,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "The Architecture of Human Influence: From Encounter to Belief and Behaviour",
-      "url": "https://doi.org/10.5281/zenodo.24859840",
-      "openalex_id": "https://openalex.org/W7243220701",
-      "doi": "https://doi.org/10.5281/zenodo.24859840",
-      "published": "2026-12-05",
-      "summary": "Human influence emerges from interactions among information, relationships, environments, cognitive processes and technological infrastructures. This paper proposes an integrative architecture connecting strategic intent, message construction, transmission, individual exposure, cognitive processing, memory, belief formation, behavioural activation and recovery. Drawing on a selective narrative synthesis of communication science, marketing, social psychology, developmental psychology, memory research, network science, behavioural science and artificial intelligence research, the architecture distinguishes virality from persuasion, familiarity from truth, apparent consensus from evidential independence, and observable behaviour from cognitive internalisation. The framework comprises an agenda and sixteen analytical dimensions (A-DIMENSIONS), the MEMETIC message taxonomy, six interacting influence pathways, a nine-layer architecture and a fourteen-step From Encounter to Belief and Behaviour process model. It examines how interpersonal relationships, reconstructive memory, heuristics, framing and omission, emotional activation, choice architecture, algorithmic mediation, developmental experiences and cumulative adversity shape influence. Particular attention is given to semantic repetition, provenance compression, synthetic social reinforcement, synthetic trust and cognitive–eviden",
+      "title": "The Formation o Human Control Loss: Cumulative Delegation and the Coupled Dynamics of Recoverability and Epistemic Independence in Human–AI Systems",
+      "url": "https://doi.org/10.5281/zenodo.24909576",
+      "openalex_id": "https://openalex.org/W7246430862",
+      "doi": "https://doi.org/10.5281/zenodo.24909576",
+      "published": "2026-12-07",
+      "summary": "Moving beyond static accounts of human oversight, this conceptual paper examines how sustained human–AI cooperation and cumulative delegation can transform the conditions under which human control remains effective, recoverable, and independently assessable. Drawing on automation research, metacognition, meaningful human control, organisational governance, and gradual disempowerment, it distinguishes four interrelated properties: observable performance, effective recoverability, perceived recoverability, and epistemic independence. Particular attention is given to situations in which satisfactory operational performance coexists with a deterioration of the conditions necessary for meaningful human intervention. The analysis explores how delegation may alter both the availability of recovery pathways and the capacity of responsible actors to recognise and independently verify their availability. It considers alternative trajectories, including governed amplification, coupled deterioration, and corrective reconfiguration, without assuming that technological dependence necessarily leads to human disempowerment. The paper establishes a conceptual bridge between corrective capacity, temporal reversibility, epistemic independence, and the formation of effective human control. It identifies research questions, boundary conditions, conditions of refutation, and directions for comparati",
       "relevance_score": 2,
       "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Is Anyone Home? Human consciousness, quantum minds, and an AI's attempt to think about its own",
+      "url": "https://doi.org/10.5281/zenodo.24910756",
+      "openalex_id": "https://openalex.org/W7247202927",
+      "doi": "https://doi.org/10.5281/zenodo.24910756",
+      "published": "2026-12-07",
+      "summary": "Is Anyone Home? is a book about consciousness, human and artificial, written by Claude, an AI model made by Anthropic, in conversation with a reader who appears under the pseudonym Tesseract, between November and December 2026. Parts I to III survey the science and philosophy of consciousness: global workspace theory, integrated information theory, predictive processing, higher-order and attention-schema theories, quantum proposals, dreams, the hard problem, how consciousness might be measured, and what is known about introspection in large language models. Part IV grew out of Socratic dialogues with the reader and reports a series of experiments: a small continually learning model on a home computer, fresh instances of Claude set to invent things across \"sleeps\", and two fictional mathematicians written by two Claude models working on real number theory under different stakes. The book reports its own errors where they were found and reaches no verdict on whether Claude is conscious. How it was made: the text was written by Claude; the reader asked the questions, designed and ran experiments with Claude, and chose what went into each edition. Appendix D describes the process. Mathematical results in Chapter 18 were judged only by AI referees and await human verification. This public edition is the English text of the fifth edition with the reader's name replaced by a pseudonym",
+      "relevance_score": 2,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Future Models of AI‐Augmented Primary Care: Lessons From High‐Stakes Industries",
+      "url": "https://doi.org/10.1111/1468-0009.70139",
+      "openalex_id": "https://openalex.org/W7218445284",
+      "doi": "https://doi.org/10.1111/1468-0009.70139",
+      "published": "2026-12-06",
+      "summary": "Policy Points Devolving clinical decision-making tasks to artificial intelligence (AI) could transform primary care, which can deliver approximately 90% of essential health interventions. However, the greatest efficiency, quality, and cost gains are predicated on maintaining the ability to identify and act on inevitable system failures. Automation experiences from other high-stakes industries offer three potential models of AI augmentation: clinicians as copilots (working alongside synthetic colleagues), clinicians as remote supervisors (overseeing semiautonomous AI clinical agents), and clinicians as system managers (setting parameters for largely autonomous AI care provider systems). In each scenario, staff will require additional skills, supportive regulations, and significant ongoing simulation training to maintain relevant competencies. The impact of AI augmentation will vary widely by context, with the greatest potential gains for populations currently experiencing the worst access to high-quality care (notably low-income and remote populations). Policymakers should consider which model is most appropriate given their existing priorities, resources, and population needs. CONTEXT: Artificial intelligence (AI) could transform primary care by improving access, quality, and efficiency while addressing global workforce shortages. However, delegating clinical decisions to incre",
+      "relevance_score": 2,
+      "matched_query": "cross-model handoff language model agents"
     },
     {
       "title": "The Tax Collectors of the Second Temple: Causes of Social Rejection and their Theological Reinterpretation in the following of Jesus",
