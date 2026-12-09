@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-08T15:36:46.339034+00:00",
+  "generated_at_utc": "2026-12-09T17:58:50.202711+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -9,6 +9,26 @@
     "metacognition self-improving AI agents"
   ],
   "papers": [
+    {
+      "title": "Horizon Agents: A Research Framework for Persistent AI Agents with Bounded Autonomy",
+      "url": "https://doi.org/10.66977/xsci.2612.0012",
+      "openalex_id": "https://openalex.org/W7248855230",
+      "doi": "https://doi.org/10.66977/xsci.2612.0012",
+      "published": "2026-12-08",
+      "summary": "Artificial intelligence agents are moving from short exchanges toward sustained activity across tasks, sessions, and changing environments. This manuscript introduces Horizon Agents as persistent AI agents that learn across interactions, adapt over time, and act within human-defined permissions. The term is used here as a working definition for a proposed technical category. The manuscript develops four parts of this concept. First, it presents the foundations: agents, environments, feedback, memory, and time. Second, it describes core capabilities and a reference architecture. Third, it gives a formal view based on partially observable sequential decision-making with persistent state and bounded autonomy. Fourth, it surveys application areas and proposes evaluation principles. A retrieval comparison on LongMemEval-S (an exact paired test on all 470 answerable questions finds a gain over BM25 that is consistent with zero) and scenario and property checks of the permission gate are reported as preliminary evidence; they show that the components can be implemented and checked against their rules. A central research direction is the delegation frontier: the context-sensitive boundary between actions an agent may take on its own and actions that require confirmation. The framework aims to support both capable and governable agents whose reliability is assessed over time, from seque",
+      "relevance_score": 11,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "AgentMemory: Anti-Noise Hierarchical Memory, Episode-Isolated Consolidation, and Cross-Agent Context Handoff for Local Multi-Agent Systems",
+      "url": "https://doi.org/10.5281/zenodo.24968268",
+      "openalex_id": "https://openalex.org/W7248868953",
+      "doi": "https://doi.org/10.5281/zenodo.24968268",
+      "published": "2026-12-08",
+      "summary": "Long-lived local multi-agent coding environments—where heterogeneous clients such as terminal agents, IDE assistants, and harness plugins share persistent memory—suffer from three coupled systems failures: (1) read-path context pollution, in which conversational chatter, lightweight dense-embedding anisotropy, and rank-only Reciprocal Rank Fusion (RRF) inflate irrelevant candidates into the prompt window; (2) write-path fragmentation and poisoning, where turn-immediate indexing exposes unverified debugging drafts or prompt-injection payloads to concurrent sessions; and (3) cross-session state drift, where context-window overflows sever active workspace state across heterogeneous runtimes. We present AgentMemory, a single-file SQLite WAL memory engine that unifies three architectural defenses without invoking auxiliary LLMs on the synchronous recall path. First, a three-layer anti-noise recall pipeline cascades a zero-model pre-call meta-dialogue gate (4.19 microseconds), a two-stage language-aware hybrid ranker enforcing absolute lexical coverage, an empirical anisotropy cosine floor (theta_dense = 0.53), bounded RRF (<= 0.08), and resettable rejection decay, followed by an injection governor with an active-rejection circuit breaker (n_rej >= 2), non-local entity-mismatch blocking, and three-tier scope x dual-channel gating. Second, an episode-isolated consolidation loop stages",
+      "relevance_score": 11,
+      "matched_query": "cross-model handoff language model agents"
+    },
     {
       "title": "Making AI Memory Transparent: Explainability for Persistent State in Agentic Systems",
       "url": "https://doi.org/10.1007/978-3-032-38436-2_1",
@@ -30,6 +50,26 @@
       "matched_query": "automated AI research experimentation"
     },
     {
+      "title": "Kinex: One Self-Improving Agent for Every Robot",
+      "url": "https://arxiv.org/abs/2612.12448",
+      "openalex_id": "https://openalex.org/W7248879812",
+      "doi": null,
+      "published": "2026-12-08",
+      "summary": "Coding agents now excel at software engineering, yet controlling physical robots remains difficult without a general embodied harness. Existing harnesses rely on rigid task-specific wrappers, suffer from timing mismatches between simulation and hardware, and expose static tools that cannot accumulate experience. We present the Kinex agent, which equips any foundation model with a general and self-improving robotics harness, allowing it to operate across diverse robot morphologies in both simulation and the real world. Kinex structures robot control into three layers, comprising a Device layer of modular ROS 2 interfaces, an Execution layer orchestrating them via Python asyncio over a persistent runtime with a unified world clock for sim-to-real alignment, and a Skill layer of progressively disclosed procedural guidance. Beyond interactive control, Kinex supports two self-improving deployment modes: Code-as-Policy distills a standalone task program that runs with zero LLM calls, while Code-as-Skill distills a reusable, task-agnostic library of tools and skills that an LLM agent invokes at runtime, transferring across unseen tasks and models. Empirically, on RoboDojo at the highest reasoning effort, Kinex with only raw primitives operates purely zero-shot without prior task knowledge and reaches 77.4% success at up to 4.8x lower API cost than baseline harnesses, while self-improv",
+      "relevance_score": 8,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities",
+      "url": "https://arxiv.org/abs/2612.12438",
+      "openalex_id": "https://openalex.org/W7248879859",
+      "doi": null,
+      "published": "2026-12-08",
+      "summary": "Autonomous AI agents built on large language models have begun to carry out scientific work, but they are not generally trusted to control large experimental facilities, such as particle accelerators. At accelerators, online optimizers are available in many control rooms and have been demonstrated on well-defined tuning problems. But the work around each run is still manual. An operator judges the machine state, chooses the task, sets variables, constraints, algorithm and hyperparameters, and decides what to do with the result. So these tools are used less than they could be. We call this the \"orchestration gap.\" We close it by giving these decisions to an agent built with the Osprey framework, in which a large language model calls tools. The agent drives optimizers, and an operator approves each plan first. We tested the same software stack on a different task at each of three facilities. At LCLS, the agent chose algorithms and hyperparameters and extended the tuning step by step to quadrupoles along the linac, increasing the FEL pulse intensity. At FACET-II, it ran the injector start-up tasks in sequence and decided after each one whether to repeat it, completing start-up faster than operators typically do. At the ALS, it assessed whether the injector needed tuning, then planned and carried out a refinement of the RF phases that increased the transfer-line charge. In each cas",
+      "relevance_score": 8,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "Autonomous Knowledge Management Architecture Using Semantic Web Ontologies for Seamless Organizational Information Handoff and Strategic Decision Support in Multinational Enterprise Networks",
       "url": "https://doi.org/10.58346/jowua.2026.i4.031",
       "openalex_id": "https://openalex.org/W7242475243",
@@ -40,34 +80,14 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "Ludens: A Game-Agnostic, Autonomy-Preserving Runtime for Long-Horizon Real-Time LLM Agents",
-      "url": "https://doi.org/10.5281/zenodo.24943749",
-      "openalex_id": "https://openalex.org/W7247633237",
-      "doi": "https://doi.org/10.5281/zenodo.24943749",
-      "published": "2026-12-07",
-      "summary": "Autonomous large language model (LLM) agents in coding workspaces assume static state during inference, deterministic tool returns, and terminal task boundaries. In contrast, real-time games break all three assumptions. Under these dynamics, existing game agents either hardcode single-game scripts that override agent strategy or require thousands of hours of end-to-end visuomotor post-training. Sustaining pretrained models over hosted APIs poses a dual systems challenge: preserving prefix caches across reasoning-mode switches and measuring continuous cost without task endpoints. In this work, we introduce Ludens, a game-agnostic, training-free embodiment runtime built around two cross-layer invariants. A strict strategy-execution autonomy boundary reserves goal and method decisions for the agent while confining lower layers to provenance-tagged facts, versioned capabilities, and bounded execution assistance, and five-stage epistemic grounding reconciles interrupted operations as explicitly unverified outcomes rather than retrying blindly. Ludens alternates Fast and Deliberate modes over one shared session, pairing non-blocking action handoff, single-slot continuation, and agent-authored reflexes with trial-gated skill closures. To bound multi-day API expenditure, the context engine pairs mutation-frequency request stratification, receipt-verified artifact projection, and dual-w",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Baek's DSR: Toward Controllable AI",
-      "url": "https://doi.org/10.5281/zenodo.24882769",
-      "openalex_id": "https://openalex.org/W7246153730",
-      "doi": "https://doi.org/10.5281/zenodo.24882769",
-      "published": "2026-12-06",
-      "summary": "Baek's DSR: Toward Controllable AI From Selective Machine Unlearning to Active Forgetting and Fixed-Reference Adaptive Rehabilitation in Language Models up to 12B Parameters The advancement of artificial intelligence must be accompanied by the development of technologies that enable humans to control, modify, restrict, and manage its learned knowledge and capabilities. This study introduces Baek's DSR, a parameter-level machine unlearning and knowledge management framework investigated through three experimental stages using Pythia language models ranging from 160 million to 12 billion parameters. Stage I — Selective Machine Unlearning Across six model sizes and 21 model–seed configurations, targeted sparse parameter intervention demonstrated the feasibility of selectively suppressing learned factual knowledge. In the 12B model, modifying approximately 0.005% of the parameters (592,303 coordinates) achieved a target-knowledge recall accuracy of 0% and a retained-knowledge accuracy of 91.32%. However, subsequent benign learning caused previously suppressed knowledge to reappear. Stage II — Adaptive Rehabilitation Protected-coordinate recovery and adaptive intervention were investigated across six seeds of the 12B model. The resulting mean target-knowledge recall accuracy and retained-knowledge accuracy were 2.08% and 99.65%, respectively. Five of six seeds satisfied the independ",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Design and Validation of a Metacognitive Scaffolding Agent for Developing Computational Thinking",
-      "url": "https://doi.org/10.14738/assrj.1312.12842",
-      "openalex_id": "https://openalex.org/W7247688051",
-      "doi": "https://doi.org/10.14738/assrj.1312.12842",
-      "published": "2026-12-07",
-      "summary": "Generative artificial intelligence (GenAI) provides support for programming learning through code generation and question answering, but directly obtaining answers may reduce students' opportunities for independent analysis and process reflection. Grounded in metacognitive theory, the Zone of Proximal Development (ZPD) theory, and self-regulated learning theory, this study designed and developed PyBot, a metacognitive scaffolding agent. Three design principles were proposed: making thinking processes explicit, conducting dual-dimensional assessments of thinking and knowledge, and providing the minimum necessary support.A five-stage scaffolding mechanism was established, covering problem interpretation, task decomposition, algorithm design, coding and debugging, and reflection and transfer, with differentiated guidance provided according to students' cognitive states. The study combined design iterations with a quasi-experimental approach and conducted two rounds of practice involving 106 undergraduate students from non-computer science majors. Multiple sources of evidence were used for validation, including scales, dialogue logs, interviews, and programming performance data. The results showed that the experimental group demonstrated certain advantages in overall computational thinking, abstraction, problem decomposition, and algorithmic thinking, whereas the between-group diff",
+      "title": "AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation",
+      "url": "https://doi.org/10.1063/5.0355483",
+      "openalex_id": "https://openalex.org/W7221694348",
+      "doi": "https://doi.org/10.1063/5.0355483",
+      "published": "2026-12-08",
+      "summary": "Advanced quantum mechanics/molecular mechanics (QM/MM), machine-learned interatomic potentials (MLIPs), and hybrid methods provide powerful engines for modeling solution-phase chemistry. Yet, before production begins, chemically diverse explicit-solvent systems must be parameterized, assembled at the desired composition, relaxed, equilibrated, and sampled. This preparatory \"first mile\" remains labor-intensive, requiring multiple software packages and manual customization, in particular for transition-metal complexes, solvent mixtures, and multicomponent electrolytes. Here, we present AutoSolvate 2.0, a modular, open-source framework that converts molecular structures and solution compositions into equilibrated, simulation-ready explicit-solvent ensembles. The new AutoMCPB module automates Metal Center Parameter Builder (MCPB.py)-based parameterization of transition-metal complexes, while generalized system representations support multiple solutes and solvents at arbitrary mole, weight, or volume ratios. Standardized wrappers integrate force-field generation, box construction, minimization, heating, equilibration, classical sampling, and microsolvated-cluster extraction. Native classical molecular dynamics and TeraChem-based QM/MM workflows execute directly; equilibrated coordinates, velocities, trajectories, and clusters provide starting points for external QM, other QM/MM, MLI",
       "relevance_score": 5,
-      "matched_query": "metacognition self-improving AI agents"
+      "matched_query": "cross-model handoff language model agents"
     },
     {
       "title": "KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving",
@@ -110,16 +130,6 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "AURORA: Autonomous Updating of ROM and Controller via Recursive Adaptation",
-      "url": "https://doi.org/10.1002/jdsm.70016",
-      "openalex_id": "https://openalex.org/W4416189532",
-      "doi": "https://doi.org/10.1002/jdsm.70016",
-      "published": "2026-12-06",
-      "summary": "Real‐time model‐based control of high‐dimensional nonlinear systems is computationally demanding. Conventional reduced‐order model (ROM) control relies on expert tuning and offers no mechanism for online supervised reconstruction. We introduce autonomous updating of ROM and controller via recursive adaptation (AURORA), a supervisory framework that automates ROM‐based controller design and augments it with diagnostic‐triggered structural adaptation. Five specialized agents collaborate through iterative generate‐judge‐revise cycles, while an Evaluation Agent classifies performance degradation into three operationally distinct categories (subspace inadequacy, parametric drift, and control inadequacy) and routes corrective action to the responsible agent. For linear systems with orthogonal‐projection ROMs, slowly drifting parameters, and bounded measurement noise, we prove that this classification is correct, that the supervisory switching cycle preserves exponential stability subject to a dwell‐time condition, and that an explicit admissible drift bound covers the redesign latency. These guarantees are stated for the linear setting; for nonlinear systems we validate the same classification empirically and outline a multiple‐Lyapunov‐function route toward certificates. Experiments on eight benchmark systems with state dimensions up to compare AURORA against expert‐tuned baselines, ",
-      "relevance_score": 4,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
       "title": "Llama-Polya: Instruction Tuning for Large Language Model Based on Polya’s Problem-Solving",
       "url": "https://doi.org/10.1007/978-3-032-31657-8_32",
       "openalex_id": "https://openalex.org/W7128710169",
@@ -140,34 +150,14 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "Agents Need Protocols, Not API Wrappers",
-      "url": "https://doi.org/10.1145/3830910",
-      "openalex_id": "https://openalex.org/W7168163076",
-      "doi": "https://doi.org/10.1145/3830910",
-      "published": "2026-12-07",
-      "summary": "AI agents are increasingly connected to software by wrapping existing APIs as tools. Wrappers are useful engineering, but they say how to call a function, not when a call is legitimate, what state must persist, how failure should be repaired, or how an interaction can be audited. We call this the interaction-contract gap. Drawing on multi-agent commitments and contemporary tool protocols, we argue for protocol interfaces: machine-readable contracts that bind capabilities to task state, context boundaries, permissions, repair semantics, and trace obligations. APIs should remain the execution substrate; the missing abstraction is an agent-facing agreement about responsible tool use.",
+      "title": "Evolution of Personality Trait Detection: From Machine Learning and Deep Learning to Multimodal and Foundation Models",
+      "url": "https://doi.org/10.14445/23488549/ijece-v13i11p106",
+      "openalex_id": "https://openalex.org/W7248773659",
+      "doi": "https://doi.org/10.14445/23488549/ijece-v13i11p106",
+      "published": "2026-12-08",
+      "summary": "Personality Trait Detection is an interdisciplinary field of study combining the fields of psychology and artificial intelligence, machine learning, NLP, computer vision, affective computing and HCI. Advancements in machine learning and deep learning have transformed the traditional questionnaire-based and handcrafted-feature approach to personality assessment into an automated, multimodal and data-driven prediction. This survey systematically looks at research mostly published between 2022 and 2026, with a focus on research evolution, data sources and modalities, approaches to learning, multimodal fusion, datasets, assessment practices, applications, and future challenges. There is evidence in the literature that the shift is towards the use of principally text-based and social media, and the involvement of linguistic, visual, auditory, physiological, behavioral, contextual and clinical data. Transformers, Large Language Models (LLMs), multimodal learning, generative AI, and personality-aware human-AI systems are examples of methodological advancements that have advanced from traditional machine learning and deep neural networks. However, a number of challenges need to be addressed for these advances to be realized, such as small or biased data sets, linguistic and cultural bias, limited psychological validation, limited generalization from subject to subject, limited longitud",
       "relevance_score": 3,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Stopping Stale Tensor Launches at the MXU Boundary: Protected Computational Admission and Selective Execution for Google TPU",
-      "url": "https://doi.org/10.5281/zenodo.24886246",
-      "openalex_id": "https://openalex.org/W7246072553",
-      "doi": "https://doi.org/10.5281/zenodo.24886246",
-      "published": "2026-12-06",
-      "summary": "Description Modern TPU runtimes, compilers, XLA fusion, caching and cancellation already suppress a large fraction of unnecessary tensor work. Nevertheless, a previously qualified, queued operation on a Google TPU can lose its reason to execute after a dependency generation changes, an accepted result becomes available, a resource reservation is withdrawn, or an interconnect route degrades. This independent engineering proposal evaluates whether an additional receiving-edge protocol—Protected Computational Admission—can detect such changes and prevent the next bounded native effect (MXU tile, HBM read, DMA or ICI send) from starting. The architecture separates four stages: (1) off-path preparation of a compiler-qualified descriptor and protected obligation record, (2) atomic receiving-edge issue that consumes a fresh one-use grant, debits credit and enables the native effect in a single transaction (or denies/quarantines), (3) native-unit closure followed by independent verifier acceptance of numerical and coverage contracts, and (4) separate output-release authority. Only one admitted reasoning taker is permitted per governed sequence; physical descendants are registered and must reach terminal state before acceptance; candidate results remain private until independent evidence advances the accepted frontier; residual work returns to stage 1 with fresh authority. The guiding p",
-      "relevance_score": 3,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "When GPU Work Loses Its Reason to Run: Selective Physical Execution Across NVIDIA SM Segments, HBM, Copy/TMA, and NVLink",
-      "url": "https://doi.org/10.5281/zenodo.24886685",
-      "openalex_id": "https://openalex.org/W7246291302",
-      "doi": "https://doi.org/10.5281/zenodo.24886685",
-      "published": "2026-12-06",
-      "summary": "\"The architecture prevents stale SM segment compute, HBM writes, Copy/TMA transfers, and NVLink collectives from launching across NVIDIA GPU and AI factory fabrics by binding each admitted physical effect to one-use grants, independent acceptance evidence, and separate output release.\" Abstract Modern GPU runtimes, CUDA compilers, caching systems, cancellation mechanisms and distributed schedulers already suppress a large fraction of unnecessary work. Nevertheless, a previously qualified, queued operation on an NVIDIA GPU can lose its reason to execute after a dependency generation changes, an accepted result becomes available, a resource reservation is withdrawn, or an interconnect route degrades. This independent engineering proposal evaluates whether an additional receiving-edge protocol—Protected Computational Admission—can detect such changes and prevent the next bounded native effect (SM segment, HBM access, copy/TMA or NVLink send) from starting. The architecture separates four stages: (1) off-path preparation of a CUDA/compiler-qualified residual operation and protected obligation record, (2) atomic receiving-edge issue that consumes a fresh one-use grant, debits credit and enables the native effect in a single transaction (or denies/quarantines), (3) native-unit closure followed by independent verifier acceptance of numerical and coverage contracts, and (4) separate ou",
-      "relevance_score": 3,
-      "matched_query": "cross-model handoff language model agents"
+      "matched_query": "metacognition self-improving AI agents"
     },
     {
       "title": "Body Form and Architectural Elements for Conservation-Led Daylight Optimization in Cultural Museum: A Case Study of Ikom, Cross River State, Nigeria",
@@ -240,34 +230,24 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "The Formation o Human Control Loss: Cumulative Delegation and the Coupled Dynamics of Recoverability and Epistemic Independence in Human–AI Systems",
-      "url": "https://doi.org/10.5281/zenodo.24909576",
-      "openalex_id": "https://openalex.org/W7246430862",
-      "doi": "https://doi.org/10.5281/zenodo.24909576",
-      "published": "2026-12-07",
-      "summary": "Moving beyond static accounts of human oversight, this conceptual paper examines how sustained human–AI cooperation and cumulative delegation can transform the conditions under which human control remains effective, recoverable, and independently assessable. Drawing on automation research, metacognition, meaningful human control, organisational governance, and gradual disempowerment, it distinguishes four interrelated properties: observable performance, effective recoverability, perceived recoverability, and epistemic independence. Particular attention is given to situations in which satisfactory operational performance coexists with a deterioration of the conditions necessary for meaningful human intervention. The analysis explores how delegation may alter both the availability of recovery pathways and the capacity of responsible actors to recognise and independently verify their availability. It considers alternative trajectories, including governed amplification, coupled deterioration, and corrective reconfiguration, without assuming that technological dependence necessarily leads to human disempowerment. The paper establishes a conceptual bridge between corrective capacity, temporal reversibility, epistemic independence, and the formation of effective human control. It identifies research questions, boundary conditions, conditions of refutation, and directions for comparati",
-      "relevance_score": 2,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "Is Anyone Home? Human consciousness, quantum minds, and an AI's attempt to think about its own",
-      "url": "https://doi.org/10.5281/zenodo.24910756",
-      "openalex_id": "https://openalex.org/W7247202927",
-      "doi": "https://doi.org/10.5281/zenodo.24910756",
-      "published": "2026-12-07",
-      "summary": "Is Anyone Home? is a book about consciousness, human and artificial, written by Claude, an AI model made by Anthropic, in conversation with a reader who appears under the pseudonym Tesseract, between November and December 2026. Parts I to III survey the science and philosophy of consciousness: global workspace theory, integrated information theory, predictive processing, higher-order and attention-schema theories, quantum proposals, dreams, the hard problem, how consciousness might be measured, and what is known about introspection in large language models. Part IV grew out of Socratic dialogues with the reader and reports a series of experiments: a small continually learning model on a home computer, fresh instances of Claude set to invent things across \"sleeps\", and two fictional mathematicians written by two Claude models working on real number theory under different stakes. The book reports its own errors where they were found and reaches no verdict on whether Claude is conscious. How it was made: the text was written by Claude; the reader asked the questions, designed and ran experiments with Claude, and chose what went into each edition. Appendix D describes the process. Mathematical results in Chapter 18 were judged only by AI referees and await human verification. This public edition is the English text of the fifth edition with the reader's name replaced by a pseudonym",
-      "relevance_score": 2,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "Future Models of AI‐Augmented Primary Care: Lessons From High‐Stakes Industries",
-      "url": "https://doi.org/10.1111/1468-0009.70139",
-      "openalex_id": "https://openalex.org/W7218445284",
-      "doi": "https://doi.org/10.1111/1468-0009.70139",
-      "published": "2026-12-06",
-      "summary": "Policy Points Devolving clinical decision-making tasks to artificial intelligence (AI) could transform primary care, which can deliver approximately 90% of essential health interventions. However, the greatest efficiency, quality, and cost gains are predicated on maintaining the ability to identify and act on inevitable system failures. Automation experiences from other high-stakes industries offer three potential models of AI augmentation: clinicians as copilots (working alongside synthetic colleagues), clinicians as remote supervisors (overseeing semiautonomous AI clinical agents), and clinicians as system managers (setting parameters for largely autonomous AI care provider systems). In each scenario, staff will require additional skills, supportive regulations, and significant ongoing simulation training to maintain relevant competencies. The impact of AI augmentation will vary widely by context, with the greatest potential gains for populations currently experiencing the worst access to high-quality care (notably low-income and remote populations). Policymakers should consider which model is most appropriate given their existing priorities, resources, and population needs. CONTEXT: Artificial intelligence (AI) could transform primary care by improving access, quality, and efficiency while addressing global workforce shortages. However, delegating clinical decisions to incre",
+      "title": "SOMA: Transactional Migration of Live Python Sessions Across Heterogeneous Runtimes (Industry Track)",
+      "url": "https://doi.org/10.1145/3801920.3861036",
+      "openalex_id": "https://openalex.org/W7241644309",
+      "doi": "https://doi.org/10.1145/3801920.3861036",
+      "published": "2026-12-08",
+      "summary": "Stateful Python workloads accumulate hours of in-memory state bound to their initial runtime. When resource needs change or a runtime is reclaimed, continuing elsewhere requires preserving or rebuilding that state. We present SOMA, a session-oriented migration abstraction for Python workloads that preserves supported application state while transferring execution authority across heterogeneous runtimes, without periodic checkpointing or recomputation. Its mechanism reconstructs a portable capsule of namespace, files, and environment, preserves object and storage relationships, and commits each move transactionally. For planned moves, no acknowledged work is lost and an aborted migration leaves the source serving. The capsule substrate has supported 15K+ Clusy Notebook sessions and 2K+ Python jobs in Portal. Production spot jobs achieved average compute savings above 41% relative to equivalent on-demand machines. Matching hardware to each phase cuts measured job costs by up to 70%. Sharing a GPU between two sessions raises training utilization from 50% to 90%; migration to a larger GPU lets jobs continue after memory exhaustion.",
       "relevance_score": 2,
       "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Artificial Intelligence Integration among Preschool Teachers and Pre-service Preschool Teachers: A Systematic Review of Attitudes, Competencies, and Professional Development",
+      "url": "https://doi.org/10.19126/suje.2014033",
+      "openalex_id": "https://openalex.org/W7247693803",
+      "doi": "https://doi.org/10.19126/suje.2014033",
+      "published": "2026-12-08",
+      "summary": "The purpose of this systematic review is to compile the literature examining the interactions of preschool teachers and pre-service preschool teachers with artificial intelligence (AI) from the perspectives of attitudes, competence, and professional development (PD). A total of 619 records were identified through searches conducted in Web of Science, Scopus, EBSCO, and ScienceDirect. The review was reported in accordance with PRISMA 2020. After duplicate removal, titles, abstracts, and keywords were screened, and full-text evaluations were conducted. Supplementary searches (TR Dizin, DergiPark, Google Scholar) identified additional studies, and 45 studies from 13 countries and regions were selected for the analysis. Two independent raters coded the studies (κ = .86), methodological quality was appraised with the Mixed Methods Appraisal Tool (MMAT), and the findings were integrated through narrative synthesis. Research findings indicate that preschool teachers’ and pre-service preschool teachers’ perspectives on AI are generally positive. However, these positive attitudes are accompanied by low levels of AI literacy and limited practical experience. AI integration typically focuses on teachers’ tasks such as lesson planning and content creation. However, applications that facilitate direct interaction with preschool children are limited. Insufficient professional training, infra",
+      "relevance_score": 2,
+      "matched_query": "metacognition self-improving AI agents"
     },
     {
       "title": "The Tax Collectors of the Second Temple: Causes of Social Rejection and their Theological Reinterpretation in the following of Jesus",
@@ -308,6 +288,26 @@
       "summary": "While clinical guidelines strongly endorse psychologically informed physiotherapy (PIP) and cognitive-behavioral techniques (CBT) for musculoskeletal pain, routine clinical uptake remains inconsistent. Most implementation research describes clinician attitudes without modeling the cognitive and systemic mechanisms that impede translation into daily practice. This study investigates the \"intention-behavior gap\" in psychologically informed musculoskeletal rehabilitation among Iranian physiotherapists using the COM-B (Capability, Opportunity, and Motivation -Behavior) framework and introduces the Triadic Care Model as an operational solution.A convergent mixed-methods design (QUAN + QUAL) compliant with the Good Reporting of A Mixed Methods Study (GRAMMS) guidelines was conducted between 2023 and 2024. The quantitative phase surveyed 450 licensed physiotherapists using the validated Psychological Practice and Skills Tool (PPST). Structural Equation Modeling (SEM) tested hypothesized paths linking psychological self-efficacy, systemic barriers, postgraduate education, and clinical utilization. The qualitative phase comprised semi-structured, in-depth interviews with 20 practicing physiotherapists analyzed via reflexive thematic analysis. Quantitative and qualitative findings were integrated via a joint display matrix.A pronounced intention-behavior gap was identified: 78.2% (n=352)",
       "relevance_score": 1,
       "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
+      "url": "https://doi.org/10.7341/20272317",
+      "openalex_id": "https://openalex.org/W7225820713",
+      "doi": "https://doi.org/10.7341/20272317",
+      "published": "2027-01-01",
+      "summary": "PURPOSE: This study aims to decipher the black box of Human–AI collaboration in the process of organizational value creation. To this end, moving beyond technology acceptance models, it develops the Determinant-Mechanism-Outcome (D–M–O) model, an integrated process architecture, presented not as an empirically tested model but as a conceptual framework synthesized from a systematic literature review. The research focuses on explaining how organizational antecedents are transformed into strategic performance through specific micro-processes by conceptualizing Human–AI collaboration as a “generative architecture” driven by the synergy of human wisdom and machine computation. METHODOLOGY: Adopting a conceptual design based on a systematic literature review, the study analyzes 92 empirical articles through the PRISMA protocol. To synthesize fragmented findings, 261 unique study-level dyadic relationships (D–M, M–M, M–O), obtained after removing within-study duplicate dyads, were identified. Network-based centrality analysis was applied using the data derived from thematic and relational frequency analyses and these dyadic relationships. FINDINGS: The findings reveal that 91.95% of the examined relationships involve mediating mechanisms, challenging the traditional direct effect assumption in the literature. While Trust in AI emerged as the pivot node of the system with the highest ",
+      "relevance_score": 1,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Adapting HR Strategies to Enhance CRM in Aviation: A Qualitative Study on Emerging Technologies Grounded in Socio-Technical Systems Theory",
+      "url": "https://doi.org/10.20491/isarder.2025.2124",
+      "openalex_id": "https://openalex.org/W4417525175",
+      "doi": "https://doi.org/10.20491/isarder.2025.2124",
+      "published": "2026-12-19",
+      "summary": "Purpose –This study aims to explore how Human Resource Management (HRM) strategies can enhance Crew Resource Management (CRM) effectiveness in the context of emerging technologies such as artificial intelligence (AI) and augmented reality (AR) in aviation. While these technologies improve operational efficiency, they also highlight the critical need for maintaining human oversight and decision-making processes.Design/methodology/approach –The research employs a qualitative methodology grounded in Socio-Technical Systems (STS) theory. Data were collected through interviews with 15 aviation experts, including pilots, HR professionals, and operations managers, and analyzed using thematic analysis with NVivo software. Results–The findings indicate that while automation significantly enhances operational efficiency, maintaining manual skills and human decision-making remains essential for sustainable operations. The study also identifies the need for HR strategies to adapt to technological change through enhanced training programs, continuous learning initiatives, and revised recruitment practices. Discussion –This study contributes to STS theory by emphasizing the importance of balancing technological and social systems to ensure effective CRM in aviation. Practical recommendations for HR strategies are provided, including improving training programs, fosteringa culture of continuo",
+      "relevance_score": 1,
+      "matched_query": "cross-model handoff language model agents"
     }
   ],
   "paper_count": 30,
