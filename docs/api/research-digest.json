@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-09T17:58:50.202711+00:00",
+  "generated_at_utc": "2026-12-10T19:48:30.188629+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -9,26 +9,6 @@
     "metacognition self-improving AI agents"
   ],
   "papers": [
-    {
-      "title": "Horizon Agents: A Research Framework for Persistent AI Agents with Bounded Autonomy",
-      "url": "https://doi.org/10.66977/xsci.2612.0012",
-      "openalex_id": "https://openalex.org/W7248855230",
-      "doi": "https://doi.org/10.66977/xsci.2612.0012",
-      "published": "2026-12-08",
-      "summary": "Artificial intelligence agents are moving from short exchanges toward sustained activity across tasks, sessions, and changing environments. This manuscript introduces Horizon Agents as persistent AI agents that learn across interactions, adapt over time, and act within human-defined permissions. The term is used here as a working definition for a proposed technical category. The manuscript develops four parts of this concept. First, it presents the foundations: agents, environments, feedback, memory, and time. Second, it describes core capabilities and a reference architecture. Third, it gives a formal view based on partially observable sequential decision-making with persistent state and bounded autonomy. Fourth, it surveys application areas and proposes evaluation principles. A retrieval comparison on LongMemEval-S (an exact paired test on all 470 answerable questions finds a gain over BM25 that is consistent with zero) and scenario and property checks of the permission gate are reported as preliminary evidence; they show that the components can be implemented and checked against their rules. A central research direction is the delegation frontier: the context-sensitive boundary between actions an agent may take on its own and actions that require confirmation. The framework aims to support both capable and governable agents whose reliability is assessed over time, from seque",
-      "relevance_score": 11,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "AgentMemory: Anti-Noise Hierarchical Memory, Episode-Isolated Consolidation, and Cross-Agent Context Handoff for Local Multi-Agent Systems",
-      "url": "https://doi.org/10.5281/zenodo.24968268",
-      "openalex_id": "https://openalex.org/W7248868953",
-      "doi": "https://doi.org/10.5281/zenodo.24968268",
-      "published": "2026-12-08",
-      "summary": "Long-lived local multi-agent coding environments—where heterogeneous clients such as terminal agents, IDE assistants, and harness plugins share persistent memory—suffer from three coupled systems failures: (1) read-path context pollution, in which conversational chatter, lightweight dense-embedding anisotropy, and rank-only Reciprocal Rank Fusion (RRF) inflate irrelevant candidates into the prompt window; (2) write-path fragmentation and poisoning, where turn-immediate indexing exposes unverified debugging drafts or prompt-injection payloads to concurrent sessions; and (3) cross-session state drift, where context-window overflows sever active workspace state across heterogeneous runtimes. We present AgentMemory, a single-file SQLite WAL memory engine that unifies three architectural defenses without invoking auxiliary LLMs on the synchronous recall path. First, a three-layer anti-noise recall pipeline cascades a zero-model pre-call meta-dialogue gate (4.19 microseconds), a two-stage language-aware hybrid ranker enforcing absolute lexical coverage, an empirical anisotropy cosine floor (theta_dense = 0.53), bounded RRF (<= 0.08), and resettable rejection decay, followed by an injection governor with an active-rejection circuit breaker (n_rej >= 2), non-local entity-mismatch blocking, and three-tier scope x dual-channel gating. Second, an episode-isolated consolidation loop stages",
-      "relevance_score": 11,
-      "matched_query": "cross-model handoff language model agents"
-    },
     {
       "title": "Making AI Memory Transparent: Explainability for Persistent State in Agentic Systems",
       "url": "https://doi.org/10.1007/978-3-032-38436-2_1",
@@ -50,26 +30,6 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "Kinex: One Self-Improving Agent for Every Robot",
-      "url": "https://arxiv.org/abs/2612.12448",
-      "openalex_id": "https://openalex.org/W7248879812",
-      "doi": null,
-      "published": "2026-12-08",
-      "summary": "Coding agents now excel at software engineering, yet controlling physical robots remains difficult without a general embodied harness. Existing harnesses rely on rigid task-specific wrappers, suffer from timing mismatches between simulation and hardware, and expose static tools that cannot accumulate experience. We present the Kinex agent, which equips any foundation model with a general and self-improving robotics harness, allowing it to operate across diverse robot morphologies in both simulation and the real world. Kinex structures robot control into three layers, comprising a Device layer of modular ROS 2 interfaces, an Execution layer orchestrating them via Python asyncio over a persistent runtime with a unified world clock for sim-to-real alignment, and a Skill layer of progressively disclosed procedural guidance. Beyond interactive control, Kinex supports two self-improving deployment modes: Code-as-Policy distills a standalone task program that runs with zero LLM calls, while Code-as-Skill distills a reusable, task-agnostic library of tools and skills that an LLM agent invokes at runtime, transferring across unseen tasks and models. Empirically, on RoboDojo at the highest reasoning effort, Kinex with only raw primitives operates purely zero-shot without prior task knowledge and reaches 77.4% success at up to 4.8x lower API cost than baseline harnesses, while self-improv",
-      "relevance_score": 8,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities",
-      "url": "https://arxiv.org/abs/2612.12438",
-      "openalex_id": "https://openalex.org/W7248879859",
-      "doi": null,
-      "published": "2026-12-08",
-      "summary": "Autonomous AI agents built on large language models have begun to carry out scientific work, but they are not generally trusted to control large experimental facilities, such as particle accelerators. At accelerators, online optimizers are available in many control rooms and have been demonstrated on well-defined tuning problems. But the work around each run is still manual. An operator judges the machine state, chooses the task, sets variables, constraints, algorithm and hyperparameters, and decides what to do with the result. So these tools are used less than they could be. We call this the \"orchestration gap.\" We close it by giving these decisions to an agent built with the Osprey framework, in which a large language model calls tools. The agent drives optimizers, and an operator approves each plan first. We tested the same software stack on a different task at each of three facilities. At LCLS, the agent chose algorithms and hyperparameters and extended the tuning step by step to quadrupoles along the linac, increasing the FEL pulse intensity. At FACET-II, it ran the injector start-up tasks in sequence and decided after each one whether to repeat it, completing start-up faster than operators typically do. At the ALS, it assessed whether the injector needed tuning, then planned and carried out a refinement of the RF phases that increased the transfer-line charge. In each cas",
-      "relevance_score": 8,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
       "title": "Autonomous Knowledge Management Architecture Using Semantic Web Ontologies for Seamless Organizational Information Handoff and Strategic Decision Support in Multinational Enterprise Networks",
       "url": "https://doi.org/10.58346/jowua.2026.i4.031",
       "openalex_id": "https://openalex.org/W7242475243",
@@ -77,6 +37,16 @@
       "published": "2026-12-30",
       "summary": "Multinational corporations are becoming more dependent upon distributed information systems that facilitate cross-functional collaboration and strategic decision-making. Yet, heterogeneous data sources, disparate knowledge bases, and inconsistent organizational information often lead to knowledge loss, inefficiency, and delayed strategic decisions due to ineffective handoffs of information among organizations. Traditional knowledge management systems lack the semantic interoperability and reasoning intelligence needed for an effective handoff of information among organizational members. This study presents an Autonomous Knowledge Management Architecture (AKMA) that relies on the ontologies of the Semantic Web to facilitate semantic interoperability, autonomous knowledge discovery, and decision-making in multinational enterprise settings. The framework uses ontology-based knowledge representation, semantic knowledge graph creation, automated reasoning, context-aware information retrieval, and continual knowledge updating to provide consistent knowledge sharing and evidence-based strategic decision-making. This architecture aims to achieve semantic interoperability between diverse sources of enterprise information while maintaining organizational knowledge continuity. Experimentally evaluating the architecture, it is evident that it performs better than traditional approaches to ",
       "relevance_score": 6,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "From Predictive Analytics to Agentic Decision Intelligence: A Governance-Aware Framework for Human–AI Management Systems",
+      "url": "https://doi.org/10.22105/masi.v3i4.111",
+      "openalex_id": "https://openalex.org/W7249570229",
+      "doi": "https://doi.org/10.22105/masi.v3i4.111",
+      "published": "2026-12-12",
+      "summary": "Organizations are moving beyond dashboards and predictive models toward Artificial Intelligence (AI) systems that can interpret goals, plan multi-step work, invoke digital tools, and initiate actions. Yet management research still lacks a coherent model for deciding when such autonomy creates value and when it creates unacceptable organizational risk. This conceptual article develops the construct of Agentic Decision Intelligence (ADI) to describe governance-bounded AI-enabled decision systems that combine analytical inference, Large Language Model (LLM) reasoning, organizational knowledge retrieval, tool use, and monitored action. Drawing on research in business analytics, human–AI collaboration, algorithmic management, explainability, trust, autonomous agents, and AI governance, the paper develops a five-layer architecture linking organizational sensing, evidence construction, decision reasoning, controlled execution, and learning. It then introduces a decision-rights model that assigns human and machine authority according to consequence severity, environmental uncertainty, reversibility, and evidentiary strength. Four governance mechanisms, provenance, permissioning, escalation, and continuous assurance, are integrated into the architecture so that autonomy becomes conditional rather than binary. The resulting framework explains why agentic systems should not be evaluated o",
+      "relevance_score": 5,
       "matched_query": "cross-model handoff language model agents"
     },
     {
@@ -130,6 +100,26 @@
       "matched_query": "automated AI research experimentation"
     },
     {
+      "title": "ReactionSeek 2.0: Page-Grounded Reaction Extraction from Chemical Literature with Vision-Language Models",
+      "url": "https://doi.org/10.31635/ccschem.026.202608734",
+      "openalex_id": "https://openalex.org/W7224793862",
+      "doi": "https://doi.org/10.31635/ccschem.026.202608734",
+      "published": "2026-12-09",
+      "summary": "Reliable reaction data are essential for reaction prediction, synthesis planning, and AI-assisted studies in organic chemistry, yet reactions reported in synthetic papers are rarely available as directly AI-reusable records. Reaction context is often distributed across schemes, tables, captions, and nearby text, making reaction-data construction a chemically interpretive task. Here, we report ReactionSeek2.0, a page-grounded, chemistry-aware, human-in-the-loop curation workflow that converts published synthetic chemistry papers into traceable reaction records while preserving links to the original page evidence for review. On a benchmark of ten papers containing 679 curated reactions, ReactionSeek2.0 achieved a canonical weighted-detail F1 score of 0.770. We further extracted primary-aminocatalysis literature, providing a data-driven view of methodology development. ReactionSeek2.0 provides organic chemists with a practical route to build customized data resources from their own research fields and to better connect synthetic methodology development with the rapidly expanding landscape of AI-assisted chemistry. To this end, a web-based open platform was constructed for the synthetic community.",
+      "relevance_score": 4,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Task Delegation towards AI Agents: An Organizational Perspective",
+      "url": "https://doi.org/10.1007/s10796-026-10847-8",
+      "openalex_id": "https://openalex.org/W7249453288",
+      "doi": "https://doi.org/10.1007/s10796-026-10847-8",
+      "published": "2026-12-09",
+      "summary": "As AI agents increasingly exhibit autonomy, contextual awareness, and decision-making capabilities, they become viable recipients of delegated tasks. Unlike human delegates, however, they lack shared norms and institutional accountability, challenging established coordination structures. Prior research has examined delegation mainly at the individual level, while outsourcing studies provide useful organizational decision logics for assessing tasks, risks, and benefits but rely on contractual control that does not translate to autonomous systems. This study introduces an organizational perspective, conceptualizing task delegation to AI agents as organizational decision-making about whether, where, and under which conditions selected task-related rights and responsibilities are assigned to AI agents within organizational task processes. Drawing on two systematic literature reviews and expert interviews, we develop a multi-level decision framework that identifies key decision factors at the environmental, organizational, task, and delegation levels. The study integrates previously disconnected literature and provides a foundation for analyzing organizational task delegation towards AI agents.",
+      "relevance_score": 4,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "Llama-Polya: Instruction Tuning for Large Language Model Based on Polya’s Problem-Solving",
       "url": "https://doi.org/10.1007/978-3-032-31657-8_32",
       "openalex_id": "https://openalex.org/W7128710169",
@@ -150,12 +140,12 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "Evolution of Personality Trait Detection: From Machine Learning and Deep Learning to Multimodal and Foundation Models",
-      "url": "https://doi.org/10.14445/23488549/ijece-v13i11p106",
-      "openalex_id": "https://openalex.org/W7248773659",
-      "doi": "https://doi.org/10.14445/23488549/ijece-v13i11p106",
+      "title": "Dynamical Translation of Generative Seeds: Categorical Invariant Transport Across Heterogeneous Relational Systems and Boundary-Crossing Pedagogy",
+      "url": "https://zenodo.org/records/24973830",
+      "openalex_id": "https://openalex.org/W7248760151",
+      "doi": "https://doi.org/10.17613/3kbjq-djy32",
       "published": "2026-12-08",
-      "summary": "Personality Trait Detection is an interdisciplinary field of study combining the fields of psychology and artificial intelligence, machine learning, NLP, computer vision, affective computing and HCI. Advancements in machine learning and deep learning have transformed the traditional questionnaire-based and handcrafted-feature approach to personality assessment into an automated, multimodal and data-driven prediction. This survey systematically looks at research mostly published between 2022 and 2026, with a focus on research evolution, data sources and modalities, approaches to learning, multimodal fusion, datasets, assessment practices, applications, and future challenges. There is evidence in the literature that the shift is towards the use of principally text-based and social media, and the involvement of linguistic, visual, auditory, physiological, behavioral, contextual and clinical data. Transformers, Large Language Models (LLMs), multimodal learning, generative AI, and personality-aware human-AI systems are examples of methodological advancements that have advanced from traditional machine learning and deep neural networks. However, a number of challenges need to be addressed for these advances to be realized, such as small or biased data sets, linguistic and cultural bias, limited psychological validation, limited generalization from subject to subject, limited longitud",
+      "summary": "Cross-domain knowledge transfer routinely fails when practices, models, or institutional routines successful in one setting enter another governed by distinct feedback rhythms, structural constraints, and social stakes. Conventional transfer theories and policy-diffusion paradigms frequently treat portable knowledge as a static artifact amenable to literal replication, trapping practitioners between mechanical copy-paste failure and unanchored local assimilation. This paper investigates how generative invariants travel across heterogeneous relational systems while avoiding rigid formalism and hollow conformity, how dynamical mismatch and non-Abelian adaptation geometry govern transplant viability, how donor lineage persists inside hosts without cultural homogenization, and how education can cultivate transfer competence as a disciplined dynamical practice. The study constructs a unified categorical, differential-geometric, field-theoretic, physical, and philosophical theory of Dynamical Translation. Integrating hermeneutics, comparative East Asian and Western practical epistemology, boundary-object theory, and Generative-Relational Theory, the framework models living domains as fibered relational systems and extracts portable generative seeds via quotient factorization modulo local soil automorphisms. Dynamical Translation is formalized through lax functors with bounded morphol",
       "relevance_score": 3,
       "matched_query": "metacognition self-improving AI agents"
     },
@@ -166,26 +156,6 @@
       "doi": "https://doi.org/10.64488/kwmij.v2i2.63",
       "published": "2027-11-14",
       "summary": "Daylight is a valued architectural resource in museum design, yet uncontrolled daylight exposes cultural artifacts to fading, embrittlement, colour change, ultraviolet degradation, glare, and thermal stress. This exploratory article examines how the body form and architectural elements of a cultural museum in Ikom, Cross River State, Nigeria, can optimize daylight while protecting light-sensitive artifacts. Using an exploratory, mixed-methods, design-based approach, and the study integrates literature review, climate and site analysis, cultural heritage assessment, case-study review, and daylight-performance simulation. The article proposes a “Sheltered Grove of Memory” concept: a compact, clustered museum form in which bright public and circulation spaces are separated from low-light, conservation-controlled galleries. The proposed strategy uses deep-plan gallery cores, shaded courtyards, high-level clerestories, roof monitors, light wells, external shading fins, light shelves, diffusing ceilings, ultraviolet-filtered glazing, and automated shading. Conservation thresholds guide the design: a maximum of approximately 50 lux for highly sensitive artifacts, 150–200 lux for moderately sensitive artifacts, and up to 300 lux for durable materials such as stone, ceramic, and metal. The study argues that successful tropical museum daylighting depends not on maximizing transparency bu",
-      "relevance_score": 2,
-      "matched_query": "persistent agent memory"
-    },
-    {
-      "title": "New Model for Analyzing Network Attacks to Protect Educational System Networks",
-      "url": "https://doi.org/10.62671/perfect.v4i1.335",
-      "openalex_id": "https://openalex.org/W7225575970",
-      "doi": "https://doi.org/10.62671/perfect.v4i1.335",
-      "published": "2027-01-02",
-      "summary": "Digital transformation has increased the dependence of educational institutions on reliable computer networks and secure information services. In Iraq, this development strengthens the need to protect institutional resources against malicious traffic while maintaining access for legitimate users. The problem addressed in this study is the accurate classification of normal network activity and multiple categories of cyberattacks. An intrusion detection framework based on extreme gradient boosting is proposed to analyze network flows through supervised machine learning. The framework incorporates data cleaning, missing-value treatment, label encoding, feature normalization, feature engineering, model training, and performance evaluation. Experiments use the intrusion detection benchmark released by the Canadian Institute for Cybersecurity in 2017, with eighty percent of the working data allocated to training and twenty percent to testing. The reported results show an accuracy of 98.70%, precision of 98.41%, recall of 99.11%, and a harmonic mean of precision and recall of 98.76%. These findings indicate promising classification performance and a useful balance between identifying attacks and maintaining prediction precision within the evaluated data. The results support further investigation of boosted decision trees for educational network protection. However, aggregate performan",
-      "relevance_score": 2,
-      "matched_query": "persistent agent memory"
-    },
-    {
-      "title": "A Survey of Generative Categories and Techniques in Multimodal Generative Models",
-      "url": "https://doi.org/10.32604/cmc.2026.091637",
-      "openalex_id": "https://openalex.org/W4415110218",
-      "doi": "https://doi.org/10.32604/cmc.2026.091637",
-      "published": "2027-01-01",
-      "summary": "Multimodal generative models (MGMs) have rapidly expanded beyond text generation to encompass images, music, video, human motion, and 3D objects. This survey categorises six primary text-conditioned generative modalities and examines how four techniques, namely self-supervised learning, mixture of experts, reinforcement learning from human feedback, and chain-of-thought prompting, are adapted across them, distinguishing shared mechanisms from experimentally supported benefits. We organise evaluation around faithfulness, compositionality, and robustness, and interpret evidence within each study’s protocol. Selected within-study comparisons reported in the reviewed literature support four findings: preference gains need not improve text relevance, and reward optimisation can reduce within-prompt diversity; intermediate plans require tests of their realisation in final outputs; expert granularity changes the mechanism and its storage, computation, and runtime costs; and gains against an optimisation score need confirmation outside that scoring path. We further analyse trustworthiness risks, including bias, privacy leakage, and misuse of generated media, and examine the evidence for mitigation strategies.",
       "relevance_score": 2,
       "matched_query": "persistent agent memory"
     },
@@ -228,6 +198,16 @@
       "summary": "Consumers frequently disengage from AI service encounters because they doubt whether chatbots can resolve their requests. Although human–AI hybrid systems provide human backup, this capability is often concealed. Drawing on Uncertainty Reduction Theory and Cognitive Appraisal Theory, we examine when human assurance—an upfront statement that users may transfer to a human if the AI cannot resolve the request—improves pre-interaction expectations. A between-subjects online experiment (N = 217) and a within-subject EEG experiment (N = 35) show that assurance increases expected system capability and expected satisfaction, with larger effects under high task complexity. Expected system capability mediates this relationship. EEG results reveal early frontal theta synchronization followed by later frontal alpha desynchronization under high complexity, a temporal pattern consistent with affective engagement and cognitive elaboration. These findings identify human assurance as a task-contingent cue that makes hybrid systems’ recourse capability visible.",
       "relevance_score": 2,
       "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Conceptualising Generative Artificial Intelligence as an Instrument for Learning: A Postphenomenological Exploration Drawing on Don Ihde",
+      "url": "https://doi.org/10.65343/erd.v3i1.183",
+      "openalex_id": "https://openalex.org/W7249620185",
+      "doi": "https://doi.org/10.65343/erd.v3i1.183",
+      "published": "2026-12-09",
+      "summary": "Educational debate about generative artificial intelligence (GenAI) has oscillated between optimistic accounts of transformation and concerns about plagiarism, cognitive offloading, diminished human agency and the erosion of authentic learning. This conceptual article moves beyond the conception of GenAI as a neutral tool to examine it as a responsive yet bounded instrument for learning and creative production. Drawing on Don Ihde’s postphenomenology—particularly human–technology relations, technological mediation and multistability—and informed by critical posthumanism, I argue that GenAI’s educational possibilities emerge through situated, iterative relations among human intention, technological affordances, designed constraints, sociocultural contexts and pedagogical purposes. The analysis brings Ihde’s framework into dialogue with empirical research on cognitive offloading, metacognition and AI tutoring design. It makes three contributions: a critical musical-instrument analogy that foregrounds skilled, responsive engagement; the concept of asymmetrical relational agency, which recognises distributed agency without displacing human moral responsibility; and five propositions for analysing GenAI in education. The central claim is that generated output is not, in itself, evidence of learning: what matters is the quality of the learning relation. Using GenAI, therefore, is not",
+      "relevance_score": 2,
+      "matched_query": "metacognition self-improving AI agents"
     },
     {
       "title": "SOMA: Transactional Migration of Live Python Sessions Across Heterogeneous Runtimes (Industry Track)",
@@ -306,6 +286,26 @@
       "doi": "https://doi.org/10.20491/isarder.2025.2124",
       "published": "2026-12-19",
       "summary": "Purpose –This study aims to explore how Human Resource Management (HRM) strategies can enhance Crew Resource Management (CRM) effectiveness in the context of emerging technologies such as artificial intelligence (AI) and augmented reality (AR) in aviation. While these technologies improve operational efficiency, they also highlight the critical need for maintaining human oversight and decision-making processes.Design/methodology/approach –The research employs a qualitative methodology grounded in Socio-Technical Systems (STS) theory. Data were collected through interviews with 15 aviation experts, including pilots, HR professionals, and operations managers, and analyzed using thematic analysis with NVivo software. Results–The findings indicate that while automation significantly enhances operational efficiency, maintaining manual skills and human decision-making remains essential for sustainable operations. The study also identifies the need for HR strategies to adapt to technological change through enhanced training programs, continuous learning initiatives, and revised recruitment practices. Discussion –This study contributes to STS theory by emphasizing the importance of balancing technological and social systems to ensure effective CRM in aviation. Practical recommendations for HR strategies are provided, including improving training programs, fosteringa culture of continuo",
+      "relevance_score": 1,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Application of Adaptive Learning Technologies in Maritime Education and Training",
+      "url": "https://hdl.handle.net/11250/5606463",
+      "openalex_id": "https://openalex.org/W7242689792",
+      "doi": null,
+      "published": "2026-12-17",
+      "summary": "Maritime education and training (MET) is going digital while operating under one of the most demanding regulatory regimes in professional education, the STCW Convention. Adaptive learning technologies (ALT), which adjust content, pacing and feedback to the individual learner, promise more efficient and personalised competency development, yet their adoption in MET is uneven and poorly understood. This thesis asks how ALT can be adopted responsibly and effectively in MET and answers the question at four levels through four appended papers. At the individual level, a PLS-SEM study of 104 maritime educators from five continents shows that technological proficiency is the strongest antecedent of the perceived usefulness of ALT (β = 0.457), that usefulness drives the perceived need for adaptivity (β = 0.421), and that implementation challenges weaken usefulness (β = −0.223). At the organisational level, a second model on the same survey shows that educator attitudes translate into perceived institutional readiness mainly through perceived usefulness (indirect β = 0.202), explaining 42.8% of the variance in readiness; in MET this translation is inseparable from judgements about regulatory fit. At the technical level, a design-science study builds a retrieval-augmented feedback system on a locally deployed, QLoRA-optimised Mistral-7B model that produces STCW-aligned feedback on multip",
+      "relevance_score": 1,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Governing Non-Deterministic Intelligence Through Decision-Centred Ontology and Conformance",
+      "url": "https://doi.org/10.5281/zenodo.24986364",
+      "openalex_id": "https://openalex.org/W7248762561",
+      "doi": "https://doi.org/10.5281/zenodo.24986364",
+      "published": "2026-12-09",
+      "summary": "A research report, released as a working paper, arguing that the decision, not the model or its output, should be the governed object in AI systems. It defines the NOMARK Decision Ontology (NDO 1.0.0-rc1), nine axioms, a contract for a valid decision and five conformance levels, analyses the same record structure at four scales, and presents one case study on the author's own system. The report has not been independently reviewed; its limitations are listed in the text. The author is a director of NOMARK Pty Ltd, which builds tools on this work. No external funding.",
       "relevance_score": 1,
       "matched_query": "cross-model handoff language model agents"
     }
