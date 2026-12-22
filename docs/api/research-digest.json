@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-21T11:56:15.404780+00:00",
+  "generated_at_utc": "2026-12-22T11:43:36.647223+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -9,6 +9,16 @@
     "metacognition self-improving AI agents"
   ],
   "papers": [
+    {
+      "title": "CatalyticSkills: An Agent-Executable Framework for Machine Learning Interatomic Potential-Driven Homogeneous Catalyst Design and Evaluation",
+      "url": "https://doi.org/10.26434/chemrxiv.15014565/v1",
+      "openalex_id": "https://openalex.org/W7253879030",
+      "doi": "https://doi.org/10.26434/chemrxiv.15014565/v1",
+      "published": "2026-12-21",
+      "summary": "High-throughput computational screening of homogeneous catalysts requires evaluating transition states, catalytic cycles, and conformer ensembles across large libraries, which remains computationally prohibitive with density functional theory (DFT) alone. Although foundation machine learning interatomic potentials (MLIPs) substantially accelerate atomistic calculations, routine catalyst screening still demands consistent three-dimensional structure generation, reliable saddle-point refinement, solvation treatment, and automated chemical validation. Here, we present CatalyticSkills, a modular, agent-executable framework of reusable scientific skills that pairs general-purpose large language model (LLM) agents with deterministic chemical validation for MLIP-driven homogeneous catalyst evaluation. Through standardized interfaces, these skills integrate template-guided structure assembly, constrained preoptimization, analytical-Hessian-assisted saddle-point refinement, implicit solvation, conformational sampling, ligand-property extraction, and reaction-mode verification. Guided by natural-language instructions, LLM agents invoke these skills for large-scale organocatalyst screening and transition-metal ligand evaluation. The framework was evaluated through two autonomous workflow demonstrations and two complementary applications in homogeneous catalysis. In a screen of 3,838 terti",
+      "relevance_score": 10,
+      "matched_query": "cross-model handoff language model agents"
+    },
     {
       "title": "Making AI Memory Transparent: Explainability for Persistent State in Agentic Systems",
       "url": "https://doi.org/10.1007/978-3-032-38436-2_1",
@@ -20,22 +30,32 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "A Method for Large Language Model Learning Through Fully Externalized Memory",
-      "url": "https://doi.org/10.5281/zenodo.25430165",
-      "openalex_id": "https://openalex.org/W7252977220",
-      "doi": "https://doi.org/10.5281/zenodo.25430165",
-      "published": "2026-12-19",
-      "summary": "This paper presents MemoryLibrary2AI (MLA), an open-source architecture and practical implementation demonstrating that continual knowledge acquisition, retention, retrieval, updating, and inheritance can be achieved through fully externalized memory without modifying the parameters of an already-trained Large Language Model (LLM). MLA separates persistent knowledge management from model-dependent reasoning by combining established technologies: Zstandard lossless compression, deterministic indexing, SHA-256 source verification, and the Model Context Protocol (MCP). The Rust implementation demonstrates practical interoperability between ChatGPT and Qwen4, successful cross-session knowledge inheritance, and persistent access to accumulated knowledge independently of the inference model. The evaluated implementation passed all 35 automated tests without compiler warnings or test failures. An operational storage snapshot occupied only 112.1 MiB. The central contribution is the separation of the lifetime of accumulated knowledge from the lifetime of the AI model itself. This enables models and agents to be replaced or upgraded without discarding previously acquired knowledge. The source code is publicly available under the MIT License. GitHub repository:https://github.com/elementary-particles-Man/MemLib2AI",
-      "relevance_score": 9,
+      "title": "Effects of Information-Sharing Mechanisms on Large Language Model Agents in Software Development",
+      "url": "https://doi.org/10.54254/2755-2721/2027.se40333",
+      "openalex_id": "https://openalex.org/W7253894685",
+      "doi": "https://doi.org/10.54254/2755-2721/2027.se40333",
+      "published": "2026-12-21",
+      "summary": "This study examines how information-sharing mechanisms affect the quality and failure pathways of large language model agents in software development. Full sharing, role-directed sharing, summary sharing, and a single-agent baseline were compared on Python programming tasks in an online-meeting scenario under a common model and evaluation protocol. Delivery quality was assessed using hidden tests, and a prespecified sample was reviewed to trace business rules from source requirements to final code. In an analysis following the recovery of technical failures, full sharing and the single-agent baseline had the highest descriptive delivery quality, but the overall difference among conditions was not statistically significant. In the reviewed runs, summary sharing omitted requirements during handoff, whereas role-directed sharing preserved received requirements but still produced implementation errors. No evaluable source-requirement errors were observed, so their propagation could not be estimated. These findings suggest that evaluating information sharing in multi-agent software development requires tracing both requirement handoffs and subsequent implementation, as the conditions showed different failure pathways despite no significant overall difference in delivery quality.",
+      "relevance_score": 8,
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "Where Agent Guarantees Break: Transferring Computer Science Contracts to Agent Harnesses",
-      "url": "https://doi.org/10.5281/zenodo.25424831",
-      "openalex_id": "https://openalex.org/W7253007099",
-      "doi": "https://doi.org/10.5281/zenodo.25424831",
-      "published": "2026-12-19",
-      "summary": "What can an agent harness observe before it lets a worker act? This study catalogues 113 computing constructs, records 73 mappings to agent engineering and implements 39 prototypes. A paired recovery study found no reliable advantage for either reflection or restart. In 53 of the 56 cases that defeated all three policies, one change to grade order reproduces the first wrong output. The same output admits another explanation. An ownership check eliminated all 5,916 losses in an enumerated grammar, while 56 of 100 separately designed challenge programs bypassed it. The paper gives five conditional arguments, an executable example and a comparison with assigned review costs. The deterministic comparison adds no live model trials. An offline Atlas, portable article source and companion films accompany the paper. Live Interactive Atlas (113 constructs, 73 fidelity-labeled Appendix 15 mappings, 154 historical mechanisms across the 1930s-2020s, and 15 deep dossiers): https://cs-ae-concept-map.vercel.app Deposit contents: the 91-page RC10 manuscript (paper.pdf), standalone offline Interactive Atlas (research-atlas-complete-2026-12-17-rc10.html), portable LaTeX source with seven vector plates (cs-ae-g6-rc10-tex.zip), an 8m 53s commercial overview film covering 1930s-2026 history and the Appendix 15 map (cs-ae-history-1080p-web.mp4 and .vtt), and a 4m 34s technical companion film coverin",
+      "title": "AgentR: A Stateful and Recovery‐Aware Software Architecture for LLM‐Based Auditable Workflows",
+      "url": "https://doi.org/10.1002/spe.70136",
+      "openalex_id": "https://openalex.org/W7203659845",
+      "doi": "https://doi.org/10.1002/spe.70136",
+      "published": "2026-12-20",
+      "summary": "Context Modern large language model (LLM)‐based applications increasingly require multi‐stage execution, persistent intermediate states, failure recovery, and auditable usage accounting. However, many applications still rely on stateless prompt‐response interactions or session‐bounded conversational systems, limiting their recoverability, traceability, and reproducibility. Objective This work presents AgentR, a stateful and recovery‐aware software architecture designed to support persistent, auditable LLM workflows, using scientific literature review as a representative application domain. Method AgentR represents research intent, generated queries, candidate‐paper assessments, and gap analyses as durable workflow artifacts. It integrates PostgreSQL‐based persistence with asynchronous BullMQ/Redis orchestration, explicit state transitions, exponential‐backoff retries, orphan‐job detection, credit‐aware execution, transaction‐coupled token‐cost logging, and Type‐2 slowly changing pricing records. The architecture is evaluated using development telemetry from a working prototype. Results The evaluation records a 99.2% job‐completion fraction, with mean LLM call latencies of 9.0, 18.9, and 25.4 seconds for intent decomposition, query generation, and paper scoring, respectively. Monte Carlo simulation based on the observed execution‐duration distribution suggests an approximately 3",
+      "relevance_score": 8,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "The Vog Mur Engine — Living Worlds Field Kit v0.1.3",
+      "url": "https://doi.org/10.5281/zenodo.25454127",
+      "openalex_id": "https://openalex.org/W7253220781",
+      "doi": "https://doi.org/10.5281/zenodo.25454127",
+      "published": "2026-12-20",
+      "summary": "The Vog Mur Engine — Living Worlds Field Kit v0.1.3 is a game-agnostic, human- and machine-readable framework for the creation, simulation and maintenance of persistent, interconnected tabletop role-playing game (TTRPG) environments. Developed at the Coherence Dynamics Laboratory (CDL), the engine explores the application of systems dynamics, recursive decision-making, resource conservation, relational modelling, temporal synchronization and historical continuity to interactive fictional environments. Its central premise is that a fictional world should possess an independent existence within the simulation, extending beyond the immediate activities and observations of its player characters. Non-player characters (NPCs) pursue individual objectives, maintain asymmetric relationships, participate in economic and social networks, consume resources and experience the consequences of events occurring throughout their environment. The architecture centres on a Master Cohesion Ledger (MCL), an append-only historical record that supports the reconciliation of independently progressing character timelines, environmental conditions, material transactions, obligations and causal dependencies. Deferred resolution allows portions of the simulated environment to remain incompletely specified until their consequences become relevant, while preserving previously established historical constra",
       "relevance_score": 8,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -46,26 +66,6 @@
       "doi": "https://doi.org/10.58346/jowua.2026.i4.031",
       "published": "2026-12-30",
       "summary": "Multinational corporations are becoming more dependent upon distributed information systems that facilitate cross-functional collaboration and strategic decision-making. Yet, heterogeneous data sources, disparate knowledge bases, and inconsistent organizational information often lead to knowledge loss, inefficiency, and delayed strategic decisions due to ineffective handoffs of information among organizations. Traditional knowledge management systems lack the semantic interoperability and reasoning intelligence needed for an effective handoff of information among organizational members. This study presents an Autonomous Knowledge Management Architecture (AKMA) that relies on the ontologies of the Semantic Web to facilitate semantic interoperability, autonomous knowledge discovery, and decision-making in multinational enterprise settings. The framework uses ontology-based knowledge representation, semantic knowledge graph creation, automated reasoning, context-aware information retrieval, and continual knowledge updating to provide consistent knowledge sharing and evidence-based strategic decision-making. This architecture aims to achieve semantic interoperability between diverse sources of enterprise information while maintaining organizational knowledge continuity. Experimentally evaluating the architecture, it is evident that it performs better than traditional approaches to ",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "CaveAgent: Transforming LLMs into Stateful Runtime Operators",
-      "url": "https://doi.org/10.1145/3872974",
-      "openalex_id": "https://openalex.org/W7118618871",
-      "doi": "https://doi.org/10.1145/3872974",
-      "published": "2026-12-19",
-      "summary": "LLM-based agents remain constrained by text-centric tool-use paradigms that struggle with long-horizon tasks due to fragile multi-turn dependencies and context drift. We present CaveAgent, a framework that shifts LLM tool use from “LLM-as-Text-Generator” to “LLM-as-Runtime-Operator.” CaveAgent pairs a semantic stream for reasoning with a runtime stream backed by a persistent Python environment, which holds the state: complex Python objects (e.g., DataFrames) are injected and retrieved and persist across turns as high-fidelity external memory. A skill layer extends the Agent Skills standard with executable functions and typed objects, and the inspectable runtime lets the state an agent produces be checked programmatically. Across six LLMs, CaveAgent improves success in 11 of 12 settings on Tau \\({}^{2}\\) -bench (up to +13.5 percentage points on retail tasks, where the largest gains survive task-level paired intervals), and under it the three open-source models reach 94.0–94.7% on the Berkeley Function Calling Leaderboard. In a four-model token-efficiency study it has the lowest token cost per completed turn on every model (JSON function calling costs 1.10–1.66 \\(\\times\\) as much and makes more LLM calls), and a capability-matched ablation locates the gain in how results cross the runtime boundary: agents that return results as text fail on all 468 runs whose estimated answer exc",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "DZEVA: A Context-Aware, Human-Governed Agentic AI Platform for Business Operations",
-      "url": "https://doi.org/10.5281/zenodo.24345981",
-      "openalex_id": "https://openalex.org/W7252917319",
-      "doi": "https://doi.org/10.5281/zenodo.24345981",
-      "published": "2026-12-19",
-      "summary": "Small businesses often manage customer relationships through messaging applications, social platforms, telephone calls, spreadsheets and staff memory. The resulting difficulty is not simply answering messages; it is coordinating context, responsibility, permissions, records and follow-through. A conversational AI system may produce a plausible reply while a booking, escalation, payment confirmation or record update remains incomplete. This report presents DZEVA as a standalone product platform developed and operated by ECHUKU DEVELOPMENT. It examines the gap between generated responses and verifiably completed business work and introduces two complementary frameworks: DZEVA (Domain Native, Zero Friction, Ethical Autonomy, Verify Execution and Adaptive Intelligence) for product- and agent-level design, and TRUST (Test before adoption, Respect privacy, Upskill employees, Safeguard people and operations, and Track results) for organisational AI adoption. The report synthesises research on language-model agents, human-automation interaction, human-AI design and AI risk management; sets out a logical architecture for bounded, reviewable execution; and proposes an evaluation protocol for verification, escalation and operational outcomes. A documentary review identifies a Dzeva product announcement dated 25 April 2026, a founder-authored public article dated 11 May 2026, FirstSited de",
       "relevance_score": 6,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -110,12 +110,12 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "Speculation Specification: Retrieval-Centric Reasoning Agent",
-      "url": "https://doi.org/10.5281/zenodo.25413402",
-      "openalex_id": "https://openalex.org/W7252978034",
-      "doi": "https://doi.org/10.5281/zenodo.25413402",
-      "published": "2026-12-19",
-      "summary": "Purpose and scope A system that answers questions and completes tasks when most information is accessible but held elsewhere (databases, APIs, archives, instruments, people). It stores little knowledge itself. Its competence is knowing what it does not know, where answers live, how to retrieve them, and how far to trust them. In scope: question answering, research synthesis, decision support, monitoring. Out of scope: autonomous irreversible actions, training methods, hardware",
+      "title": "Agentic AI in Manufacturing: A Critical Review and a Verification-Gated Autonomy Framework with a Reliability, Safety and Cost Simulation",
+      "url": "https://doi.org/10.21203/rs.3.rs-12126050/v1",
+      "openalex_id": "https://openalex.org/W7253864065",
+      "doi": "https://doi.org/10.21203/rs.3.rs-12126050/v1",
+      "published": "2026-12-21",
+      "summary": "Language-model agents that plan, call tools and act on their surroundings are increasingly proposed for scheduling, process planning, PLC programming and shop-floor control, yet the evidence that would justify giving them authority in production has not been examined closely. This paper reviews that evidence critically. The review rests on 143 sources: a core corpus of 60 works on agentic AI and a supporting corpus of 83 works on digital twins, data assimilation, uncertainty quantification and change detection. The search protocol, eligibility rules and evidence-coding scheme are reported in full. Of the 19 manufacturing studies in the core corpus, 5 are reviews or conceptual frameworks, 9 are simulation or benchmark studies and 5 are laboratory testbeds; none reports an industrial production deployment. Four weaknesses recur: dependence on simulation, comparison with weak baselines, success reported as a single mean rather than as repeatability, and safety handled at the level of the prompt. To make the critique quantitative, the paper proposes Verification-Gated Autonomy (VGA), a framework that pairs six architectures (A0 to A5) with the assurance layers each requires and supplies closed-form expressions for completion, safe halt, unsafe action, pass^k and expected cost. The closed forms agree with an event-level Monte Carlo simulation to within 0.0008 (400,000 episodes per a",
       "relevance_score": 4,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -140,6 +140,16 @@
       "matched_query": "persistent agent memory"
     },
     {
+      "title": "ESCA 3.0 — Extension EditionA Typed Bridge Language for Determinism, Bell Non-Localityand General Relativity;Closure of the SESI–CSL–GR Hypotheses by Discharge;Cosmic Expansion, Dark Energy, Wormholes, AGI and a Post-Quantum Door;and a Referee-Grade Evaluation of the MSPS Chips and Fabrication Machines : Revision 2",
+      "url": "https://doi.org/10.5281/zenodo.25437435",
+      "openalex_id": "https://openalex.org/W7253134254",
+      "doi": "https://doi.org/10.5281/zenodo.25437435",
+      "published": "2026-12-20",
+      "summary": "",
+      "relevance_score": 3,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "Body Form and Architectural Elements for Conservation-Led Daylight Optimization in Cultural Museum: A Case Study of Ikom, Cross River State, Nigeria",
       "url": "https://doi.org/10.64488/kwmij.v2i2.63",
       "openalex_id": "https://openalex.org/W7233225145",
@@ -148,6 +158,16 @@
       "summary": "Daylight is a valued architectural resource in museum design, yet uncontrolled daylight exposes cultural artifacts to fading, embrittlement, colour change, ultraviolet degradation, glare, and thermal stress. This exploratory article examines how the body form and architectural elements of a cultural museum in Ikom, Cross River State, Nigeria, can optimize daylight while protecting light-sensitive artifacts. Using an exploratory, mixed-methods, design-based approach, and the study integrates literature review, climate and site analysis, cultural heritage assessment, case-study review, and daylight-performance simulation. The article proposes a “Sheltered Grove of Memory” concept: a compact, clustered museum form in which bright public and circulation spaces are separated from low-light, conservation-controlled galleries. The proposed strategy uses deep-plan gallery cores, shaded courtyards, high-level clerestories, roof monitors, light wells, external shading fins, light shelves, diffusing ceilings, ultraviolet-filtered glazing, and automated shading. Conservation thresholds guide the design: a maximum of approximately 50 lux for highly sensitive artifacts, 150–200 lux for moderately sensitive artifacts, and up to 300 lux for durable materials such as stone, ceramic, and metal. The study argues that successful tropical museum daylighting depends not on maximizing transparency bu",
       "relevance_score": 2,
       "matched_query": "persistent agent memory"
+    },
+    {
+      "title": "Seeing the Student Again: A Human-Centered Teaching Philosophy and a Two-Way Video–AI Learning Loop for Assessment in the Age of Generative AI",
+      "url": "https://doi.org/10.5281/zenodo.25464382",
+      "openalex_id": "https://openalex.org/W7253106273",
+      "doi": "https://doi.org/10.5281/zenodo.25464382",
+      "published": "2027-01-03",
+      "summary": "Generative artificial intelligence (AI) can now produce credible responses to most written assignments, which weakens the evidentiary value of take-home work as a record of what a student understands. MIT's Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training (2026) responded by recommending oral examinations, portfolios, in-person project work, a regular social component in every subject, and a clear AI policy for every course. This article argues that such institutional recommendations require a teaching philosophy that explains why students learn and what instructors should do in ordinary courses. Drawing on research on provisional selves, human–AI career integration, the zone of proximal development, experiential learning, and feedback, I develop five pedagogical commitments: systems thinking, evidence-based management, experiential learning, accessible multimodal instruction, and developmental mentorship. I then describe how these commitments operate in a two-way video–AI learning loop that combines a structured prompting framework (ROITC), AI-partnered applied projects, student video explanations, AI-supported first-pass rubric evaluation with full instructor review, and relational video feedback. An instructor-reported pilot of 20 on-demand oral examination cases suggests initial operational feasibility; workload savings and scoring reliability were no",
+      "relevance_score": 2,
+      "matched_query": "automated AI research experimentation"
     },
     {
       "title": "Robotic data management for trustworthy AI: A perspective from the perovskite semiconductor community",
@@ -190,6 +210,16 @@
       "matched_query": "metacognition self-improving AI agents"
     },
     {
+      "title": "Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies",
+      "url": "https://doi.org/10.1038/s41539-026-00478-8",
+      "openalex_id": "https://openalex.org/W7253178815",
+      "doi": "https://doi.org/10.1038/s41539-026-00478-8",
+      "published": "2026-12-21",
+      "summary": "Generative artificial intelligence (GenAI) is increasingly integrated into embodied learning, yet evidence on its educational applications, design configurations, and outcomes remains fragmented. We systematically reviewed 39 empirical studies identified through searches of four databases and citation tracking. All included studies were published in 2025 or 2026, and nearly three-quarters of studies were conducted in higher education. Three recurrent design configurations were identified: AI-mediated simulation and role enactment, AI-scaffolded exploration and inquiry, and AI-enabled feedback and regulation. GenAI most often functioned as an instructional scaffold or situated role-play partner in virtual environments, whereas higher-degree sensorimotor embodiment remained uncommon. Studies were predominantly experimental, used small to medium samples, and involved brief interventions. Cognitive and perception-related outcomes were reported most frequently, and behavioral outcomes were assessed less often. This review characterizes the design and evaluation of GenAI-augmented embodied learning and highlights the need to examine how learners’ actions and use of GenAI support during embodied tasks relate to longer-term learning outcomes.",
+      "relevance_score": 2,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
       "title": "Constructing an Instructional Pathway for Senior High School English Writing Based on Harmer's Process Writing Theory",
       "url": "https://doi.org/10.63313/eh.9139",
       "openalex_id": "https://openalex.org/W7253767018",
@@ -208,16 +238,6 @@
       "summary": "The increasing global demand for aquatic food and the tightly coupled nature of aquaculture environments are driving a transition from passive monitoring toward autonomous and closed-loop farming systems. However, current research remains fragmented across sensing, analytics, and control, with limited integration into reliable real-time operational pipelines capable of functioning under uncertainty. This survey presents a comprehensive system-level review of smart aquaculture through a unified Sense–Understand–Decide–Act (SUDA) framework that connects multimodal sensing, artificial intelligence (AI)-driven understanding, autonomous decision-making, and physical actuation. Using the SUDA framework as an organizing structure, we synthesize advances in environmental, visual, and acoustic sensing; machine learning and deep learning for prediction and state estimation; edge and hybrid edge–cloud intelligence; and autonomous decision-making strategies ranging from rule-based systems to reinforcement learning. We further examine emerging supervisory intelligence layers, including digital twins, vision-language models, and large language model-assisted reasoning for simulation-driven optimization, human–AI interaction, and operational decision support. Our analysis reveals a clear transition from monitoring-oriented systems toward closed-loop autonomy, driven by advances in multimodal ",
       "relevance_score": 2,
       "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Using metaphors to modify the cognitive-attentional syndrome across psychiatric disorders: Clinical applications of metacognitive therapy",
-      "url": "https://doi.org/10.5662/wjm.125124",
-      "openalex_id": "https://openalex.org/W7212124788",
-      "doi": "https://doi.org/10.5662/wjm.125124",
-      "published": "2026-12-20",
-      "summary": "Metacognitive therapy (MCT) conceptualizes persistent psychological distress maintained by maladaptive cognitive regulation, and captured in the cognitive-attentional syndrome (CAS). Across psychiatric disorders, the CAS includes perseverative thinking, threat monitoring, maladaptive coping strategies, and dysfunctional metacognitive beliefs. Metaphors are widely leveraged in psychotherapy, but their psychiatric application is frequently intuitive and insufficiently linked to a defined maintaining mechanism. This narrative clinical minireview proposes a novel formulation-led framework for selecting metaphors based on the dominant CAS process rather than on diagnosis. It arranges metaphor use around repetitive negative thinking, threat monitoring, self-focused attention, interoceptive vigilance, maladaptive coping, positive and negative metacognitive beliefs, and deficits in metacognitive regulation. Each metaphor is tied to direct MCT intervention, including detached mindfulness, the attention training technique, worry postponement, intentional non-response, attentional disengagement, or metacognitive planning. The framework also sets out fidelity and safety rules. Metaphor work should be deferred temporarily when impaired reality testing, formal thought disorder, destabilizing dissociation, or an acute high-risk state blocks shared meaning or requires stabilization. Cautious u",
-      "relevance_score": 2,
-      "matched_query": "metacognition self-improving AI agents"
     },
     {
       "title": "The Tax Collectors of the Second Temple: Causes of Social Rejection and their Theological Reinterpretation in the following of Jesus",
@@ -288,26 +308,6 @@
       "summary": "PURPOSE: This study aims to decipher the black box of Human–AI collaboration in the process of organizational value creation. To this end, moving beyond technology acceptance models, it develops the Determinant-Mechanism-Outcome (D–M–O) model, an integrated process architecture, presented not as an empirically tested model but as a conceptual framework synthesized from a systematic literature review. The research focuses on explaining how organizational antecedents are transformed into strategic performance through specific micro-processes by conceptualizing Human–AI collaboration as a “generative architecture” driven by the synergy of human wisdom and machine computation. METHODOLOGY: Adopting a conceptual design based on a systematic literature review, the study analyzes 92 empirical articles through the PRISMA protocol. To synthesize fragmented findings, 261 unique study-level dyadic relationships (D–M, M–M, M–O), obtained after removing within-study duplicate dyads, were identified. Network-based centrality analysis was applied using the data derived from thematic and relational frequency analyses and these dyadic relationships. FINDINGS: The findings reveal that 91.95% of the examined relationships involve mediating mechanisms, challenging the traditional direct effect assumption in the literature. While Trust in AI emerged as the pivot node of the system with the highest ",
       "relevance_score": 1,
       "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "Adapting HR Strategies to Enhance CRM in Aviation: A Qualitative Study on Emerging Technologies Grounded in Socio-Technical Systems Theory",
-      "url": "https://doi.org/10.20491/isarder.2025.2124",
-      "openalex_id": "https://openalex.org/W4417525175",
-      "doi": "https://doi.org/10.20491/isarder.2025.2124",
-      "published": "2026-12-19",
-      "summary": "Purpose –This study aims to explore how Human Resource Management (HRM) strategies can enhance Crew Resource Management (CRM) effectiveness in the context of emerging technologies such as artificial intelligence (AI) and augmented reality (AR) in aviation. While these technologies improve operational efficiency, they also highlight the critical need for maintaining human oversight and decision-making processes.Design/methodology/approach –The research employs a qualitative methodology grounded in Socio-Technical Systems (STS) theory. Data were collected through interviews with 15 aviation experts, including pilots, HR professionals, and operations managers, and analyzed using thematic analysis with NVivo software. Results–The findings indicate that while automation significantly enhances operational efficiency, maintaining manual skills and human decision-making remains essential for sustainable operations. The study also identifies the need for HR strategies to adapt to technological change through enhanced training programs, continuous learning initiatives, and revised recruitment practices. Discussion –This study contributes to STS theory by emphasizing the importance of balancing technological and social systems to ensure effective CRM in aviation. Practical recommendations for HR strategies are provided, including improving training programs, fosteringa culture of continuo",
-      "relevance_score": 1,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Coercion, Contagion, and Accountability: Institutional Culture in a Contested Operating Environment (Interim Public Interest Reporting)",
-      "url": "https://doi.org/10.5281/zenodo.25427256",
-      "openalex_id": "https://openalex.org/W7252996488",
-      "doi": "https://doi.org/10.5281/zenodo.25427256",
-      "published": "2026-12-19",
-      "summary": "Coercion, Contagion, and Accountability: Institutional Culture in a Contested Operating Environment (Interim Public Interest Reporting) Deflecting institutional misconduct through narrow risk matrices and bureaucratic secrecy turns manageable errors into compounding human, legal, and strategic failures. This paper draws on more than 20 years of ethnographic and participant-observer study across Australian federal, state, and territory agencies, private-sector settings, and community spaces—including frontline health, education, justice, and policing agencies. It was supported by external partners in defence and security intelligence, including in partner nations, and drew on engagement with current and former members of regular and irregular special operations forces of various nations. That collaboration established a broad and incisive research scope, methodology, and mechanisms to drive immediate change in line with Australia's April 2026 National Defence Strategy. To date, the project has not relied on any direct funding or financial support from the Australian Government or state and territory governments. It stands as a proof of concept for inclusive and diverse thought in developing sound, future-proofed security policy and practice suited to the current hybrid threat environment. It relied on decentralised, specialist transdisciplinary operational and strategic logic wi",
-      "relevance_score": 1,
-      "matched_query": "cross-model handoff language model agents"
     }
   ],
   "paper_count": 30,
