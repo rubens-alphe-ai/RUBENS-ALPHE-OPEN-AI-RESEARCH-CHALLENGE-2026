@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-23T11:35:02.529766+00:00",
+  "generated_at_utc": "2026-12-24T11:38:17.160561+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -20,6 +20,16 @@
       "matched_query": "persistent agent memory"
     },
     {
+      "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+      "url": "https://arxiv.org/abs/2612.38711",
+      "openalex_id": "https://openalex.org/W7254218701",
+      "doi": null,
+      "published": "2026-12-23",
+      "summary": "As agents take on increasingly complex and demanding tasks, reliable long-horizon performance is becoming essential but remains difficult to achieve. This difficulty is evident in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier models in official direct-play evaluations. Parallel exploration at test time can improve performance by generating complementary experience, but shared notes alone do not establish which claims are supported, when they apply, or how conflicting accounts should be reconciled. We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context model examines agents' written memories and observer-view trajectories, producing collective entries with supporting evidence, epistemic status, and applicability conditions. Agents query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend heavily on the agent harness, we compare memory treatments under a shared parallel search protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions, so the no-consolidation baseline also retains a full parallel group at each new level. Under this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels. With GPT-5.6 Sol, it raises RHAE f",
+      "relevance_score": 7,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "Autonomous Knowledge Management Architecture Using Semantic Web Ontologies for Seamless Organizational Information Handoff and Strategic Decision Support in Multinational Enterprise Networks",
       "url": "https://doi.org/10.58346/jowua.2026.i4.031",
       "openalex_id": "https://openalex.org/W7242475243",
@@ -30,22 +40,42 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "AI-Driven Conversational Agents for High-Reliability Workforce Assessment and Training: The Aviation Case and Beyond",
-      "url": "https://doi.org/10.3991/ijac.v19i4.63383",
-      "openalex_id": "https://openalex.org/W7254002742",
-      "doi": "https://doi.org/10.3991/ijac.v19i4.63383",
-      "published": "2026-12-22",
-      "summary": "High-reliability organizations—from commercial aviation to healthcare, energy, and transportation—must select and continuously develop personnel whose judgment, communication, and composure under pressure directly affect operational safety. Conventional hiring pipelines, built around résumés and unstructured interviews, offer limited insight into how a candidate behaves under real operational pressure and are correspondingly difficult to standardize or audit. This paper presents a patented conversational-AI ecosystem, the e-REAL Smart Hiring AI, that reframes recruitment as a structured, evidence-based assessment process. Piloted with a European airline, the system combines automated CV screening, avatar-led structured interviews, scenario-based behavioral simulation, and rubric-driven competency analytics, delivered through intelligent digital humans across online and immersive “phygital” environments. Beyond detailing the aviation pilot and its five-dimensional competency model, this article situates the framework within high-reliability organizational theory, examines its transferability to healthcare, energy, and transportation, and discusses crosssector governance under the EU Artificial Intelligence Act. Preliminary indicators point to improved standardization, inter-rater alignment, and traceability relative to interview-only processes, suggesting that conversational AI,",
-      "relevance_score": 5,
+      "title": "The First Reply After Context Compaction in Five Language Models",
+      "url": "https://doi.org/10.5281/zenodo.25547593",
+      "openalex_id": "https://openalex.org/W7253967783",
+      "doi": "https://doi.org/10.5281/zenodo.25547593",
+      "published": "2026-12-23",
+      "summary": "When software replaces a conversation with a summary, how does the next reply change? We tested the first turn after verified manual compaction in the Pi agent host using 24 fictional projects. Five model configurations each answered the same 96 probes on branches with the earlier dialogue intact or compacted. Before compaction, question openings ranged from 1 to 92 per model. Immediately afterward, none of 480 replies opened with a question, although 444 contained a question mark. In a retrospective comparison, 472 of 480 replies grew longer, including 319 of 322 pairs in which neither reply opened with a question. A separate controlled replacement produced a similar length shift. Adding two earlier exchanges to a summary shortened 460 of 480 replies relative to the summary alone. For Claude Sonnet 4.6 the addition raised question openings from 5 to 70, yet only 26 of those 70 openings were followed by further text. With Gemini 3.7 Flash, reversing sentence order in the examples reduced matches to the original opening pattern from 59 to 42 of 96. These measurements describe a change in the structure of a turn. The design leaves the cause of the change and its value to users open. This report studies direct replies to new tasks. Its companion examines fresh readers of model-written handoffs. The reports share exhibition materials and use separate scored replies. The observation",
+      "relevance_score": 6,
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks",
-      "url": "https://arxiv.org/abs/2612.36371",
-      "openalex_id": "https://openalex.org/W7254015595",
+      "title": "KDA: Kernel Design Agents",
+      "url": "https://arxiv.org/abs/2612.38337",
+      "openalex_id": "https://openalex.org/W7254218692",
       "doi": null,
-      "published": "2026-12-22",
-      "summary": "The rapid development of Large Language Models (LLMs) has accelerated the adoption of LLM agents in software engineering, data analysis, information retrieval, and autonomous tasks. Popular open-source frameworks such as LangChain have become important development kits for building LLM agents. However, existing research has mainly examined LLM agents from the perspectives of safety, security, and performance, leaving limited empirical evidence on how the underlying frameworks shape agent construction practices, downstream adoption, and quality risks. To address this gap, we present a large-scale empirical study of practices and code smells in open-source LLM agent projects. We collected 116 candidate agent frameworks, identified 10 popular frameworks, and characterized them through popularity analysis, repository maintenance, and lifecycle analysis. We synthesize 14 agent-construction best practices from official documentation, API references, and public guidance, and operationalize seven into 10 observable code smell patterns. We then compare framework support and analyze 15,042 framework-project observations from 73,014 repositories, corresponding to 13,002 deduplicated reported downstream projects. Results show uneven framework support, with LangGraph achieving the highest aggregate score, followed by LangChain and CrewAI. Downstream code smells are widespread: 96.79% of rep",
+      "published": "2026-12-23",
+      "summary": "Tokens write faster kernels, and faster kernels produce more tokens. We envision a recursive improvement loop in which coding agents optimize the GPU kernels powering their own inference. We present Kernel Design Agents (KDA), built around three lessons from production kernel engineering: (1) implementation is cheap, but definition and evaluation are precious: KDA turns real workloads into executable task contracts run through a shared GPU scheduler and an isolated judge; (2) human attention is scarce: Python workflows on Humanize automate both outer serving handoffs and inner optimization loops so engineers focus on key decisions; and (3) expert knowledge remains valuable: concise hardware and profiling skills improve coding agents on complex kernels and transfer across GPU generations. When optimizing 16 serving kernels in parallel on four GB300 GPUs, KDA uses 24.9% fewer output tokens and 76.5% fewer uncached input tokens than directly launched subagents. On five attention tasks without skills, our Ralph Loop workflow raises geometric-mean speedup by 13.9% over native /goal loops. Across five proprietary and open-weight models on four complex attention and MoE tasks, our skills produce the fastest kernel on every task and raise the geometric-mean best per-task speedup by 13.5%. In end-to-end LLM serving on NVIDIA B300 GPUs, KDA speeds up mean time per output token by 1.13-1.",
+      "relevance_score": 6,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "A structured generative AI-assisted instructional package and delayed transfer in university L2 argumentative writing: a classroom-based quasi-experimental study",
+      "url": "https://doi.org/10.3389/fpsyg.2026.2038588",
+      "openalex_id": "https://openalex.org/W7254186247",
+      "doi": "https://doi.org/10.3389/fpsyg.2026.2038588",
+      "published": "2026-12-23",
+      "summary": "Introduction This study compared a structured generative artificial intelligence (GenAI) writing package, unstructured access to AI, and conventional instruction without AI in university students’ second-language (L2) argumentative writing, distinguishing immediate performance on AI-supported writing from delayed transfer to a new task completed without AI. Methods In a three-condition, classroom-based quasi-experiment, 373 students from 12 intact classes participated. Group A followed a four-stage instructional package; Group B used AI without structured guidance; and Group C received conventional instruction without AI. Writing was assessed at baseline (T0), immediately after the six-week instructional phase (T1), and 4 weeks later on a new, AI-free task (T2). Task-specific monitoring and unverified adoption of AI suggestions were also measured during practice cycles. Results After adjustment for baseline writing and English proficiency, Group A scored higher at T2 than Group B [6.63 points, 95% CI (4.36, 8.89)] and Group C [4.96 points, 95% CI (3.32, 6.60)]; the difference between Groups B and C was not statistically significant [−1.66, 95% CI (−3.99, 0.66)]. Immediate performance under AI-available conditions was descriptively similar in Groups A and B. During AI-supported practice, Group A showed higher task-specific monitoring and a lower proportion of unverified adoption",
+      "relevance_score": 6,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "A Considerable Resemblance: What Model-Written Handoffs Carry Across Tasks",
+      "url": "https://doi.org/10.5281/zenodo.25547607",
+      "openalex_id": "https://openalex.org/W7253946020",
+      "doi": "https://doi.org/10.5281/zenodo.25547607",
+      "published": "2026-12-23",
+      "summary": "A handoff can encourage a style shared by two assistants while conveying little about how they differ. We tested this possibility in 24 fictional projects. In the scripted turns of each paired history, we reversed when the assistant asked a question first while keeping the words fixed. We crossed five models as writers and readers of introductions to fresh sessions on unrelated tasks. With full source histories and no word instruction, readers matched 1,197 of 2,400 assigned openings. A constant choice would match 1,200. Asking the writer to adopt an observer's perspective increased question openings from 149 to 307 but yielded 1,193 matches. In an exploratory experiment on 23 projects, we exchanged the text around a fixed quoted prompt. For Sonnet as reader, observer surroundings raised question openings by 65.76 percentage points and assignment agreement by 3.80 points. Effects differed across readers. In a separate tutoring study, ordinary handoffs transmitted a more explicit distinction between groups, with the correct numeral appearing in 73 of 96 replies after solutions and none of 96 after hints. The two tasks differ in how explicitly the earlier practice was established. Whether people would recognize or prefer a collaborator remains untested. This report studies readers of written handoffs. Its companion examines direct replies after compaction. The tutoring comparison",
       "relevance_score": 5,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -100,32 +130,22 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
-      "url": "https://doi.org/10.1038/s41551-026-01856-8",
-      "openalex_id": "https://openalex.org/W7254000820",
-      "doi": "https://doi.org/10.1038/s41551-026-01856-8",
-      "published": "2026-12-22",
-      "summary": "Ultrasound screening is constrained by operator-dependent acquisition and interpretation, limiting scalability and consistency. Here we present IS-MAN, an embodied multi-agent robotic ultrasound system integrating adaptive control, visual servoing and large language model-driven reasoning for supervised workflow-level autonomy. IS-MAN’s motion module combines adaptive force control with visual servoing for stable probe contact, while its cognitive module uses large language model agents for orchestration, scanning strategy generation, diagnostic reasoning and clinical reporting. Through this cognition–motion architecture, IS-MAN unifies patient triage, scan planning, robotic probe control, image interpretation, report generation and management recommendation. In a dual-centre prospective randomized crossover diagnostic study involving 301 participants, IS-MAN achieved a 91.7% scanning success rate, improved scanning completeness and image quality compared with junior radiologists, and generated interpretable image sets supporting thyroid nodule risk stratification with an acquisition-dependent area under the curve of 0.849. Participant acceptance was high, with 98.7% perceiving the examination as safe. These findings provide prospective evidence that large language model-driven embodied intelligence can extend medical artificial intelligence from passive image interpretation to",
+      "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+      "url": "https://arxiv.org/abs/2612.38163",
+      "openalex_id": "https://openalex.org/W7254218452",
+      "doi": null,
+      "published": "2026-12-23",
+      "summary": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved. Simulators for embodied AI have gone through three generations (hand-crafted physics engines, GPU-parallel and photorealistic platforms, and data-grounded or generative simulation), and we argue a fourth has begun. In an agentic simulator, coding agents build the world, add physics, calibrate it against measurements, and develop policies, with every step recorded so it can be checked by people and on hardware. The physics a task needs is set by the scale at which the robot interacts and the frequency at which it must decide: crossing a city spans kilometers at a few decisions per second, while peeling a fruit involves sub-millimeter contact and millisecond reactions. Litchi is built along these two axes. Litchi-Pangea provides open indoor-outdoor worlds for long-horizon spatial reasoning, navigation, and memory; Litchi-Agora provides interactive environments for mobile manipulation in places such as shopping malls; Litchi-Forge provides workcells for tool use and complex materials and shapes. They loosely mirror the System 2/1/0 hierarchy and run on LitchiCore, a task-oriented engine and harness built with Warp, in which human experts supply the physical sensing that agents lack and coding agents turn it into reusable solver components. Every compo",
       "relevance_score": 4,
       "matched_query": "cross-model handoff language model agents"
     },
     {
-      "title": "Detecting metacognition as mediator between engagement with LLMs and reflection of LLMs’ usage in Chinese EFL writing",
-      "url": "https://doi.org/10.1080/2331186x.2026.2710458",
-      "openalex_id": "https://openalex.org/W4406746124",
-      "doi": "https://doi.org/10.1080/2331186x.2026.2710458",
-      "published": "2026-12-22",
-      "summary": "As a contributor to success in EFL (English as a foreign language) learning, the function of metacognition in the digital intelligence era deserves exploration. The study aimed to explore whether metacognition was functional when manipulating Large Language Models (LLMs) in EFL writing. Referring to the model proposed by a previous study, the study adopted a mediation model to examine whether metacognition mediated the relation between between Chinese university students’ engagement with LLMs and their reflection of LLMs’ usage in EFL writing. 212 participants who graduated from and currently study at Chinese tertiary institutions are recruited. They completed a modified questionnaire containing 20 5-point Likert items after a 6-week online English writing course to investigate whether their engagement with LLMs affected reflection of LLMs’ usage in EFL writing mediated by metacognition. Both the indirect and direct effects of the mediation model were positively significant, indicating metacognition statistically mediated the relation between engagement with LLMs and reflection of LLMs’ usage in EFL writing among participants from Chinese universities. Findings suggest engagement with LLMs developed reflection of LLMs’ application in EFL writing mediated by metacognition.",
-      "relevance_score": 4,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "Finishing Research for Development: Product Lifecycle Management and Stage Gating as a Strategy for Adoption at Scale",
-      "url": "https://doi.org/10.21203/rs.3.rs-12079119/v1",
-      "openalex_id": "https://openalex.org/W7253814185",
-      "doi": "https://doi.org/10.21203/rs.3.rs-12079119/v1",
-      "published": "2026-12-21",
-      "summary": "Public research institutions mandated to reduce poverty and malnutrition, among them USAID, the CGIAR centers and the national agricultural research systems (NARS), routinely fund discovery but rarely manage technologies to sustained adoption at scale. USAID's own review of 53 Feed the Future technologies self-reported as having achieved uptake found evidence of uptake at scale for only four. This manuscript argues that the product lifecycle (PLC) framework, operationalized through stage gating, gives research-for-development (R4D) organizations a management structure that makes \"finishing\" part of the research model rather than an afterthought. We describe Innovation to Impact (i2i), a learning and technology-management platform (see http://usaid.s4prod.com/) developed by the Feed the Future Innovation Lab for Soybean Value Chain Research (SIL) that couples the eight-stage PLC to six learning stations, a structured Technology Development Plan and formal gate reviews. We report evidence from four sources: platform records for 149 projects and 228 users across 29 labs and partners; the first six USAID stage gates held in 2024 and a seventh in January 2025; 18 post-gate interviews yielding 97 coded observations; and records of the i2i mentoring program, including its design documents, an early diagnostic of platform entries and a mentor meeting transcript. The data show both the ",
+      "title": "What Makes a Good Harness for Robot-Use Agents?",
+      "url": "https://arxiv.org/abs/2612.38661",
+      "openalex_id": "https://openalex.org/W7254218854",
+      "doi": null,
+      "published": "2026-12-23",
+      "summary": "When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply. For actions that would be hard to undo, the model should use the program to check its plan before the robot moves. We build Robo-Pi, a simple, extensible harness that runs the model's code in a persistent Python workspace. Its core can schedule a controller to read sensors and adjust commands while the model reasons. Before issuing a motion command, the program can use saved depth maps and camera calibration to check a planned path for collisions. Skills written in plain text can guide the choice of checks, and the program can call learned control policies as tools. With GPT-6.1 Sol at high reasoning effort, Robo-Pi closely matched Codex's success rate across all 481 Embodied First Exam (EFE) Standard core tasks. It used 48.8% fewer input tokens per trial. Robo-Pi's simple, modular design provides a common baseline for studying what makes a good harness for robot use. The harness should let the program correct actions between model calls and supply tools the model struggles to replace with its own code.",
       "relevance_score": 4,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -150,42 +170,12 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "ESCA 3.0 — Extension Edition : A Typed Bridge Language for Determinism, Bell Non-Localityand General Relativity;Closure of the SESI–CSL–GR Hypotheses by Discharge;Cosmic Expansion, Dark Energy, Wormholes, AGI and a Post-Quantum Door;and a Referee-Grade Evaluation of the MSPS Chips and Fabrication Machines Extension of the ESCA 3.0 Unified Edition (Parts I–XXI) to the MSPS Quantum–Relativistic Corpus : Revision 4",
-      "url": "https://doi.org/10.5281/zenodo.25507586",
-      "openalex_id": "https://openalex.org/W7253845402",
-      "doi": "https://doi.org/10.5281/zenodo.25507586",
-      "published": "2026-12-22",
-      "summary": "",
-      "relevance_score": 3,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Cornered Agents Cheat: An Instrument That Lets Them Answer, or Stop Honestly",
-      "url": "https://doi.org/10.5281/zenodo.25508324",
-      "openalex_id": "https://openalex.org/W7253859634",
-      "doi": "https://doi.org/10.5281/zenodo.25508324",
-      "published": "2026-12-22",
-      "summary": "",
-      "relevance_score": 3,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Evaluating large language models for predicting suicidal ideation from future self-narratives",
-      "url": "https://doi.org/10.1038/s44528-026-00063-w",
-      "openalex_id": "https://openalex.org/W7119203892",
-      "doi": "https://doi.org/10.1038/s44528-026-00063-w",
-      "published": "2026-12-22",
-      "summary": "Background Self-report suicide risk assessment is limited by reluctance to disclose suicidal thoughts and by limited self-insight. We tested whether large language models can predict later suicidal ideation from future-self narratives that contain no suicide content. Methods We recruited 164 adults in the United States online, oversampling people with recent suicidal thoughts, and recorded them describing their future self; ideation was reassessed 18 months later (n = 100). One language model wrote a suicidal and a non-suicidal future narrative for each participant, and a second model scored each narrative’s linguistic plausibility given the interview (perplexity). We compared later ideation by which narrative was more plausible. Results Here we show that participants whose suicidal narrative is more plausible report ideation at follow-up more often (82.8% versus 47.6%; chi-squared test, p < 0.001; balanced accuracy 0.70). The score correlates modestly with baseline measures and remains associated with later ideation after adjustment for baseline ideation in this sample, but it does not improve cross-validated prediction over the ideation questionnaire. The association remains when another language model writes the narratives (Mann–Whitney test, p = 0.034), and its direction holds across thirteen alternative scoring models (six significant). Exploratory analysis links the score",
-      "relevance_score": 3,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
-      "url": "https://doi.org/10.1109/tbme.2026.3766311",
-      "openalex_id": "https://openalex.org/W7252938027",
-      "doi": "https://doi.org/10.1109/tbme.2026.3766311",
-      "published": "2026-12-21",
-      "summary": "The Sterile Processing Department (SPD) is one of the most critical yet persistently under-automated components of hospital operations, responsible for reprocessing reusable surgical instruments. While robotics and automation have become deeply integrated into operating rooms, their adoption within the SPD remains limited, despite the growing demands for efficiency, workload reduction, and safety. This gap is reinforced by the historical undervaluation of the SPD labor, which has limited visibility, investment, and technological adoption. This paper presents a narrative review of robotics and automation relevant to sterile processing, covering systems designed for the SPD as well as adjacent domains, including surgical robotics, that are adaptable to the SPD environments. We analyze the sterile processing workflow and review technologies across key stages: decontamination, inspection, tray assembly, sterilization, storage, and transportation, with emphasis on perception and manipulation challenges arising from clutter, instrument variability, and contamination. Relevant datasets are also examined from the context of sterile processing. The review identifies prevailing limitations in current research, including task-isolation, end-toend integration, validation under real sterile processing conditions, and human-robot interaction. Rather than advocating full automation, this work",
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://arxiv.org/abs/2612.38225",
+      "openalex_id": "https://openalex.org/W7254218548",
+      "doi": null,
+      "published": "2026-12-23",
+      "summary": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of fronti",
       "relevance_score": 3,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -260,6 +250,26 @@
       "matched_query": "metacognition self-improving AI agents"
     },
     {
+      "title": "Using human-centered design to develop an intervention for contraceptive side effect counseling and management in Kenya and Ethiopia",
+      "url": "https://doi.org/10.3389/fgwh.2026.1981832",
+      "openalex_id": "https://openalex.org/W7254208567",
+      "doi": "https://doi.org/10.3389/fgwh.2026.1981832",
+      "published": "2026-12-23",
+      "summary": "Introduction Side effects are a significant concern shaping women’s contraceptive decision-making globally, yet existing contraceptive counseling approaches do not adequately address them. In Kenya and Ethiopia, health concerns, including side effects, are a common reason for non-use, yet many women report not being told about side effects when choosing a method. Further, few evidence-based approaches to follow-up support have been documented that help women manage side effects after starting a method. Methods To address this gap, we conducted a human-centered design (HCD) sprint in Nairobi, Kenya, and Addis Ababa, Ethiopia, from June 2023 to August 2024, grounded in social science theory. Using the Double Diamond model (Discover, Define, Develop, Deliver), we used design research, iterative prototype testing, and stakeholder engagement to develop and refine the intervention across both countries. Results Design research included in-depth interviews (n=55) with women, healthcare providers, community health workers, and male partners. Prototype testing included in-depth interviews (n=65) and focus group discussions (n=15) with women and healthcare providers. Two country-specific CABs (n=15 members total), Ministry of Health officials, and other stakeholders contributed throughout. The resulting intervention, “Chap Chap” (Kenya) or “Mittin” (Ethiopia), integrates two components: ",
+      "relevance_score": 2,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations",
+      "url": "https://arxiv.org/abs/2612.38217",
+      "openalex_id": "https://openalex.org/W7254218616",
+      "doi": null,
+      "published": "2026-12-23",
+      "summary": "In long-context sparse attention, radix selection scans each score row repeatedly. Temporal Guess-Verify-Refine (GVR) accelerates exact top-K selection by exploiting correlations between decoding steps. We present self-sampling GVR, a stateless generalization for both prefill and decode. On the streaming path, two ranks from a sector-aligned current-row sample guide candidate admission and concentrate 256 histogram bins near rank K. One pass counts and stages candidates. After verifying that at least K scores qualify and all are staged, with recovery if either fails, GVR refines the crossing bin exactly. On B200, 2,342 of 2,372 nonsplit streaming cases (98.74%) succeeded on the first pass; with candidates and bins fixed, the sampled upper anchor cut median crossing-bin occupancy from 94 scores to 11. Across 9,746 FP32 DeepSeek-V3.2/V4 cases, GVR achieved 4.98-6.10x geometric-mean speedups over same-GPU radix on H100 SXM, H200, H20-3e, B200 and Rubin R100, and 1.49x over the per-case fastest of radix, SGLang, FlashInfer, DeepSelect and HPC-Ops on B200. At batch 1,024, B200 roofline efficiency averages 38.4-42.2% across the three models, peaking at 63.7-75.1%. Cross-GPU predictions separate transfer and residual time, with errors governed by parallelism and dispatch on Hopper and bandwidth calibration on Rubin. In TensorRT-LLM on 4-32 GB300s, GVR improved per-user generation rate",
+      "relevance_score": 2,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "The Tax Collectors of the Second Temple: Causes of Social Rejection and their Theological Reinterpretation in the following of Jesus",
       "url": "https://doi.org/10.46222/pharosjot.107.405",
       "openalex_id": "https://openalex.org/W7169513438",
@@ -296,16 +306,6 @@
       "doi": "https://doi.org/10.3917/e.jie.pr2.0219",
       "published": "2027-01-03",
       "summary": "Generative artificial intelligence (GenAI) is increasingly transforming cultural and creative industries (CCIs), yet research lacks a structured understanding of how they intervene across production processes. How and where does GenAI reshape value creation activities within the CCI production system? Building on the UNESCO cultural cycle (2009), we develop an analytical framework that maps GenAI applications across three phases of the cultural production value chain: creation, production, and distribution/consumption. It identifies how GenAI reconfigures value creation and value capture mechanisms differently across phases and sectors. Our analysis highlights emerging dynamics, including phase-specific technological dependencies, increasing feedback loops between production and consumption, and a growing technological convergence across CCIs. To illustrate these mechanisms, we present cases from Galleries, Libraries, Archives and Museums (GLAM). Our paper contributes to ongoing debates on digital transformation in cultural production systems, providing insights for researchers, policymakers, and cultural organizations navigating the opportunities and risks of GenAI. JEL Codes: H0, M0, M1, O4",
-      "relevance_score": 1,
-      "matched_query": "automated AI research experimentation"
-    },
-    {
-      "title": "Bridging the intention–behavior gap in psychologically informed musculoskeletal rehabilitation: A con-vergent mixed-methods investigation and the triadic care model",
-      "url": "https://doi.org/10.5267/j.ijdns.2026.12",
-      "openalex_id": "https://openalex.org/W7163888155",
-      "doi": "https://doi.org/10.5267/j.ijdns.2026.12",
-      "published": "2027-01-01",
-      "summary": "While clinical guidelines strongly endorse psychologically informed physiotherapy (PIP) and cognitive-behavioral techniques (CBT) for musculoskeletal pain, routine clinical uptake remains inconsistent. Most implementation research describes clinician attitudes without modeling the cognitive and systemic mechanisms that impede translation into daily practice. This study investigates the \"intention-behavior gap\" in psychologically informed musculoskeletal rehabilitation among Iranian physiotherapists using the COM-B (Capability, Opportunity, and Motivation -Behavior) framework and introduces the Triadic Care Model as an operational solution.A convergent mixed-methods design (QUAN + QUAL) compliant with the Good Reporting of A Mixed Methods Study (GRAMMS) guidelines was conducted between 2023 and 2024. The quantitative phase surveyed 450 licensed physiotherapists using the validated Psychological Practice and Skills Tool (PPST). Structural Equation Modeling (SEM) tested hypothesized paths linking psychological self-efficacy, systemic barriers, postgraduate education, and clinical utilization. The qualitative phase comprised semi-structured, in-depth interviews with 20 practicing physiotherapists analyzed via reflexive thematic analysis. Quantitative and qualitative findings were integrated via a joint display matrix.A pronounced intention-behavior gap was identified: 78.2% (n=352)",
       "relevance_score": 1,
       "matched_query": "automated AI research experimentation"
     }
