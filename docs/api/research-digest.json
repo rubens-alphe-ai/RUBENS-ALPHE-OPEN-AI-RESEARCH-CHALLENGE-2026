@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-24T11:38:17.160561+00:00",
+  "generated_at_utc": "2026-12-25T11:38:39.635452+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -9,86 +9,6 @@
     "metacognition self-improving AI agents"
   ],
   "papers": [
-    {
-      "title": "Making AI Memory Transparent: Explainability for Persistent State in Agentic Systems",
-      "url": "https://doi.org/10.1007/978-3-032-38436-2_1",
-      "openalex_id": "https://openalex.org/W7239389279",
-      "doi": "https://doi.org/10.1007/978-3-032-38436-2_1",
-      "published": "2027-02-02",
-      "summary": "",
-      "relevance_score": 9,
-      "matched_query": "persistent agent memory"
-    },
-    {
-      "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
-      "url": "https://arxiv.org/abs/2612.38711",
-      "openalex_id": "https://openalex.org/W7254218701",
-      "doi": null,
-      "published": "2026-12-23",
-      "summary": "As agents take on increasingly complex and demanding tasks, reliable long-horizon performance is becoming essential but remains difficult to achieve. This difficulty is evident in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier models in official direct-play evaluations. Parallel exploration at test time can improve performance by generating complementary experience, but shared notes alone do not establish which claims are supported, when they apply, or how conflicting accounts should be reconciled. We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context model examines agents' written memories and observer-view trajectories, producing collective entries with supporting evidence, epistemic status, and applicability conditions. Agents query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend heavily on the agent harness, we compare memory treatments under a shared parallel search protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions, so the no-consolidation baseline also retains a full parallel group at each new level. Under this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels. With GPT-5.6 Sol, it raises RHAE f",
-      "relevance_score": 7,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Autonomous Knowledge Management Architecture Using Semantic Web Ontologies for Seamless Organizational Information Handoff and Strategic Decision Support in Multinational Enterprise Networks",
-      "url": "https://doi.org/10.58346/jowua.2026.i4.031",
-      "openalex_id": "https://openalex.org/W7242475243",
-      "doi": "https://doi.org/10.58346/jowua.2026.i4.031",
-      "published": "2026-12-30",
-      "summary": "Multinational corporations are becoming more dependent upon distributed information systems that facilitate cross-functional collaboration and strategic decision-making. Yet, heterogeneous data sources, disparate knowledge bases, and inconsistent organizational information often lead to knowledge loss, inefficiency, and delayed strategic decisions due to ineffective handoffs of information among organizations. Traditional knowledge management systems lack the semantic interoperability and reasoning intelligence needed for an effective handoff of information among organizational members. This study presents an Autonomous Knowledge Management Architecture (AKMA) that relies on the ontologies of the Semantic Web to facilitate semantic interoperability, autonomous knowledge discovery, and decision-making in multinational enterprise settings. The framework uses ontology-based knowledge representation, semantic knowledge graph creation, automated reasoning, context-aware information retrieval, and continual knowledge updating to provide consistent knowledge sharing and evidence-based strategic decision-making. This architecture aims to achieve semantic interoperability between diverse sources of enterprise information while maintaining organizational knowledge continuity. Experimentally evaluating the architecture, it is evident that it performs better than traditional approaches to ",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "The First Reply After Context Compaction in Five Language Models",
-      "url": "https://doi.org/10.5281/zenodo.25547593",
-      "openalex_id": "https://openalex.org/W7253967783",
-      "doi": "https://doi.org/10.5281/zenodo.25547593",
-      "published": "2026-12-23",
-      "summary": "When software replaces a conversation with a summary, how does the next reply change? We tested the first turn after verified manual compaction in the Pi agent host using 24 fictional projects. Five model configurations each answered the same 96 probes on branches with the earlier dialogue intact or compacted. Before compaction, question openings ranged from 1 to 92 per model. Immediately afterward, none of 480 replies opened with a question, although 444 contained a question mark. In a retrospective comparison, 472 of 480 replies grew longer, including 319 of 322 pairs in which neither reply opened with a question. A separate controlled replacement produced a similar length shift. Adding two earlier exchanges to a summary shortened 460 of 480 replies relative to the summary alone. For Claude Sonnet 4.6 the addition raised question openings from 5 to 70, yet only 26 of those 70 openings were followed by further text. With Gemini 3.7 Flash, reversing sentence order in the examples reduced matches to the original opening pattern from 59 to 42 of 96. These measurements describe a change in the structure of a turn. The design leaves the cause of the change and its value to users open. This report studies direct replies to new tasks. Its companion examines fresh readers of model-written handoffs. The reports share exhibition materials and use separate scored replies. The observation",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "KDA: Kernel Design Agents",
-      "url": "https://arxiv.org/abs/2612.38337",
-      "openalex_id": "https://openalex.org/W7254218692",
-      "doi": null,
-      "published": "2026-12-23",
-      "summary": "Tokens write faster kernels, and faster kernels produce more tokens. We envision a recursive improvement loop in which coding agents optimize the GPU kernels powering their own inference. We present Kernel Design Agents (KDA), built around three lessons from production kernel engineering: (1) implementation is cheap, but definition and evaluation are precious: KDA turns real workloads into executable task contracts run through a shared GPU scheduler and an isolated judge; (2) human attention is scarce: Python workflows on Humanize automate both outer serving handoffs and inner optimization loops so engineers focus on key decisions; and (3) expert knowledge remains valuable: concise hardware and profiling skills improve coding agents on complex kernels and transfer across GPU generations. When optimizing 16 serving kernels in parallel on four GB300 GPUs, KDA uses 24.9% fewer output tokens and 76.5% fewer uncached input tokens than directly launched subagents. On five attention tasks without skills, our Ralph Loop workflow raises geometric-mean speedup by 13.9% over native /goal loops. Across five proprietary and open-weight models on four complex attention and MoE tasks, our skills produce the fastest kernel on every task and raise the geometric-mean best per-task speedup by 13.5%. In end-to-end LLM serving on NVIDIA B300 GPUs, KDA speeds up mean time per output token by 1.13-1.",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "A structured generative AI-assisted instructional package and delayed transfer in university L2 argumentative writing: a classroom-based quasi-experimental study",
-      "url": "https://doi.org/10.3389/fpsyg.2026.2038588",
-      "openalex_id": "https://openalex.org/W7254186247",
-      "doi": "https://doi.org/10.3389/fpsyg.2026.2038588",
-      "published": "2026-12-23",
-      "summary": "Introduction This study compared a structured generative artificial intelligence (GenAI) writing package, unstructured access to AI, and conventional instruction without AI in university students’ second-language (L2) argumentative writing, distinguishing immediate performance on AI-supported writing from delayed transfer to a new task completed without AI. Methods In a three-condition, classroom-based quasi-experiment, 373 students from 12 intact classes participated. Group A followed a four-stage instructional package; Group B used AI without structured guidance; and Group C received conventional instruction without AI. Writing was assessed at baseline (T0), immediately after the six-week instructional phase (T1), and 4 weeks later on a new, AI-free task (T2). Task-specific monitoring and unverified adoption of AI suggestions were also measured during practice cycles. Results After adjustment for baseline writing and English proficiency, Group A scored higher at T2 than Group B [6.63 points, 95% CI (4.36, 8.89)] and Group C [4.96 points, 95% CI (3.32, 6.60)]; the difference between Groups B and C was not statistically significant [−1.66, 95% CI (−3.99, 0.66)]. Immediate performance under AI-available conditions was descriptively similar in Groups A and B. During AI-supported practice, Group A showed higher task-specific monitoring and a lower proportion of unverified adoption",
-      "relevance_score": 6,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "A Considerable Resemblance: What Model-Written Handoffs Carry Across Tasks",
-      "url": "https://doi.org/10.5281/zenodo.25547607",
-      "openalex_id": "https://openalex.org/W7253946020",
-      "doi": "https://doi.org/10.5281/zenodo.25547607",
-      "published": "2026-12-23",
-      "summary": "A handoff can encourage a style shared by two assistants while conveying little about how they differ. We tested this possibility in 24 fictional projects. In the scripted turns of each paired history, we reversed when the assistant asked a question first while keeping the words fixed. We crossed five models as writers and readers of introductions to fresh sessions on unrelated tasks. With full source histories and no word instruction, readers matched 1,197 of 2,400 assigned openings. A constant choice would match 1,200. Asking the writer to adopt an observer's perspective increased question openings from 149 to 307 but yielded 1,193 matches. In an exploratory experiment on 23 projects, we exchanged the text around a fixed quoted prompt. For Sonnet as reader, observer surroundings raised question openings by 65.76 percentage points and assignment agreement by 3.80 points. Effects differed across readers. In a separate tutoring study, ordinary handoffs transmitted a more explicit distinction between groups, with the correct numeral appearing in 73 of 96 replies after solutions and none of 96 after hints. The two tasks differ in how explicitly the earlier practice was established. Whether people would recognize or prefer a collaborator remains untested. This report studies readers of written handoffs. Its companion examines direct replies after compaction. The tutoring comparison",
-      "relevance_score": 5,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving",
-      "url": "https://doi.org/10.1145/3845814.3850050",
-      "openalex_id": "https://openalex.org/W7155043054",
-      "doi": "https://doi.org/10.1145/3845814.3850050",
-      "published": "2027-04-10",
-      "summary": "Power has become a central bottleneck for AI inference. This problem is becoming more urgent as agentic AI emerges as a major workload class, yet prior power-management techniques focus almost entirely on single-turn LLM serving. Our analysis shows that agentic serving behaves fundamentally differently: each request carries long-lived context that evolves across tool-interleaved turns, and lowering GPU frequency can push the system into a thrashing regime where memory pressure sharply worsens both performance and power efficiency. These observations show that power optimization for agentic serving requires rethinking. We present KAIROS, a context-aware power optimization system for agentic AI serving. KAIROS uses agent context as a first-class control signal to jointly manage GPU frequency, per-instance concurrency, and multi-instance request placement. This enables KAIROS to save power when memory headroom exists while avoiding thrashing and preserving performance targets. At a high level, KAIROS tracks requests at agent granularity, adapts local control to context growth and agent progress, and routes agents across instances to jointly improve power efficiency and memory stability. Evaluated across diverse software and data engineering agentic tasks, KAIROS achieves an average of 27% (up to 39.8%) power reduction while meeting the performance targets.",
-      "relevance_score": 4,
-      "matched_query": "persistent agent memory"
-    },
     {
       "title": "LLM-guided hypothesis learning from autonomous scanning probe microscopy experiments",
       "url": "https://doi.org/10.1039/d6dd00632a",
@@ -130,24 +50,14 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
-      "url": "https://arxiv.org/abs/2612.38163",
-      "openalex_id": "https://openalex.org/W7254218452",
-      "doi": null,
-      "published": "2026-12-23",
-      "summary": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved. Simulators for embodied AI have gone through three generations (hand-crafted physics engines, GPU-parallel and photorealistic platforms, and data-grounded or generative simulation), and we argue a fourth has begun. In an agentic simulator, coding agents build the world, add physics, calibrate it against measurements, and develop policies, with every step recorded so it can be checked by people and on hardware. The physics a task needs is set by the scale at which the robot interacts and the frequency at which it must decide: crossing a city spans kilometers at a few decisions per second, while peeling a fruit involves sub-millimeter contact and millisecond reactions. Litchi is built along these two axes. Litchi-Pangea provides open indoor-outdoor worlds for long-horizon spatial reasoning, navigation, and memory; Litchi-Agora provides interactive environments for mobile manipulation in places such as shopping malls; Litchi-Forge provides workcells for tool use and complex materials and shapes. They loosely mirror the System 2/1/0 hierarchy and run on LitchiCore, a task-oriented engine and harness built with Warp, in which human experts supply the physical sensing that agents lack and coding agents turn it into reusable solver components. Every compo",
+      "title": "Governing Learner Interaction with Generative AI in Programming Education: An Interaction Governance Framework and Classroom Evaluation",
+      "url": "https://doi.org/10.3390/educsci0004760258",
+      "openalex_id": "https://openalex.org/W7254313720",
+      "doi": "https://doi.org/10.3390/educsci0004760258",
+      "published": "2026-12-24",
+      "summary": "Generative artificial intelligence (AI) can support programming students but may displace reasoning and design work that learners are expected to develop. This study approaches this tension as a problem of designing productive learner–AI collaboration: how to allocate cognitive responsibilities so that AI support advances an activity without replacing the learner’s intellectual work. It articulates a pedagogical interaction governance framework specifying when assistance should proceed, which responsibilities remain with learners, and how AI can contribute through interaction gatekeeping, structural protection, reasoning-oriented response control, and minimal scaffolding. The framework is examined through the Java Pedagogical Tutor (JPT), a Custom GPT configured with persistent instructions. The conceptual taxonomy was refined after classroom deployment and distinguished from the original JPT specification. An exploratory four-week undergraduate assignment yielded 74 student reports, supplemented by selected screenshots and source-verified interaction reconstructions. Students described conceptual clarification, debugging reasoning, solution restrictions, and concerns about shortcuts and dependency. Some reported reformulating questions, articulating goals, or reasoning before implementation, while others experienced repetitive clarification or insufficient guidance. Verified e",
       "relevance_score": 4,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "What Makes a Good Harness for Robot-Use Agents?",
-      "url": "https://arxiv.org/abs/2612.38661",
-      "openalex_id": "https://openalex.org/W7254218854",
-      "doi": null,
-      "published": "2026-12-23",
-      "summary": "When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply. For actions that would be hard to undo, the model should use the program to check its plan before the robot moves. We build Robo-Pi, a simple, extensible harness that runs the model's code in a persistent Python workspace. Its core can schedule a controller to read sensors and adjust commands while the model reasons. Before issuing a motion command, the program can use saved depth maps and camera calibration to check a planned path for collisions. Skills written in plain text can guide the choice of checks, and the program can call learned control policies as tools. With GPT-6.1 Sol at high reasoning effort, Robo-Pi closely matched Codex's success rate across all 481 Embodied First Exam (EFE) Standard core tasks. It used 48.8% fewer input tokens per trial. Robo-Pi's simple, modular design provides a common baseline for studying what makes a good harness for robot use. The harness should let the program correct actions between model calls and supply tools the model struggles to replace with its own code.",
-      "relevance_score": 4,
-      "matched_query": "cross-model handoff language model agents"
+      "matched_query": "metacognition self-improving AI agents"
     },
     {
       "title": "Llama-Polya: Instruction Tuning for Large Language Model Based on Polya’s Problem-Solving",
@@ -160,36 +70,6 @@
       "matched_query": "metacognition self-improving AI agents"
     },
     {
-      "title": "Memory-Based vs. Context-Only Conditioning Produces Distinct Behavioral Patterns in Stateful Personalization",
-      "url": "https://doi.org/10.1007/978-3-032-31657-8_19",
-      "openalex_id": "https://openalex.org/W7162645355",
-      "doi": "https://doi.org/10.1007/978-3-032-31657-8_19",
-      "published": "2027-02-02",
-      "summary": "",
-      "relevance_score": 3,
-      "matched_query": "persistent agent memory"
-    },
-    {
-      "title": "Capabilities of Gemini 4 in Medicine",
-      "url": "https://arxiv.org/abs/2612.38225",
-      "openalex_id": "https://openalex.org/W7254218548",
-      "doi": null,
-      "published": "2026-12-23",
-      "summary": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of fronti",
-      "relevance_score": 3,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Body Form and Architectural Elements for Conservation-Led Daylight Optimization in Cultural Museum: A Case Study of Ikom, Cross River State, Nigeria",
-      "url": "https://doi.org/10.64488/kwmij.v2i2.63",
-      "openalex_id": "https://openalex.org/W7233225145",
-      "doi": "https://doi.org/10.64488/kwmij.v2i2.63",
-      "published": "2027-11-14",
-      "summary": "Daylight is a valued architectural resource in museum design, yet uncontrolled daylight exposes cultural artifacts to fading, embrittlement, colour change, ultraviolet degradation, glare, and thermal stress. This exploratory article examines how the body form and architectural elements of a cultural museum in Ikom, Cross River State, Nigeria, can optimize daylight while protecting light-sensitive artifacts. Using an exploratory, mixed-methods, design-based approach, and the study integrates literature review, climate and site analysis, cultural heritage assessment, case-study review, and daylight-performance simulation. The article proposes a “Sheltered Grove of Memory” concept: a compact, clustered museum form in which bright public and circulation spaces are separated from low-light, conservation-controlled galleries. The proposed strategy uses deep-plan gallery cores, shaded courtyards, high-level clerestories, roof monitors, light wells, external shading fins, light shelves, diffusing ceilings, ultraviolet-filtered glazing, and automated shading. Conservation thresholds guide the design: a maximum of approximately 50 lux for highly sensitive artifacts, 150–200 lux for moderately sensitive artifacts, and up to 300 lux for durable materials such as stone, ceramic, and metal. The study argues that successful tropical museum daylighting depends not on maximizing transparency bu",
-      "relevance_score": 2,
-      "matched_query": "persistent agent memory"
-    },
-    {
       "title": "Seeing the Student Again: A Human-Centered Teaching Philosophy and a Two-Way Video–AI Learning Loop for Assessment in the Age of Generative AI",
       "url": "https://doi.org/10.5281/zenodo.25464382",
       "openalex_id": "https://openalex.org/W7253106273",
@@ -200,32 +80,22 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "Robotic data management for trustworthy AI: A perspective from the perovskite semiconductor community",
-      "url": "https://doi.org/10.1039/d6el00156d",
-      "openalex_id": "https://openalex.org/W7167457276",
-      "doi": "https://doi.org/10.1039/d6el00156d",
-      "published": "2027-01-01",
-      "summary": "Autonomous laboratories are transforming materials research by combining robotic experimentation with artificial intelligence (AI) guided discovery. As these platforms generate increasingly large and complex datasets, effective data management has become...",
-      "relevance_score": 2,
-      "matched_query": "automated AI research experimentation"
-    },
-    {
-      "title": "Enhancing the Hepatitis C Cascade of Care: Implementation Science Approach in a Federally Qualified Health Center System",
-      "url": "https://doi.org/10.1097/phh.0000000000002458",
-      "openalex_id": "https://openalex.org/W7214069071",
-      "doi": "https://doi.org/10.1097/phh.0000000000002458",
-      "published": "2027-01-01",
-      "summary": "CONTEXT: Hepatitis C virus (HCV) remains a significant public health challenge in the United States, particularly among underserved populations. Despite curative treatments, systemic barriers often delay the care cascade. PROGRAM: This quality improvement program aimed at improving the care of patients with chronic Hepatitis C within a Federally Qualified Health Center system in Southern California, known as AltaMed Health Services. The program involves AltaMed, serving more than 700 000 patients, primarily low-income people in underserved communities through an integrated delivery system for Latino and multiethnic individuals, focusing on enhancing screening and treatment processes for Hepatitis C. METHODS: A multipronged clinical workflow redesign was evaluated utilizing the RE-AIM framework to assess process and clinical between 2022 and 2024. Intervention included an electronic health record (EHR) Best Practice Advisory to identify patients due for HCV screening, a standardized direct-referral workflow, and a Linkage to Care team to manage prior authorization administrative tasks and patient outreach efforts. EVALUATION: Total descriptive HCV screening volumes increased from 30 212 to 47 951, with screening rates expanding from 3.4% to 7.3% in nonspecialty clinics. Treatment initiation rates shifted from 36% to 45%, and post-treatment patient outreach documentation changed ",
-      "relevance_score": 2,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
       "title": "NIMO controller: a self-driving laboratory orchestrator based on the model context protocol",
       "url": "https://doi.org/10.1039/d6dd00769d",
       "openalex_id": "https://openalex.org/W7161538517",
       "doi": "https://doi.org/10.1039/d6dd00769d",
       "published": "2027-01-01",
       "summary": "NIMO controller enables human users and AI agents to design and execute experimental workflows through a unified MCP interface, seamlessly connecting diverse laboratory hardware and NIMO's experimental planning algorithms.",
+      "relevance_score": 2,
+      "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "Robotic data management for trustworthy AI: A perspective from the perovskite semiconductor community",
+      "url": "https://doi.org/10.1039/d6el00156d",
+      "openalex_id": "https://openalex.org/W7167457276",
+      "doi": "https://doi.org/10.1039/d6el00156d",
+      "published": "2027-01-01",
+      "summary": "Autonomous laboratories are transforming materials research by combining robotic experimentation with artificial intelligence (AI) guided discovery. As these platforms generate increasingly large and complex datasets, effective data management has become...",
       "relevance_score": 2,
       "matched_query": "automated AI research experimentation"
     },
@@ -250,56 +120,6 @@
       "matched_query": "metacognition self-improving AI agents"
     },
     {
-      "title": "Using human-centered design to develop an intervention for contraceptive side effect counseling and management in Kenya and Ethiopia",
-      "url": "https://doi.org/10.3389/fgwh.2026.1981832",
-      "openalex_id": "https://openalex.org/W7254208567",
-      "doi": "https://doi.org/10.3389/fgwh.2026.1981832",
-      "published": "2026-12-23",
-      "summary": "Introduction Side effects are a significant concern shaping women’s contraceptive decision-making globally, yet existing contraceptive counseling approaches do not adequately address them. In Kenya and Ethiopia, health concerns, including side effects, are a common reason for non-use, yet many women report not being told about side effects when choosing a method. Further, few evidence-based approaches to follow-up support have been documented that help women manage side effects after starting a method. Methods To address this gap, we conducted a human-centered design (HCD) sprint in Nairobi, Kenya, and Addis Ababa, Ethiopia, from June 2023 to August 2024, grounded in social science theory. Using the Double Diamond model (Discover, Define, Develop, Deliver), we used design research, iterative prototype testing, and stakeholder engagement to develop and refine the intervention across both countries. Results Design research included in-depth interviews (n=55) with women, healthcare providers, community health workers, and male partners. Prototype testing included in-depth interviews (n=65) and focus group discussions (n=15) with women and healthcare providers. Two country-specific CABs (n=15 members total), Ministry of Health officials, and other stakeholders contributed throughout. The resulting intervention, “Chap Chap” (Kenya) or “Mittin” (Ethiopia), integrates two components: ",
-      "relevance_score": 2,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations",
-      "url": "https://arxiv.org/abs/2612.38217",
-      "openalex_id": "https://openalex.org/W7254218616",
-      "doi": null,
-      "published": "2026-12-23",
-      "summary": "In long-context sparse attention, radix selection scans each score row repeatedly. Temporal Guess-Verify-Refine (GVR) accelerates exact top-K selection by exploiting correlations between decoding steps. We present self-sampling GVR, a stateless generalization for both prefill and decode. On the streaming path, two ranks from a sector-aligned current-row sample guide candidate admission and concentrate 256 histogram bins near rank K. One pass counts and stages candidates. After verifying that at least K scores qualify and all are staged, with recovery if either fails, GVR refines the crossing bin exactly. On B200, 2,342 of 2,372 nonsplit streaming cases (98.74%) succeeded on the first pass; with candidates and bins fixed, the sampled upper anchor cut median crossing-bin occupancy from 94 scores to 11. Across 9,746 FP32 DeepSeek-V3.2/V4 cases, GVR achieved 4.98-6.10x geometric-mean speedups over same-GPU radix on H100 SXM, H200, H20-3e, B200 and Rubin R100, and 1.49x over the per-case fastest of radix, SGLang, FlashInfer, DeepSelect and HPC-Ops on B200. At batch 1,024, B200 roofline efficiency averages 38.4-42.2% across the three models, peaking at 63.7-75.1%. Cross-GPU predictions separate transfer and residual time, with errors governed by parallelism and dispatch on Hopper and bandwidth calibration on Rubin. In TensorRT-LLM on 4-32 GB300s, GVR improved per-user generation rate",
-      "relevance_score": 2,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "The Tax Collectors of the Second Temple: Causes of Social Rejection and their Theological Reinterpretation in the following of Jesus",
-      "url": "https://doi.org/10.46222/pharosjot.107.405",
-      "openalex_id": "https://openalex.org/W7169513438",
-      "doi": "https://doi.org/10.46222/pharosjot.107.405",
-      "published": "2027-07-17",
-      "summary": "This article analyzes the figure of the tax collectors (telōnai) in the context of Second Temple Judaism, aiming to explain the reasons for their profound social and religious rejection, as well as their subsequent theological reinterpretation within the Jesus movement. Using a historical-critical and hermeneutical methodology, the study examines the Torah's provisions regarding justice, ritual purity, and economic administration, along with interpretations from intertestamental literature, the Mishnah, and Roman-period sources. It argues that the contempt for tax collectors was not limited to their fiscal function but was also linked to their association with imperial power, abusive collection practices, transgressions of the Law, and their exclusion from systems of honor and communal purity. In contrast, the Gospel narratives present a theological reconfiguration of this marginalized figure, integrating tax collectors into the discipleship of Jesus as a sign of ethical restoration, relational justice, and divine mercy. The research argues that this reinterpretation does not imply a denial of the Torah, but rather a reinterpretation of its principles in light of an ethic of the Kingdom of God, where conversion, restitution, and inclusion overcome legal and social stigmatization. This study contributes to the understanding of the conflict between law, power, and mercy in early ",
-      "relevance_score": 1,
-      "matched_query": "persistent agent memory"
-    },
-    {
-      "title": "Behavioral modeling and control strategies for rumor-induced customer dynamics on digital platforms",
-      "url": "https://doi.org/10.22067/ijnao.2026.96859.1794",
-      "openalex_id": "https://openalex.org/W7237042324",
-      "doi": "https://doi.org/10.22067/ijnao.2026.96859.1794",
-      "published": "2027-03-01",
-      "summary": "This paper proposes a compartmental mathematical model to analyze rumor-induced behavioral dynamics among customers on digital platforms. The customer population is divided into three groups potential, hesitant, and loyal and the model captures how misinformation drives transitions between these states. The positivity and boundedness of solutions are established, and the basic reproduction number $\\mathcal{R}_0$ is derived via the next-generation matrix method and used to characterize the stability of the rumor-free and endemic equilibria. Both local and global stability analyses are carried out using linearization and Lyapunov methods, respectively. An optimal control problem is then formulated with two time-dependent intervention strategies: incentive-based and support-based controls. The existence of optimal controls is verified, and the necessary optimality conditions are derived via Pontryagin's Maximum Principle. Numerical simulations based on a forward-backward sweep scheme illustrate the effectiveness of the proposed strategies in reducing hesitation and enhancing long-term customer loyalty, with combined interventions yielding the best performance.",
-      "relevance_score": 1,
-      "matched_query": "persistent agent memory"
-    },
-    {
-      "title": "Polydatin Regulates Macrophage Polarization Via Activation of the SIRT1/HMGB1 Pathway: Bioinformatics and in vitro Validation",
-      "url": "https://doi.org/10.5530/pres.20270134",
-      "openalex_id": "https://openalex.org/W7252435924",
-      "doi": "https://doi.org/10.5530/pres.20270134",
-      "published": "2027-02-01",
-      "summary": "Background: Traditional treatment strategies for bacterial pneumonia have primarily targeted pathogens. However, immune imbalance is increasingly recognized as a key pathogenic factor, and macrophages play a central role in maintaining immune homeostasis. Materials and Methods: Transcriptome data were obtained from the GEO database. Differentially Expressed Genes (DEGs) were identified and subjected to GO and KEGG enrichment analyses. A Protein-Protein Interaction (PPI) network was constructed and hub genes were identified. Macrophage polarization model was established with Lipopolysaccharide (LPS) in vitro. SIRT1 deacetylation activity was measured using an NAD+/NADH colorimetric assay. Nucleocytoplasmic localization of HMGB1 was assessed by Immuno Fluorescence (IF). The interaction between SIRT1 and HMGB1 was evaluated by Co-Immunoprecipitation (Co-IP). The expression of hub genes was evaluated using qPCR. Results: Ten hub genes (IL-6, IL-10, CCL2, CCL5, CXCL10, ISG15, DDX58, GBP1, GBP5 and TNF) were identified, and their mRNA expression levels in NR8383 cells were consistent with the bioinformatics analysis. Molecular docking studies also exhibited a strong binding affinity between Polydatin (PD) and target molecules. In vitro experiments, LPS inhibited the expression of SIRT1 and increased the expression of HMGB1 and TLR4, while PD reversed the effect of LPS. Additionally, ",
-      "relevance_score": 1,
-      "matched_query": "persistent agent memory"
-    },
-    {
       "title": "A Brick in the Creative Wall: The Cultural and Creative Production System Facing the Challenge of Generative Artificial Intelligence",
       "url": "https://doi.org/10.3917/e.jie.pr2.0219",
       "openalex_id": "https://openalex.org/W7224091523",
@@ -308,8 +128,137 @@
       "summary": "Generative artificial intelligence (GenAI) is increasingly transforming cultural and creative industries (CCIs), yet research lacks a structured understanding of how they intervene across production processes. How and where does GenAI reshape value creation activities within the CCI production system? Building on the UNESCO cultural cycle (2009), we develop an analytical framework that maps GenAI applications across three phases of the cultural production value chain: creation, production, and distribution/consumption. It identifies how GenAI reconfigures value creation and value capture mechanisms differently across phases and sectors. Our analysis highlights emerging dynamics, including phase-specific technological dependencies, increasing feedback loops between production and consumption, and a growing technological convergence across CCIs. To illustrate these mechanisms, we present cases from Galleries, Libraries, Archives and Museums (GLAM). Our paper contributes to ongoing debates on digital transformation in cultural production systems, providing insights for researchers, policymakers, and cultural organizations navigating the opportunities and risks of GenAI. JEL Codes: H0, M0, M1, O4",
       "relevance_score": 1,
       "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "Bridging the intention–behavior gap in psychologically informed musculoskeletal rehabilitation: A con-vergent mixed-methods investigation and the triadic care model",
+      "url": "https://doi.org/10.5267/j.ijdns.2026.12",
+      "openalex_id": "https://openalex.org/W7163888155",
+      "doi": "https://doi.org/10.5267/j.ijdns.2026.12",
+      "published": "2027-01-01",
+      "summary": "While clinical guidelines strongly endorse psychologically informed physiotherapy (PIP) and cognitive-behavioral techniques (CBT) for musculoskeletal pain, routine clinical uptake remains inconsistent. Most implementation research describes clinician attitudes without modeling the cognitive and systemic mechanisms that impede translation into daily practice. This study investigates the \"intention-behavior gap\" in psychologically informed musculoskeletal rehabilitation among Iranian physiotherapists using the COM-B (Capability, Opportunity, and Motivation -Behavior) framework and introduces the Triadic Care Model as an operational solution.A convergent mixed-methods design (QUAN + QUAL) compliant with the Good Reporting of A Mixed Methods Study (GRAMMS) guidelines was conducted between 2023 and 2024. The quantitative phase surveyed 450 licensed physiotherapists using the validated Psychological Practice and Skills Tool (PPST). Structural Equation Modeling (SEM) tested hypothesized paths linking psychological self-efficacy, systemic barriers, postgraduate education, and clinical utilization. The qualitative phase comprised semi-structured, in-depth interviews with 20 practicing physiotherapists analyzed via reflexive thematic analysis. Quantitative and qualitative findings were integrated via a joint display matrix.A pronounced intention-behavior gap was identified: 78.2% (n=352)",
+      "relevance_score": 1,
+      "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
+      "url": "https://doi.org/10.7341/20272317",
+      "openalex_id": "https://openalex.org/W7225820713",
+      "doi": "https://doi.org/10.7341/20272317",
+      "published": "2027-01-01",
+      "summary": "PURPOSE: This study aims to decipher the black box of Human–AI collaboration in the process of organizational value creation. To this end, moving beyond technology acceptance models, it develops the Determinant-Mechanism-Outcome (D–M–O) model, an integrated process architecture, presented not as an empirically tested model but as a conceptual framework synthesized from a systematic literature review. The research focuses on explaining how organizational antecedents are transformed into strategic performance through specific micro-processes by conceptualizing Human–AI collaboration as a “generative architecture” driven by the synergy of human wisdom and machine computation. METHODOLOGY: Adopting a conceptual design based on a systematic literature review, the study analyzes 92 empirical articles through the PRISMA protocol. To synthesize fragmented findings, 261 unique study-level dyadic relationships (D–M, M–M, M–O), obtained after removing within-study duplicate dyads, were identified. Network-based centrality analysis was applied using the data derived from thematic and relational frequency analyses and these dyadic relationships. FINDINGS: The findings reveal that 91.95% of the examined relationships involve mediating mechanisms, challenging the traditional direct effect assumption in the literature. While Trust in AI emerged as the pivot node of the system with the highest ",
+      "relevance_score": 1,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Classifying Histopathologic Glioblastoma Sub-regions with EfficientNet",
+      "url": "https://doi.org/10.1007/978-3-032-31709-4_42",
+      "openalex_id": "https://openalex.org/W4416235617",
+      "doi": "https://doi.org/10.1007/978-3-032-31709-4_42",
+      "published": "2027-02-02",
+      "summary": "",
+      "relevance_score": 0,
+      "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "MuTSE: A Human-in-the-Loop Multi-use Text Simplification Evaluator",
+      "url": "https://doi.org/10.1007/978-3-032-31657-8_36",
+      "openalex_id": "https://openalex.org/W7154116156",
+      "doi": "https://doi.org/10.1007/978-3-032-31657-8_36",
+      "published": "2027-02-02",
+      "summary": "",
+      "relevance_score": 0,
+      "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "A Hybrid Deep Learning Framework Based on ResNet and Vision Transformer for Pneumonia Detection from Chest X-ray Images",
+      "url": "https://doi.org/10.5829/ije.2027.40.02b.06",
+      "openalex_id": "https://openalex.org/W7169881729",
+      "doi": "https://doi.org/10.5829/ije.2027.40.02b.06",
+      "published": "2027-01-01",
+      "summary": "Pneumonia continues to pose a serious threat to global health, particularly in low-resource settings where timely diagnosis is challenging. To address limitations in both feature extraction and contextual understanding of chest X-ray (CXR) images, we propose a novel hybrid deep learning framework that integrates a customized Residual Neural Network (ResNet) with a Vision Transformer (ViT). Unlike prior works that merely fuse convolutional neural networks (CNNs) and transformers, our architecture introduces a feature fusion strategy that leverages the local spatial encoding capabilities of ResNet and the global self-attention mechanism of ViT in a complementary and optimized manner. Evaluated on benchmark CXR datasets, the proposed ResNet-ViT model achieves an accuracy of 97.03%, with marked improvements in sensitivity and specificity compared to standalone CNN or transformer models. Furthermore, attention visualization highlights critical pneumonia-affected regions, offering clinical interpretability. This hybrid model not only enhances diagnostic performance but also shows potential for deployment in real-world clinical decision support systems, especially in resource-constrained environments.",
+      "relevance_score": 0,
+      "matched_query": "automated AI research experimentation"
+    },
+    {
+      "title": "Thinking about thinking about thinking",
+      "url": "https://doi.org/10.22059/jcss.2027.109088",
+      "openalex_id": "https://openalex.org/W7220853353",
+      "doi": "https://doi.org/10.22059/jcss.2027.109088",
+      "published": "2027-01-01",
+      "summary": "",
+      "relevance_score": 0,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Are We Out of Our Minds?: Learning in the Age of AI",
+      "url": "https://disszertacio.uni-eszterhazy.hu/207/2/Thesis%20Booklet.pdf",
+      "openalex_id": "https://openalex.org/W7252739376",
+      "doi": "https://doi.org/10.15773/ekke.2027.001",
+      "published": "2027-01-01",
+      "summary": "Utopias appear much more realizable than formerly was believed. And we are currently faced with another anguishing question: How to avoid their final production? . . . Utopias are feasible. Life goes towards utopias. And perhaps a new century will start it, a century when the intellectuals and the cultivated classes will dream about the means of avoiding utopias and about returning to a non-utopian society, less perfect and more free. N. Berdyaev. Epigraph to Brave New World, Aldous Huxley 1. fejezet: A probléma keretezi: 2024-es Nobel-előadásában (Hassabis, D., 2024) Sir Demis Hassabis beszédét az AGI víziójának megfogalmazásával zárta: AGI -a végső általános célú eszköz, amely segít megérteni az univerzumot Bizonyosan beléptünk egy bátor új világba, ahol az MI szinte minden életterületünket érintette. Ezért ahhoz, hogy komoly, bizonyítékokon alapuló döntéseket hozhassunk az MI oktatási területén való alkalmazásáról, meg kell határoznunk, mit gondolnak tanulóink erről az új technológiáról. A Globális Oktatási Egyezmény (Vademecum -Global Compact on Education, 2021) világosan megfogalmazza a tanulók bevonásának alapvető szerepét oktatási prioritásaink kialakításában. Ha a diákoktól megkérdezzük véleményüket az AI-ról, ahogy az én szakdolgozatom is, részletesebb képet kaphatunk mind arról, hogyan érzékelik a diákok az MI-t, és talán még fontosabb, hogy mit lehet ezek alapján alk",
+      "relevance_score": 0,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "AI-Facilitated Formative Feedback and Students’ Classroom Engagement: A Review of Pedagogical Integration, Learning Outcomes, and Teacher-Student Interaction Dynamics",
+      "url": "https://doi.org/10.46328/ijoftes.8596",
+      "openalex_id": "https://openalex.org/W7220393545",
+      "doi": "https://doi.org/10.46328/ijoftes.8596",
+      "published": "2026-12-31",
+      "summary": "Artificial intelligence (AI) supported formative feedback has emerged as ostensibly transformative pedagogical tool, however, its influence within traditional (physical) classroom settings are still insufficiently synthesized. The present review, conducted in accordance with PRISMA 2020 guidelines, examined 21 empirical studies published from 2014 till 2026 to examine how AI-supported formative feedback effect student’s engagement and redefines teacher-student interaction patterns in traditional classrooms informed by a multi-perspectival conceptual framework incorporating formative feedback theory, the tripartite engagement model, and classroom orchestration theory, thematic synthesis indicated that AI feedback effects on behavioral, cognitive, and emotional engagement are conditional rather than universal, moderated by feedback elaboration level, temporal granularity, cognitive load, and learner prior knowledge. A directional shift in teacher function from primary feedback provider to orchestrator of AI-generated analytics was the most consistent finding across studies. Three structural tensions were identified: scalability versus relational quality, personalization versus cognitive overload, and AI reliability versus contextual responsiveness. These findings substantiate a conditional engagement model and emphasises that teacher orchestration is a non-negotiable precondition",
+      "relevance_score": 0,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Exploring the relationship between teachers’ self- efficacy and pedagogical literacy in fostering students’ mathematical literacy",
+      "url": "https://doi.org/10.31763/ijele.v7i2.2533",
+      "openalex_id": "https://openalex.org/W7223198249",
+      "doi": "https://doi.org/10.31763/ijele.v7i2.2533",
+      "published": "2026-12-31",
+      "summary": "This study empirically explored the relationship between teachers’ self-efficacy and pedagogical literacy in fostering students' mathematical literacy. Employing a qualitative descriptive study with comparative thematic analysis, we collected the data through in-depth interviews with mathematics teachers exhibiting low, moderate, and high levels of self-efficacy. A qualitative descriptive approach was considered appropriate because the study aimed to provide a comprehensive account of teachers' perceptions and instructional practices. The data analysis incorporated methodological triangulation which comprised three stages: open coding, axial coding, and selective coding. The findings identified differences in pedagogical literacy characteristics across self-efficacy levels in supporting students' mathematical understanding. Teachers with high self-efficacy tended to implement more effective and contextually relevant pedagogical strategies, while those with low self-efficacy relied more heavily on conventional methods. These findings offer significant implications for the development of more effective mathematics education, highlighting the crucial role of enhancing teacher self-efficacy in improving students' mathematical literacy.",
+      "relevance_score": 0,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Self-Regulated Language Learning in Independent English Development: A Micro-Longitudinal Case Study",
+      "url": "https://doi.org/10.60149/xznz5027",
+      "openalex_id": "https://openalex.org/W7252284061",
+      "doi": "https://doi.org/10.60149/xznz5027",
+      "published": "2026-12-31",
+      "summary": "As Vietnam advances policies positioning English as a second language, English proficiency has become increasingly important for non-English-major students, particularly in medicine. Yet little is known about how successful learners regulate intensive independent language learning over time. This intrinsic micro-longitudinal case study examines how a first-year Vietnamese medical student progresses from IELTS Band 4.5 (CEFR B1) to Band 7.5 (CEFR C1) after three months of predominantly self-directed study within a four-month period. Guided by Zimmerman’s (2002) self-regulated learning model, Oxford’s (2011) self-regulated language learning framework, Dörnyei’s (2005) L2 Motivational Self System, and sociocultural perspectives on identity and investment, the study analysed 90 days of learning logs (211 learning sessions), learning artefacts, a written reflection, and three semi structured interviews using hybrid thematic analysis. The findings show a structured approach to self-regulation involving strategic planning, metacognitive monitoring, adjustments to learning strategies, and the use of digital and social resources. The learner’s sustained engagement was also supported by established study habits and her vision of working internationally as a doctor. The study traces intensive self-regulated language learning in a Global South context. And it shows how cognitive, motivatio",
+      "relevance_score": 0,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Digital Leadership, Organizational Support, and Knowledge Sharing as Drivers of Innovative Work Behavior: The Moderating Role of Generative AI Literacy",
+      "url": "https://doi.org/10.59431/ijer.v6i4.1105",
+      "openalex_id": "https://openalex.org/W7249622283",
+      "doi": "https://doi.org/10.59431/ijer.v6i4.1105",
+      "published": "2026-12-28",
+      "summary": "Employee innovation in digital financial services depends on more than the technology that organizations deploy. This study examines how digital leadership, perceived organizational support, and knowledge-sharing behavior relate to innovative work behavior, and whether generative AI literacy treated as both a direct predictor and a boundary condition changes the strength of those relationships. Drawing on the ability–motivation–opportunity framework, social exchange and organizational support theory, the knowledge-based view, and the cognitive–affective processing system, a time-lagged, two-wave survey was administered to 477 knowledge workers in digital financial services organizations across Greater Jakarta. Predictors were measured first, and innovative work behavior was measured three to four weeks later. Data were analyzed using partial least squares structural equation modeling. Digital leadership, knowledge-sharing behavior, and generative AI literacy were positively related to innovative work behavior, whereas perceived organizational support showed no significant direct association. Generative AI literacy strengthened the relationships of digital leadership and perceived organizational support with innovative work behavior, but it did not change the role of knowledge sharing. The model explained about two-thirds of the variance in innovative work behavior and provided ",
+      "relevance_score": 0,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Integrating generative artificial intelligence into programming education: A meta-analysis of effects on cognitive and affective outcomes",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.108320",
+      "openalex_id": "https://openalex.org/W7254170690",
+      "doi": "https://doi.org/10.1016/j.actpsy.2026.108320",
+      "published": "2026-12-24",
+      "summary": "The development of AI literacy has become an issue of international concern in education, with programming competence considered to be related to it. AI-supported programming education may offer opportunities to strengthen programming outcomes. However, evidence of its effectiveness remains mixed. This meta-analysis synthesized 29 independent studies (N = 2683) to estimate overall effects and test moderators. Random-effects models showed significant effects on cognitive (g = 0.471, 95% CI [0.267, 0.675]) and affective (g = 0.440, 95% CI [0.209, 0.671]) outcomes. Guided by Bloom's taxonomy, cognitive outcomes were classified into knowledge, skills, and thinking. Effects were largest for thinking (g = 0.625), followed by knowledge (g = 0.400) and skills (g = 0.364). Skill outcomes measured with GenAI available were analyzed separately because they reflected AI-assisted rather than independent performance. The pooled effect was g = 1.216 and decreased to g = 0.599 after excluding two extreme effects. Affective outcomes were classified into interest, anxiety, engagement, motivation, and self-efficacy. Significant effects were found for anxiety reduction (g = 0.809), motivation (g = 0.343), and self-efficacy (g = 0.582), whereas interest and engagement were not significant. Interaction mode moderated cognitive outcomes, with guided interaction producing the largest effect (g = 0.654",
+      "relevance_score": 0,
+      "matched_query": "metacognition self-improving AI agents"
     }
   ],
-  "paper_count": 30,
-  "errors": []
+  "paper_count": 24,
+  "errors": [
+    {
+      "query": "persistent agent memory",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "cross-model handoff language model agents",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
