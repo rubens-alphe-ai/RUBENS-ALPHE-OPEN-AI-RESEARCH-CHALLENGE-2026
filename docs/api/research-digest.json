@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2026-12-30T11:57:33.544092+00:00",
+  "generated_at_utc": "2026-12-31T12:25:56.913961+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -20,42 +20,12 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
-      "url": "https://arxiv.org/abs/2612.45906",
-      "openalex_id": "https://openalex.org/W7255101874",
-      "doi": null,
-      "published": "2026-12-29",
-      "summary": "Persistent large language model (LLM) agents execute consequential tool-driven actions across tasks, runtime sessions, worker handoffs, and process failures. Authorizing these actions requires tracking prior approvals, protected data accesses, and cumulative resource use. However, the relevant history depends on each policy's logical authorization scope, which may not align with runtime session or principal identities. Binding authorization state to a narrower scope fragments shared histories and may permit unauthorized actions, while binding it to a broader scope merges unrelated histories and may deny legitimate requests. To address this problem, we present \\textsc{HistBound}, a framework for checking and enforcing authorization-history scopes. \\textsc{HistBound} makes each policy's logical history owner explicit and verifies that monitored events, storage keys, and lifecycle transitions preserve the intended scope. It further applies domain scope invariants to identify cases where structurally consistent mappings violate the policy's intended business scope. At runtime, \\textsc{HistBound} uses transactional gates to mediate external effects, coordinate concurrent reservations, and reconcile failures using authenticated provider evidence when available. We evaluate \\system using a 2,304-episode benchmark, native agent SDKs, stateless MCP retry flows, policy-session bridges, L",
-      "relevance_score": 8,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.45789",
-      "openalex_id": "https://openalex.org/W7255102127",
-      "doi": null,
-      "published": "2026-12-29",
-      "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller's later read and add one sentence saying it is more recent. It passed held-out validation and a pre-specified confirmation test (150 new reservations, no wrong commit) on all seven models, and on 5 of 7 further open models chosen in advance (the other two fail every design). Neither cue alone passed for all seven, and a design tied for best in the search failed on a closed-weight model it was not tuned on; evaluating all 128 designs shows that the open-weight search set was easy and that adding that model, though not every model that abstains, excludes the design.",
-      "relevance_score": 7,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
       "title": "Autonomous Knowledge Management Architecture Using Semantic Web Ontologies for Seamless Organizational Information Handoff and Strategic Decision Support in Multinational Enterprise Networks",
       "url": "https://doi.org/10.58346/jowua.2026.i4.031",
       "openalex_id": "https://openalex.org/W7242475243",
       "doi": "https://doi.org/10.58346/jowua.2026.i4.031",
       "published": "2026-12-30",
       "summary": "Multinational corporations are becoming more dependent upon distributed information systems that facilitate cross-functional collaboration and strategic decision-making. Yet, heterogeneous data sources, disparate knowledge bases, and inconsistent organizational information often lead to knowledge loss, inefficiency, and delayed strategic decisions due to ineffective handoffs of information among organizations. Traditional knowledge management systems lack the semantic interoperability and reasoning intelligence needed for an effective handoff of information among organizational members. This study presents an Autonomous Knowledge Management Architecture (AKMA) that relies on the ontologies of the Semantic Web to facilitate semantic interoperability, autonomous knowledge discovery, and decision-making in multinational enterprise settings. The framework uses ontology-based knowledge representation, semantic knowledge graph creation, automated reasoning, context-aware information retrieval, and continual knowledge updating to provide consistent knowledge sharing and evidence-based strategic decision-making. This architecture aims to achieve semantic interoperability between diverse sources of enterprise information while maintaining organizational knowledge continuity. Experimentally evaluating the architecture, it is evident that it performs better than traditional approaches to ",
-      "relevance_score": 6,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "More Agents Is Not Enough: A Budget-Aware Evaluation of Fine-Tuned Multi-Agent LLMs for Hate-Speech Target Categorization",
-      "url": "https://doi.org/10.47852/bonviewjcce620212280",
-      "openalex_id": "https://openalex.org/W7255089820",
-      "doi": "https://doi.org/10.47852/bonviewjcce620212280",
-      "published": "2026-12-29",
-      "summary": "Multi-agent systems can improve prediction by reorganizing a task or spending more inference budget; we separate the two in four-way target categorization of hateful and offensive posts. We compare three parallel persona agents and a three-stage pipeline, two trained decompositions of one 8-billion-parameter student, with a single fine-tuned model (the monolith), and three samples of it, at measured generated-token budgets. The student learns from a 70-billion-parameter teacher's rationales, with five training seeds, on a non-random, class-selected sample. Predictions come from label scores (the score readout, fixed after an interim analysis) or the label each system writes (the parsed readout). Three trained personas show no detectable gain over three monolith samples at similar budgets under either readout. Replacing the monolith with the pipeline as the persona ensemble's fourth member raises score-readout macro- F1 by 0.005, about eight more correct posts of 1,636 per seed. This gain survives multiple-testing correction and post-hoc sensitivity exclusions but not two other label-scoring rules. Alone, the pipeline averages higher than the monolith at similar generated-token use and higher than three samples at about a third of their tokens; both advantages lose significance without posts containing Muslim-associated terms. No test-split contrast survives correction under the",
       "relevance_score": 6,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -68,16 +38,6 @@
       "summary": "As AI agents become increasingly capable of generating and optimizing hardware circuits, ensuring the correctness of AI-generated designs becomes more important. Meanwhile, advances in AI lower the barriers to developing and applying formal methods, creating new opportunities to automate and improve hardware verification. This invited paper presents an overview of the methodologies and applications of hardware formal methods in the AI era. First, we examine how agentic AI advances hardware formal methods across three levels: specification, proof construction, and reasoning engines. Second, we discuss how formal methods support reliable AI-driven hardware development through RTL generation, debugging, and correctness-preserving optimization. We review representative research alongside our recent contributions, highlighting key technical advances and insights from experimental results. Finally, we discuss future research opportunities toward proof-native hardware development, where formal reasoning could become an integral part of autonomous hardware design.",
       "relevance_score": 5,
       "matched_query": "automated AI research experimentation"
-    },
-    {
-      "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training",
-      "url": "https://arxiv.org/abs/2612.46256",
-      "openalex_id": "https://openalex.org/W7255101978",
-      "doi": null,
-      "published": "2026-12-29",
-      "summary": "Can a general-purpose AI agent, given a surgical robot as its body, take the role of the surgeon without being trained to suture? We gave a multimodal model with frozen weights the controls of a surgical console and command of both arms of a simulated surgical robot, and tested whether it can perform the central part of suturing by itself: a complete needle pass, from picking up the needle through both wound lips to extraction. The agent, RoSTA-0.1 (Robotic Surgical Task Agent), looks at stereo endoscope pictures, measures by pointing and writes its own trajectories as mathematics: the six-degree-of-freedom motion and jaw opening of both instruments as continuous functions of time. To pierce tissue, it turns the needle about the centre of the circle fitted to its own marks. The agent is not told where the needle or the tissue is and calls no trained skill. It receives written instructions with rules from development and a worked example in numbers; safety checks can refuse a motion. The simulator, with two da Vinci Research Kit arms, was built from endoscope video and instrument-sensor recordings of human suturing on a phantom. During development, lessons from failures were written into the instructions, tools and checks. Of four versions of this written experience run on the same three new scenes, the earliest completed all twelve steps on none and the two latest on all three,",
-      "relevance_score": 5,
-      "matched_query": "cross-model handoff language model agents"
     },
     {
       "title": "KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving",
@@ -110,12 +70,12 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "Advances in Culture, Tourism, and Hospitality Research: Volume 2",
-      "url": "https://doi.org/10.84213/c9rrmb",
-      "openalex_id": "https://openalex.org/W7254212794",
-      "doi": "https://doi.org/10.84213/c9rrmb",
+      "title": "Large language models for digital mental health: an HCI-centered scoping review",
+      "url": "https://doi.org/10.1038/s41746-026-03317-7",
+      "openalex_id": "https://openalex.org/W7220832152",
+      "doi": "https://doi.org/10.1038/s41746-026-03317-7",
       "published": "2026-12-30",
-      "summary": "Artificial intelligence (AI) chatbots increasingly support airline passengers during booking, check-in, baggage enquiries, gate changes, and disruptions. This study examines how Generation Z travellers evaluate airline AI chatbots and develop trust after using them to resolve flight-related issues. Drawing on the Technology Acceptance Model and service-technology research, the model links usability, effectiveness, ease of use, and visual appeal to user-experience satisfaction, perceived benefit, and trust. A cross-sectional survey was conducted in Khon Kaen, Thailand, during August 2024. Eligible respondents were travellers aged 18-26 with prior experience using an airline AI chatbot for a flight-related issue. From 801 initial responses, 500 valid cases were analysed using SPSS 27 and partial least squares structural equation modelling in SmartPLS 4 with 5,000 bootstrap samples. All hypothesised paths were positive and significant. Usability was the strongest antecedent of satisfaction, followed by ease of use, visual appeal, and effectiveness. Satisfaction positively influenced trust and perceived benefit, while perceived benefit showed the strongest downstream association with trust. The findings indicate that satisfactory chatbot interactions build confidence primarily when users recognise tangible benefits such as faster resolution, reduced effort, and continuous access to",
+      "summary": "Large language models (LLMs) are rapidly reshaping digital mental health, yet how these systems are designed, used, and evaluated remains poorly characterized. We conducted an HCI-centered scoping review of 84 studies examining mental health tasks, stakeholders, interaction paradigms, foundation models, evaluation methods, and outcome measurement. Counseling and support and self-help and well-being accounted for 73.8% of studies, while clinician support and crisis and risk support remained uncommon. Mixed-methods user studies predominated (42.9%), with only three randomized controlled trials and eight studies classified as longitudinal or field evaluations. Technical and response performance was assessed in 81.0% of studies, compared with 29.8% assessing mental health symptoms and clinical outcomes and 7.1% including longitudinal follow-up. Outcome profiles differed across intended tasks. Building on these findings and established evaluation guidance, we propose a task-oriented framework aligning evaluation domains, measurement approaches, and assessment timing with intended use.",
       "relevance_score": 4,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -140,12 +100,22 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
-      "url": "https://arxiv.org/abs/2612.45715",
-      "openalex_id": "https://openalex.org/W7255101767",
-      "doi": null,
-      "published": "2026-12-29",
-      "summary": "As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures. A trace can show that every step ran as planned even when the implementation omits a requirement. Asking another agent to write tests can leave the omission undetected if both agents misread the specification in the same way. We introduce AgenticOps, an engineering practice in which acceptance depends on evidence outside the control of the agents doing the work. Teams define acceptance criteria before work begins and check the exact version proposed for merging. Our system records who owns each task, lets a successor resume from a published commit, and allows agents to report defects without granting them authority to approve changes. We compared agent-written tests with hidden tests on 21 implementations of seven projects built from scratch. Of the 14 implementations that passed every test their authors wrote, only one passed all hidden tests. In nine of 15 pairs, tests written by peer agents favored the implementation that scored lower on hidden tests. We also examined six weeks of merge records from our organization. On branches where approval ",
+      "title": "Projecting the Emerging Mindset of SWE Agent by Launching a Wild Code Understanding Journey",
+      "url": "https://doi.org/10.1145/3874869",
+      "openalex_id": "https://openalex.org/W7164077118",
+      "doi": "https://doi.org/10.1145/3874869",
+      "published": "2026-12-30",
+      "summary": "Software engineering agents (SWE agents) generate detailed, repository-facing trajectories of tool use and reasoning. A trajectory records what an agent did. Observers need structured ways to interpret these records and study emerging agentic mindset through code-understanding behavior. We build Ada, a scoped apparatus for repository-level code understanding, and launch it on real codebases exposed through a bounded tool interface. Ada explores open-endedly while remaining recordable as a finite trajectory, choosing where to look, what to read closely, when to consolidate, and when to stop. Five complementary observation lenses connect activity, temporal shape, action transitions, semantic judgments, and repository contact, yielding behavioral profiles grounded in recorded movement. Across 384 core trajectories on 24 repository-task pairs and 24 supplementary Coach-Judge runs, the projections reveal distinct model exploration signatures, a redistribution of effort under budget pressure, and a divergence between exploration paths and written conclusions. Runtime intervention extends trajectories and increases conclusion-rejection cycling. The apparatus, projection method, and publicly available Ada-Traj corpus enable observer-friendly empirical studies of code-understanding processes.",
+      "relevance_score": 3,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Patient journey evaluation for consumer AI health assistants",
+      "url": "https://doi.org/10.1038/s41746-026-03251-8",
+      "openalex_id": "https://openalex.org/W7214018271",
+      "doi": "https://doi.org/10.1038/s41746-026-03251-8",
+      "published": "2026-12-30",
+      "summary": "Consumer AI health assistants increasingly connect medical records, patient reports, and wearable data across repeated interactions, but evaluation still focuses on isolated prompts and answers. This Perspective has two objectives: to define a journey-level evaluation and governance framework for record-linked patient education, and to specify how longitudinal reliability should be tested before deployment and monitored afterward. We introduce the personal health workspace (PHW), a user-controlled setting for evaluating an assistant as a stateful system across a patient journey. The main outcomes include a clinical journey map and an auditable interaction loop that show what evidence the assistant uses, what actions it takes, and what it carries forward across sessions. Multi-source and long-horizon stress tests use this structure to assess whether claims remain tied to the right evidence, corrections persist, missing or conflicting data are handled safely, and escalation occurs when needed. The framework also specifies deployment requirements for interoperability, privacy, equity, and human oversight. Together, these outcomes support local validation, release decisions, post-deployment monitoring, and prospective studies of clinical effectiveness.",
       "relevance_score": 3,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -160,12 +130,12 @@
       "matched_query": "persistent agent memory"
     },
     {
-      "title": "Time-nonlocal modeling of khat addiction networks in Dire Dawa and Hararghe: Cultural persistence and economic feedback loops",
-      "url": "https://doi.org/10.14295/bjs.v6i2.937",
-      "openalex_id": "https://openalex.org/W7202096822",
-      "doi": "https://doi.org/10.14295/bjs.v6i2.937",
-      "published": "2027-02-01",
-      "summary": "Khat (Catha edulis) use in Ethiopia, particularly in the Dire Dawa and Hararghe regions, represents a major public health challenge driven by neuroadaptive dependence, social reinforcement, and economic vulnerability. This study develops an integrated mathematical model combining Caputo fractional derivatives, nonlocal social influence, and economic feedback to describe addiction dynamics. The model was calibrated using cessation data (N = 87), household expenditure records (N = 423), and occupational social networks (387 nodes, 1,842 edges). Results indicate that persistent memory prolongs relapse periods and sustains higher long-term abstinence than conventional models, while nonlocal social influence accelerates the spread of consumption norms. Economic analysis identifies a poverty trap when khat expenditure exceeds 20% of household income. Key social influencers include cafe owners, elders, and taxi drivers, highlighting their central role in community-level transmission. Simulation results show that early preventive interventions combined with targeted economic support are substantially more effective and cost-efficient than delayed strategies. These findings demonstrate that long-term khat addiction is maintained by the interaction of neurobiological memory, social contagion, and economic constraints, emphasizing the importance of early intervention, community engagement",
+      "title": "Immunosenescence and microbial ecology in gastrointestinal and hepatobiliary infection-associated cancers",
+      "url": "https://doi.org/10.3748/wjg.127135",
+      "openalex_id": "https://openalex.org/W7224104115",
+      "doi": "https://doi.org/10.3748/wjg.127135",
+      "published": "2027-02-14",
+      "summary": "Infection-associated cancers of the gastrointestinal and hepatobiliary tract develop over years of interaction among persistent pathogens, injured tissues, anatomically distinct microbial communities, and a progressively remodeled immune system. This narrative review examines these interactions in Helicobacter pylori -associated gastric cancer, hepatitis B/C virus-associated hepatocellular carcinoma, and liver-fluke-associated cholangiocarcinoma, with microbially driven colorectal cancer used as a mechanistic boundary comparator. We distinguish immunosenescence from T-cell exhaustion and cellular senescence and evaluate microbial evidence according to anatomical compartment and evidentiary directness. Established human evidence is strongest for pathogen carcinogenicity and for the clinical benefit of pathogen eradication or suppression. By contrast, many proposed links between microbial function, immune aging, and cancer are supported mainly by animal models, experimental perturbation, or cross-sectional human studies. A complete longitudinal sequence in humans—from a defined compartment-specific microbial change to measurable immune aging and subsequent cancer progression—has not been demonstrated. Pathogen control and guideline-based surveillance therefore remain foundational, whereas microbiota- and immune-aging-directed interventions should be regarded as investigational an",
       "relevance_score": 2,
       "matched_query": "persistent agent memory"
     },
@@ -200,6 +170,16 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
+      "title": "Beyond the prediction: tracking machine-learning discoveries from materials to full cells in next-generation batteries",
+      "url": "https://doi.org/10.1039/d6ra11054a",
+      "openalex_id": "https://openalex.org/W7254272662",
+      "doi": "https://doi.org/10.1039/d6ra11054a",
+      "published": "2027-01-01",
+      "summary": "Machine learning (ML) is now widely used to search the design space of next-generation lithium-ion, lithium-metal, sodium-ion, and solid-state batteries, with zinc-ion, magnesium-ion, and lithium-oxygen systems discussed as boundary cases. Yet ML is still judged mainly by predictive accuracy on single properties, which says little about whether a battery improves. We argue that a more useful measure is how far a prediction travels: from a computed property to a reproducible material, a stable interface, a working full cell, and a manufacturable technology. Organizing the literature by physical problem, we trace this path through a Data-to-Full-Cell Decision Framework. At the materials level, ML has narrowed candidate pools by orders of magnitude and delivered experimentally confirmed conductors and electrolytes, several of which have been carried into laboratory full cells. Machine-learning interatomic potentials have clarified interfacial phenomena but are rarely tested experimentally. An audit of prediction-experiment comparisons finds real but uneven validation, with several discrepancies traced to avoidable methodological choices. The weakest link lies between validated materials and demonstrated batteries: of 19 core-platform studies in which an ML-selected material was synthesized and measured, nine reached a laboratory full cell but only one reached an Ah-class pouch cel",
+      "relevance_score": 2,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "NIMO controller: a self-driving laboratory orchestrator based on the model context protocol",
       "url": "https://doi.org/10.1039/d6dd00769d",
       "openalex_id": "https://openalex.org/W7161538517",
@@ -228,6 +208,16 @@
       "summary": "Recent research has established that generative artificial intelligence (GenAI) is not a unitary workplace resource: exploratory and exploitative use orientations are associated with different forms of employee creativity, and their value depends on employees' capacity to integrate generated knowledge. This article therefore does not present the basic dual path as a new discovery. Instead, it develops a theoretical integration and dynamic extension that asks why the established paths operate differently, when employees should switch between them, and how short-run augmentation can evolve into either capability accumulation or capability substitution. We distinguish expansive and consolidative modes of knowledge integration, theorize phase-congruent switching rather than static ``high-high'' ambidexterity, and position metacognition as a control mechanism that governs both immediate knowledge conversion and longer-run cognitive development. We further specify cultural tightness and psychological safety as directional boundary conditions and distinguish individual creative gains from collective idea-space diversity. The framework converts emerging empirical regularities into falsifiable propositions about task phase, context, and time, providing a research agenda for sustainable human--AI creativity.",
       "relevance_score": 2,
       "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Generation of synthetic clinical text: a systematic review",
+      "url": "https://doi.org/10.1038/s41746-026-03438-z",
+      "openalex_id": "https://openalex.org/W4415234674",
+      "doi": "https://doi.org/10.1038/s41746-026-03438-z",
+      "published": "2026-12-30",
+      "summary": "Generating medical synthetic text represents an effective solution for clinical NLP issues like sparsity and privacy. This paper conducts a systematic review on synthetic clinical text generation by formulating quantitative analysis to three research questions concerning the generation’s purpose, generation techniques, and the evaluation methods. We searched four databases including PubMed, Scopus, ScienceDirect and Web of Science for publications associated with the topic and identified 87 relevant articles out of 1148. Results showed that the generation purposes were dedicated to Trustworthy, Medical Assistance, and Language Resource themes. Prompting LLMs was the main source of synthetic text (40 articles). GPTs were the main predominant technique used to generate the text (63 articles), especially ChatGPT (47 articles). Additionally, there were four main aspects of evaluation, including similarity, privacy, structure, and utility, where utility was the prevailing method for assessment (52 articles). The synthetic medical text empowered data augmentation and clinical documentation. Using text alteration, controlling real text portions, and federated learning, generative models can produce privacy-preserving medical text. This accelerates the development of new digital health applications.",
+      "relevance_score": 2,
+      "matched_query": "cross-model handoff language model agents"
     },
     {
       "title": "The Tax Collectors of the Second Temple: Causes of Social Rejection and their Theological Reinterpretation in the following of Jesus",
@@ -298,6 +288,16 @@
       "summary": "Coercive persuasion has been described in detail by the behavioural sciences but has rarely been specified as a physiological process. This review advances the position that susceptibility to influence is not a fixed disposition but a state-dependent property of a regulatory system, and that the states governing it -neuroendocrine tone, homeostatic sleep pressure, circadian phase and cumulative allostatic load -are measurable physiological variables. The vernacular category of \"brainwashing\" is set aside as scientifically unusable and replaced by six operationally defined constructs, each with an established laboratory paradigm and identifiable circuit and neuroendocrine mechanisms: repetition-dependent credibility inflation, normative social influence, threat-induced contraction of executive control, reinforcement-driven entrenchment, identity-contingent belief maintenance, and homeostatic depletion of regulatory capacity. Because the inferential distance between mechanism and phenomenon varies across these constructs, evidence is graded by an explicit four-tier scheme. Two conclusions follow. Influence operates on the shared machinery of reinforcement learning and threat regulation rather than on any dedicated system, and this machinery is continuously modulated by physiological state. The best-evidenced interventions are behavioural and physiologically unmeasured, while the ",
       "relevance_score": 1,
       "matched_query": "metacognition self-improving AI agents"
+    },
+    {
+      "title": "Artificial intelligence-mediated clinical communication between providers and patients or caregivers: scoping review and conceptual framework",
+      "url": "https://doi.org/10.1038/s41746-026-03279-w",
+      "openalex_id": "https://openalex.org/W7214307853",
+      "doi": "https://doi.org/10.1038/s41746-026-03279-w",
+      "published": "2026-12-30",
+      "summary": "Artificial intelligence (AI) is increasingly embedded in clinical communication, yet no unified conceptual framework exists to characterize how AI transforms information exchange between healthcare providers and patients or caregivers. We conducted a scoping review of 67 studies, synthesized using Walker and Avant’s concept analysis framework, to identify the defining attributes, antecedents, and consequences of AI-mediated clinical communication. Defining attributes include medical terminology simplification, human oversight and verification, context-adaptive personalization, empathetic tone simulation, intermediary mediation within a triadic provider-AI-patient structure, continuous availability, and accuracy under irreducible risk of error. Antecedents span technological infrastructure, provider burnout and documentation burden, patient digital literacy, and organizational readiness. Consequences include improved patient comprehension, reduced documentation burden, and enhanced patient engagement, alongside risks of hallucination, automation bias, and erosion of therapeutic relationships. These findings establish a conceptual foundation for the design, evaluation, and governance of AI-mediated clinical communication systems in healthcare delivery.",
+      "relevance_score": 1,
+      "matched_query": "cross-model handoff language model agents"
     },
     {
       "title": "Social networking amid China’s Double Reduction Policy among Chinese private tutoring entrepreneurs: a sensemaking perspective",
