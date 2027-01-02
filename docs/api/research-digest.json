@@ -1,6 +1,6 @@
 {
   "beacon": "RA-PSI-2026",
-  "generated_at_utc": "2027-01-01T12:54:27.722553+00:00",
+  "generated_at_utc": "2027-01-02T11:34:19.127368+00:00",
   "source": "OpenAlex public API",
   "queries": [
     "persistent agent memory",
@@ -10,6 +10,16 @@
   ],
   "papers": [
     {
+      "title": "Said Once, Kept as a Rule: Scope Inflation in the Persistent Memory of a Deployed Personal Agent",
+      "url": "https://doi.org/10.5281/zenodo.25834238",
+      "openalex_id": "https://openalex.org/W7255418318",
+      "doi": "https://doi.org/10.5281/zenodo.25834238",
+      "published": "2026-12-31",
+      "summary": "An assistant can preserve the substance of a user's statement while dropping the condition that made it true. We call this scope inflation. We examine how often a write to persistent memory extends a claim beyond the occasions, objects or conditions supported by the user's wording. We audited foreground memory writes in a longitudinal deployment of Hermes-Agent. Two model coders independently assessed changes against the same retrieved evidence. The analysis covers 322 claims and deletion decisions from 130 operations in 53 sessions. The evidence packages supported 166/322 of the units (52%, 95% CI 42-60%). Among supported units, 48/166 were wider than their evidence (29%, 95% CI 18-40%). The rates were 47% for preferences and collaboration rules and 12% for other content. The combined category consisted mainly of collaboration rules. Our strict admission policy would have rejected 87% of all preferences and rules (95% CI 77-94%). A policy requiring only support and no widening would have rejected 67% (95% CI 54-77%). With evidence already located, a message-level keyword gate would have intercepted about seven in ten of the widened preferences and rules and admitted about three in ten. It cannot tell which claim a long-term marker modifies. Deployer review revealed differences between textual scope and intended scope. Snapshot comparisons also revealed changes outside the fore",
+      "relevance_score": 10,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "Making AI Memory Transparent: Explainability for Persistent State in Agentic Systems",
       "url": "https://doi.org/10.1007/978-3-032-38436-2_1",
       "openalex_id": "https://openalex.org/W7239389279",
@@ -18,6 +28,36 @@
       "summary": "",
       "relevance_score": 9,
       "matched_query": "persistent agent memory"
+    },
+    {
+      "title": "Adaptive Memory Without Compression Prompts: A Same-History Branching Study of LLM Agents",
+      "url": "https://doi.org/10.5281/zenodo.25825519",
+      "openalex_id": "https://openalex.org/W7255372130",
+      "doi": "https://doi.org/10.5281/zenodo.25825519",
+      "published": "2026-12-31",
+      "summary": "Can large language model (LLM) agents adapt their memory and workspace use without compression prompts or scalar rewards? We test this question across 253 turns in a routine four-role monitoring environment equipped with optional audio-synthesis tools. First, initiation depends on environmental cues and model priors: Gemini Helium rendered audio whenever given a seed file (5/5), anonymous trace descriptors (4/5), or both (5/5), but never with tools alone (0/5); on matched fresh starts, GPT-6.2 Sol never rendered (0/5). Second, cloning three active two-turn histories into four constraint regimes reveals systematic adaptation without compression instructions: shared three-file queues eliminated Markdown writes (0 vs. 7 where documents existed), while tighter note and pin limits drove voluntary compression below 400 characters and shifted audio inspections onto the following turn (25 of 36 vs. 1 of 36 on turns 3–8). Third, inheriting one active history activated GPT-6.2 Sol (23/28 turns) and reproduced both slot rationing and voluntary pin compression, yet reading its own analysis documents still left earlier synthesis settings unrecovered in two branches. These exploratory findings separate initiation from constraint adaptation and show why task continuation and exact parameter recovery should be evaluated separately. AI Use Disclosure (Zenodo Generative AI Policy): This study ev",
+      "relevance_score": 8,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Evidence-Gated Autonomy: A Reproducible Policy Architecture for Reliable LLM Agents in Operational Workflows",
+      "url": "https://doi.org/10.5281/zenodo.25836971",
+      "openalex_id": "https://openalex.org/W7255432511",
+      "doi": "https://doi.org/10.5281/zenodo.25836971",
+      "published": "2026-12-31",
+      "summary": "Independent technical report (not peer-reviewed). This report proposes an evidence-gated architecture that separates LLM interpretation from deterministic execution, verifying authorization, evidence, identity and duplicate effects. In 1,536 synthetic policy cases, the confidence-only baseline admitted 747 of 1,515 prohibited cases; the reference gate admitted none and accepted all 21 permitted cases. A local SQLite replay test suppressed ten duplicate retries. These results establish conformance on the constructed grid, not real-world model accuracy or attack resistance. Full methodologies, limitations and editorial disclosures are in the report. Source and reproducibility files: https://gan-007.github.io/research/evidence-gated-autonomy/",
+      "relevance_score": 7,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "ChartFI: Benchmarking Faithfulness and Insightfulness of Chart Descriptions from Multimodal Large Language Models",
+      "url": "https://doi.org/10.1109/tvcg.2026.3767906",
+      "openalex_id": "https://openalex.org/W7162334666",
+      "doi": "https://doi.org/10.1109/tvcg.2026.3767906",
+      "published": "2027-01-01",
+      "summary": "Chart descriptions are essential for accessibility, cross-modal retrieval, and assisting readers in extracting insights from complex visualizations. As multimodal large language models (MLLMs) are increasingly adopted for automated chart description generation, a critical question arises: how faithfully and insightfully do these models actually describe charts? Current benchmarks fall short on two fronts: existing datasets consist of simple, homogeneous charts paired with shallow, fact-enumerating descriptions; and prevailing metrics fail to capture the multi-faceted nature of description quality. To address these gaps, we present the Chart Faithfulness and Insightfulness Benchmark (ChartFI-Bench). We first summarize four dimensions that characterize high-quality chart descriptions: factual accuracy, salient feature emphasis, domain-informed guidance, and chart-text complementarity. Guided by these dimensions, we construct a high-quality benchmark comprising 896 chart-description pairs, which feature visually complex charts and semantically rich descriptions. Furthermore, we design four aligned evaluation metrics -- Faithfulness, Coverage, Informativeness, and Acuity -- to systematically assess the quality of descriptions across these dimensions. Experiments conducted on mainstream MLLMs demonstrate the effectiveness of the proposed framework and reveal common weaknesses among ",
+      "relevance_score": 6,
+      "matched_query": "automated AI research experimentation"
     },
     {
       "title": "Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development",
@@ -40,42 +80,32 @@
       "matched_query": "cross-model handoff language model agents"
     },
     {
+      "title": "What Must Survive a Handoff?",
+      "url": "https://doi.org/10.5281/zenodo.25818503",
+      "openalex_id": "https://openalex.org/W7255405960",
+      "doi": "https://doi.org/10.5281/zenodo.25818503",
+      "published": "2026-12-31",
+      "summary": "Two shifts can each report zero internal changes while a consequential transition falls between them. We ask how much information a summary must retain and how many tests can identify it when transition costs are capped. One fixed list of tests works at every positive cap. For d ≥ 3 labels with known nonnegative integer transition costs, at most d tests suffice to identify the behavior of a hidden word in every context. One cost table requires d in the worst case at each cap, even with adaptive tests. The hard word may depend on the cap. Tests are exact and deterministic with fresh starts. The decoder knows the cap. Neither length nor emptiness is given. For two labels at caps of at least two, the worst case needs three fixed tests or two adaptive ones. Revealing emptiness erases this gap. For transitions from a source set of size a to a disjoint target set, retain the ending and count capped at k ≥ 1. Both sets are nonempty and the empty ending lies outside the sources. The minimum reusable alphabet has 2dk + a + 1 states when the sets cover all labels and 2dk + d + 1 otherwise. After dropping two initial observations per ticket, 2,650 histories show a group change. At the first such change internal flags miss one of 30 histories with a nonterminal priority drop. That history shares both fragments’ lengths, endings and internal counts with eight negatives. Keeping the initial ",
+      "relevance_score": 5,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
+      "title": "Cognitive Warfare in 2027: Sovereign Orientation, Agentic Programmability, and the Post-Westphalian Architecture of Sense-Making",
+      "url": "https://doi.org/10.5281/zenodo.25820611",
+      "openalex_id": "https://openalex.org/W7255425293",
+      "doi": "https://doi.org/10.5281/zenodo.25820611",
+      "published": "2026-12-31",
+      "summary": "KSC / KSCCN Strategic Monograph (31 December 2026) — Written in the author's personal academic capacity; views are personal. By 2027, cognitive warfare has crossed a structural phase transition from mass-audience persuasion to the architectural programmability of hybrid human–agentic sense-making. Drawing on verified 2025–2026 empirical datasets—including the Reuters Institute Digital News Report 2026, the EEAS 4th FIMI Threat Report, the Stanford HAI AI Index 2026, the Sumsub Identity Fraud Report 2026–2027, ITU Facts and Figures 2026, and cross-lingual tokenisation audits—this KSC / KSCCN monograph synthesises twenty-three numbered figures (five original graphics, twelve empirical data figures, and six original KSCCN analytical models) and ten structured tables into a war-college strategic framework. It analyses persistent AI agent memory poisoning (OWASP ASI06), Model Context Protocol (MCP) tool hijacking, persuasion-tuned conversational swarms (+51% lift), forensic deepfake detection decay, brain foundation-model decoding, and the non-Latin Subword Token Tax (50–80x quadratic compute penalties). In response, it specifies KSCCN's five-layer Dual-Core Cognitive Defence Stack, maps implications across major strategic schools, and includes an intelligence-assessment Executive Summary with confidence levels, a Statistical Annex, a Teaching Annex with eight seminar questions and ",
+      "relevance_score": 5,
+      "matched_query": "cross-model handoff language model agents"
+    },
+    {
       "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
       "url": "https://arxiv.org/abs/2612.50113",
       "openalex_id": "https://openalex.org/W7255435764",
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.50113",
       "published": "2026-12-31",
       "summary": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating open-weights models (Qwen2.5-3B/7B, Llama-3.1-8B) across 3,500 live audits uncovers four findings: (i) cross-family blind spots (Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls); (ii) a 3B-to-7B scaling flip where over-refusal drops 4.4x (40.4% to 9.2%) while attack escape nearly doubles (6.8% to 12.8%); (iii) a CoT Permission-R",
-      "relevance_score": 5,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
-      "url": "https://arxiv.org/abs/2612.50110",
-      "openalex_id": "https://openalex.org/W7255435823",
-      "doi": null,
-      "published": "2026-12-31",
-      "summary": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. It covers seven core decisions across live tool calling and asynchronous result delivery. Our evaluation framework jointly assesses task correctness and interaction timing at each stage. Experiments with eleven commercial and open-source agents reveal substantial capability gaps between the two stages and distinct failure patterns across agent architectures. These findings highlight the importance of evaluating full-duplex voice agents throughout the entire interaction process. The benchmark and evaluation code are publicly available at https://github.com/RoyZYWei/FD-ToolBench.",
-      "relevance_score": 5,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
-      "url": "https://arxiv.org/abs/2612.50070",
-      "openalex_id": "https://openalex.org/W7255436449",
-      "doi": null,
-      "published": "2026-12-31",
-      "summary": "Existing benchmarks for GUI agents largely evaluate whether a task is eventually completed, rather than whether an agent can adaptively batch actions, deciding both which steps to execute together and when to stop for a new observation. We introduce BatchBench, a reproducible GUI benchmark spanning Linux, macOS, and Windows with 139 paired tasks across 80 applications. In each pair, the initial screens show the same task-relevant information. The two versions require different actions once hidden information appears. We measure task completion, turn efficiency, and constraint violations. In our evaluation of 15 models, most open-weight models use short batches, often exhaust the turn budget, and rarely pass. Leading closed-source models batch more actions but differ substantially in pass and violation rates. Unauthorized modifications are the most common violation, even in runs where agents achieve all task goals. On UI-Venus-2-9B and Qwen3.8-27B, we apply three post-training methods to raise TurnScore but also increase violation rates, which indicate the need for more training methods that teaches when to batch and when to stop.",
-      "relevance_score": 5,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
-      "title": "RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.49571",
-      "openalex_id": "https://openalex.org/W7255436507",
-      "doi": null,
-      "published": "2026-12-31",
-      "summary": "Vision-language models (VLMs) can control manipulators without demonstrations by grounding objects and invoking motion primitives, yet first-attempt grasps fail frequently due to depth noise, collisions, and occlusion. Fixed retries rarely rescue misaligned grasps, while online VLM repair substantially increases inference latency and token overhead and often causes harmful edits. We propose RecoverScope, a two-stage recovery framework for frozen off-the-shelf VLMs requiring zero target-task demonstrations or fine-tuning. Offline on three development tasks, paired replay runs each candidate skill alongside default retry from matched failure checkpoints, fits a 4D observable physical state scope over effective rescue states, prunes harmful regions, and freezes a compact skill library. Online, a tri-state verifier triggers recovery on confirmed misses or cost-gated unresolved grasps, invoking the highest-ranked matching skill with zero online VLM repair or falling back to default retry when no scope matches. On 10 unseen RoboCasa tasks under Qwen3.8-27B, RecoverScope reduces execution time by 29.6 percent and token usage by 50.2 percent over online VLM repair while improving success, and more than doubles the success rate of HexaShell at 2.4 times faster execution. Transferred without retraining to Qwen4, the same frozen library reaches 40.0 percent success on seven open-top tasks",
       "relevance_score": 5,
       "matched_query": "cross-model handoff language model agents"
     },
@@ -100,26 +130,6 @@
       "matched_query": "automated AI research experimentation"
     },
     {
-      "title": "From reproducibility to comparability in computational photochemistry: lessons from the PhotoChem explorer prototype",
-      "url": "https://doi.org/10.1039/d6fd00102e",
-      "openalex_id": "https://openalex.org/W7169779839",
-      "doi": "https://doi.org/10.1039/d6fd00102e",
-      "published": "2027-01-01",
-      "summary": "We present the PhotoChem Explorer (PCE) prototype, a proof-of-concept web-based platform that represents computational photochemistry studies of gas-phase molecules in a structured and queryable form. Rather than treating excited-state dynamics simulations as isolated results reported in heterogeneous formats and across different sources, PCE organizes studies according to their molecular systems, computational workflows, methodological choices, and associated observables, facilitating that relationships and trends can be explored systematically across studies. In this way, the prototype illustrates how structured data representations could support improved findability, comparison, reproducibility, and reuse in computational photochemistry. At a fundamental level, it demonstrates how excited-state dynamics studies could become part of a more connected and cumulative body of knowledge, potentially enabling new modes of investigation. The prototype exposes practical challenges that must be addressed to realize this vision, including the development of shared representations, workflow descriptions, and their integration into scientific practice. More broadly, PCE is intended as a practice-driven experimentation platform to stimulate discussion and iterative community development of standards and representations for excited-state dynamics studies.",
-      "relevance_score": 4,
-      "matched_query": "automated AI research experimentation"
-    },
-    {
-      "title": "InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent",
-      "url": "https://arxiv.org/abs/2612.49932",
-      "openalex_id": "https://openalex.org/W7255435859",
-      "doi": null,
-      "published": "2026-12-31",
-      "summary": "A peg that stops advancing may be wedged against a wall or fully seated. We present InsertHarness, a tool interface that lets a frozen vision--language agent test which way to move and whether to stop. For recovery, the robot probes opposite directions about an estimated tip, preserving the load change during each excursion and the drift after return. For verification, it can unload and retouch the apparent stop, then test lateral resistance while maintaining its grasp. We evaluate recovery from partial insertion in three simulated connector tasks. Across nine common starts with identical motion options, the agent recovered 0/9 with either instantaneous wrench interface, 3/9 with motion history, 8/9 with phase-indexed raw probe samples, and 9/9 with structured probe responses. On 18 new paired starts with randomized grasp and fixture offsets, InsertHarness met the terminal insertion criteria in 14 cases, compared with one for tuned fixed admittance. In a follow-up on the same starts with active verification, the agent correctly confirmed 13 of 14 physical successes (92.9\\%), up from 3 of 14 in the original evaluation. The results highlight the value of observing a probe before it returns and checking a stop before declaring completion.",
-      "relevance_score": 4,
-      "matched_query": "cross-model handoff language model agents"
-    },
-    {
       "title": "Llama-Polya: Instruction Tuning for Large Language Model Based on Polya’s Problem-Solving",
       "url": "https://doi.org/10.1007/978-3-032-31657-8_32",
       "openalex_id": "https://openalex.org/W7128710169",
@@ -140,10 +150,20 @@
       "matched_query": "persistent agent memory"
     },
     {
+      "title": "How Students Use AI Feedback Matters: Experimental Evidence on Physics Achievement and Self-Regulated Learning",
+      "url": "https://doi.org/10.1109/tlt.2026.3770257",
+      "openalex_id": "https://openalex.org/W4415198012",
+      "doi": "https://doi.org/10.1109/tlt.2026.3770257",
+      "published": "2027-01-01",
+      "summary": "Despite the precision and adaptiveness of generative AI (GAI)-powered feedback provided to students, existing practice and literature might ignore how usage patterns impact student learning. This study examines the heterogeneous effects of GAI-powered personalized feedback on high school students' physics achievement and autonomy through two randomized controlled trials, with a major focus on usage patterns. Each experiment lasted for five weeks, involving a total of 387 students. Experiment 1 (n = 121) assessed compulsory usage of the personalized recommendation system, revealing that low-achieving students significantly improved academic performance (d = 0.673, p < 0.05) when receiving AI-generated heuristic solution hints, whereas medium-achieving students' performance declined (d = -0.539, p < 0.05) with conventional answers provided by workbook. Notably, high-achieving students experienced a significant decline in self-regulated learning (d = -0.477, p < 0.05) without any significant gains in achievement. Experiment 2 (n = 266) investigated the usage pattern of autonomous on-demand help, demonstrating that fully learner-controlled AI feedback significantly enhanced academic performance for high-achieving students (d = 0.378, p < 0.05) without negatively impacting their autonomy. However, autonomy notably declined among lower achievers exposed to on-demand AI interventions ",
+      "relevance_score": 3,
+      "matched_query": "metacognition self-improving AI agents"
+    },
+    {
       "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
       "url": "https://arxiv.org/abs/2612.49599",
       "openalex_id": "https://openalex.org/W7255435808",
-      "doi": null,
+      "doi": "https://doi.org/10.48550/arxiv.2612.49599",
       "published": "2026-12-31",
       "summary": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, a policy learns only what its supervision contains, and each kind of supervision covers only part of these capabilities. Imitation learning reproduces demonstrated coordination but not the in-hand motion that teleoperation fails to show. Reinforcement learning (RL) discovers such motion yet explores a long task poorly. A language-model agent reasons about goals but cannot control the fingers. We hypothesize that assigning each capability to the supervision able to supply it completes tasks that no single kind completes alone. We introduce DexFacet, a capability-factored learning (CFL) paradigm. The agent gives each hand a goal in every stage, imitation learns the demonstrated coordination, and local RL learns the in-hand motion that one hand is missing. On a real robot, DexFacet performs cube brushing, barcode scanning and screwing by alternating imitation and local RL policies. Project website: https://aus.bot/research/dexfacet/",
       "relevance_score": 3,
@@ -288,26 +308,6 @@
       "summary": "The rapid emergence of multidrug-resistant microorganisms and the growing demand for multifunctional biomedical materials have increased interest in hybrid nanocomposites with enhanced antibacterial, therapeutic, and diagnostic performance. Among these materials, silver oxide nanoparticles (Ag₂O NPs) have attracted considerable attention due to their broad-spectrum antimicrobial activity, reactive oxygen species generation, and potential biomedical functionality. However, their practical application is often limited by aggregation, uncontrolled ion release, stability concerns, and dose-dependent cytotoxicity. MXenes, particularly Ti₃C₂Tₓ MXene, offer a promising platform for overcoming these limitations because of their large surface area, hydrophilic surface terminations, excellent conductivity, photothermal conversion ability, and ease of surface modification. The integration of Ag₂O nanoparticles with MXene nanosheets can produce a synergistic nanocomposite with improved dispersion, enhanced antibacterial efficiency, controlled bioactivity, and potential utility in wound healing, infection control, cancer therapy, biosensing, and smart biomedical coatings. This review discusses the structural features, synthesis strategies, biomedical mechanisms, and therapeutic potential of Ag₂O-decorated Ti₃C₂Tₓ MXene nanocomposites. Special emphasis is placed on antibacterial mechanisms, ",
       "relevance_score": 1,
       "matched_query": "automated AI research experimentation"
-    },
-    {
-      "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
-      "url": "https://doi.org/10.7341/20272317",
-      "openalex_id": "https://openalex.org/W7225820713",
-      "doi": "https://doi.org/10.7341/20272317",
-      "published": "2027-01-01",
-      "summary": "PURPOSE: This study aims to decipher the black box of Human–AI collaboration in the process of organizational value creation. To this end, moving beyond technology acceptance models, it develops the Determinant-Mechanism-Outcome (D–M–O) model, an integrated process architecture, presented not as an empirically tested model but as a conceptual framework synthesized from a systematic literature review. The research focuses on explaining how organizational antecedents are transformed into strategic performance through specific micro-processes by conceptualizing Human–AI collaboration as a “generative architecture” driven by the synergy of human wisdom and machine computation. METHODOLOGY: Adopting a conceptual design based on a systematic literature review, the study analyzes 92 empirical articles through the PRISMA protocol. To synthesize fragmented findings, 261 unique study-level dyadic relationships (D–M, M–M, M–O), obtained after removing within-study duplicate dyads, were identified. Network-based centrality analysis was applied using the data derived from thematic and relational frequency analyses and these dyadic relationships. FINDINGS: The findings reveal that 91.95% of the examined relationships involve mediating mechanisms, challenging the traditional direct effect assumption in the literature. While Trust in AI emerged as the pivot node of the system with the highest ",
-      "relevance_score": 1,
-      "matched_query": "metacognition self-improving AI agents"
-    },
-    {
-      "title": "NEUROPHYSIOLOGICAL SUBSTRATES OF COERCIVE PERSUASION: CIRCUIT, NEUROENDOCRINE AND HOMEOSTATIC DETERMINANTS OF SUSCEPTIBILITY AND RESISTANCE",
-      "url": "https://doi.org/10.59551/ijhmp/25832069/2026.7.3/4.123",
-      "openalex_id": "https://openalex.org/W7254624582",
-      "doi": "https://doi.org/10.59551/ijhmp/25832069/2026.7.3/4.123",
-      "published": "2026-12-31",
-      "summary": "Coercive persuasion has been described in detail by the behavioural sciences but has rarely been specified as a physiological process. This review advances the position that susceptibility to influence is not a fixed disposition but a state-dependent property of a regulatory system, and that the states governing it -neuroendocrine tone, homeostatic sleep pressure, circadian phase and cumulative allostatic load -are measurable physiological variables. The vernacular category of \"brainwashing\" is set aside as scientifically unusable and replaced by six operationally defined constructs, each with an established laboratory paradigm and identifiable circuit and neuroendocrine mechanisms: repetition-dependent credibility inflation, normative social influence, threat-induced contraction of executive control, reinforcement-driven entrenchment, identity-contingent belief maintenance, and homeostatic depletion of regulatory capacity. Because the inferential distance between mechanism and phenomenon varies across these constructs, evidence is graded by an explicit four-tier scheme. Two conclusions follow. Influence operates on the shared machinery of reinforcement learning and threat regulation rather than on any dedicated system, and this machinery is continuously modulated by physiological state. The best-evidenced interventions are behavioural and physiologically unmeasured, while the ",
-      "relevance_score": 1,
-      "matched_query": "metacognition self-improving AI agents"
     }
   ],
   "paper_count": 30,
